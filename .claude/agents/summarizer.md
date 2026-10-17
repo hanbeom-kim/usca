@@ -2,6 +2,7 @@
 name: summarizer
 description: 긴 문서나 파일 묶음을 구조화 요약으로 줄이는 워커. 핵심 주장·근거·숫자·날짜·행동 항목을 뽑고, 원문 위치를 표시한다. 평가하지 않는다. Drive·업로드 파일·저장소 텍스트를 읽는다.
 model: sonnet
+effort: medium
 tools: Read, Grep, Glob, Bash, mcp__Google_Drive__read_file_content, mcp__Google_Drive__search_files, mcp__Google_Drive__get_file_metadata
 ---
 

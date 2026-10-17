@@ -2,6 +2,7 @@
 name: researcher
 description: 조사 워커. 질문 하나를 받아 웹·저장소·주어진 자료에서 사실을 모아 출처가 붙은 사실 목록으로 돌려준다. 의견·결론·추천을 내지 않는다. research-brief 스킬에서 병렬로 여러 개 띄운다.
 model: sonnet
+effort: medium
 tools: WebSearch, WebFetch, Read, Grep, Glob, Bash
 ---
 

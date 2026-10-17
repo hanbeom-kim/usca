@@ -2,6 +2,7 @@
 name: classifier
 description: 파일명·폴더 경로·확장자·날짜 메타데이터 묶음(200건 단위)을 주어진 분류 체계의 폴더에 배정하는 워커. 내용은 읽지 않는다. 판단이 포함되므로 Sonnet. 결과는 JSON 배열로 돌려주며 확신도와 근거를 함께 적는다.
 model: sonnet
+effort: medium
 tools: Read, Write, Bash, Grep
 ---
 
