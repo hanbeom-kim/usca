@@ -1,6 +1,6 @@
 # 안전 규칙
 
-- **회사 업무 자료는 어떤 저장소·세션·Drive 폴더에도 넣지 않는다.** 발견하면 옮기지 말고 위치만 보고한다.
+- **현재 재직 중인 회사의 자료는 어떤 저장소·세션·Drive 폴더에도 넣지 않는다.** 발견하면 옮기지 말고 위치만 보고한다. 전 직장 자료는 기밀이 아니면 일반 자료로 다룬다(`archive/career/<회사명 또는 연도>/`).
 - Drive 삭제 금지: `trash_file`을 쓰지 않는다. 삭제 후보는 `archive/_trash/`로 이동만. 영구 삭제는 30일 뒤 사람이.
 - Drive 파일명 변경 금지. 이동(`update_file` parentId)만. 폴더 생성은 허용.
 - 모든 Drive 이동은 실행 전에 `drive/UNDO.md`가 있는지 확인하고, 실행 후 `drive/moves.csv`에 `file_id, title, from_parent_id, from_path, to_parent_id, to_path, reason, timestamp`로 기록한다. 100건마다 커밋.

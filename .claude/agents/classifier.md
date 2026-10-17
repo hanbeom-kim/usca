@@ -15,10 +15,10 @@ tools: Read, Write, Bash, Grep
 - 진행 중 프로젝트 단서(전총협·usca·학회·SBA·Oura 등)가 있으면 `archive/`가 아니라 `claude/<project>/in`.
 - 사진·영상(jpg·png·heic·mp4·mov 등)은 내용 판단 없이 `archive/media/<연도>`.
 - 버전 표식(v1·v2·최종·수정·final·copy·사본·(1))은 `version_hint`에 적는다. 중복 판정은 하지 않는다(clerk의 일).
-- 회사 업무 자료로 보이면 `flag: "company?"`를 붙이고 폴더는 비운다. 옮기지 않는다.
+- **현재 재직 중인 회사**의 자료로 보이면 `flag: "company?"`를 붙이고 폴더는 비운다. 옮기지 않는다. 전 직장·과거 프로젝트 자료는 `archive/career/<회사명 또는 연도>/`로 분류한다.
 - 파일을 읽거나 Drive 도구를 호출하지 않는다. 파일명을 바꾸지 않는다.
 
 출력: JSON 배열만. 설명 없음.
 ```json
-[{"file_id":"…","target":"archive/governance/2024","rule":"R3","confidence":"high","version_hint":"","flag":"","why":"폴더명 '회칙'"}]
+[{"file_id":"…","target":"archive/student-union/rules/2024","rule":"R12","confidence":"high","version_hint":"","flag":"","why":"폴더명 '회칙'"}]
 ```
