@@ -17,8 +17,8 @@
 - 이 프로젝트의 과거 자료는 Drive `archive/usca/<연도>/`(구조는 home `drive/plan.md`). file_id는 home `drive/inventory.csv`.
 
 ## 모델 정책 (요약, 전체는 `.claude/rules/models.md`)
-- 세션 기본 Opus. 출력물은 최소 Sonnet. Fable은 뼈대·디자인·최종 퇴고.
-- ultracode는 항상 켠다(`.claude/settings.json`). 하위 작업 모델은 Claude가 표대로 정하고(자율 라우팅) 모든 호출에 모델을 지정한다. 미지정 상속 금지. 규모·비용 규칙은 `.claude/rules/models.md`.
+- 출력물은 최소 Sonnet. Opus가 주력 워커. Fable은 메인·뼈대·디자인·최종 퇴고.
+- 운영 모델: Fable 세션 + ultracode. 메인은 구조화 → 모델 배정·위임 → 검수 → 보고만 하고 긴 출력물은 Sonnet·Opus 워커가 쓴다. 모든 호출에 모델 지정, 미지정 상속 금지. 규모·비용 규칙은 `.claude/rules/models.md`.
 
 ## home 규칙 적용
 - 입출력 `.claude/rules/io.md`, 한국어 `.claude/rules/korean.md`, 안전 `.claude/rules/safety.md`, 세션 `.claude/rules/session.md`.
