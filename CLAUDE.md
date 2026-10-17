@@ -18,7 +18,7 @@
 
 ## 모델 정책 (요약, 전체는 `.claude/rules/models.md`)
 - 세션 기본 Opus. 출력물은 최소 Sonnet. Fable은 뼈대·디자인·최종 퇴고.
-- 워커는 `.claude/agents/`의 `model:`을 따른다. 미지정 상속 금지. ultracode는 예외.
+- ultracode는 항상 켠다(`.claude/settings.json`). 하위 작업 모델은 Claude가 표대로 정하고(자율 라우팅) 모든 호출에 모델을 지정한다. 미지정 상속 금지. 규모·비용 규칙은 `.claude/rules/models.md`.
 
 ## home 규칙 적용
 - 입출력 `.claude/rules/io.md`, 한국어 `.claude/rules/korean.md`, 안전 `.claude/rules/safety.md`, 세션 `.claude/rules/session.md`.
