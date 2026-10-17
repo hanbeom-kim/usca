@@ -1,0 +1,27 @@
+# usca
+
+전총협(전국 총학생회 협의체 추정, 정식 명칭 미정) 활동 지원 이 저장소는 **맥락과 산출물 규칙**만 둔다. 공통 역량(에이전트·규칙·스킬)은 `home` 저장소가 원본이고 여기엔 복사본(`.claude/agents`, `.claude/rules`, `.claude/settings.json`)이 있다. 바꿀 땐 home에서 바꾸고 `templates/project/apply.sh`로 다시 적용한다.
+
+## 프로젝트
+- 정식 명칭: 미정
+- 내 역할: 미정
+- 구성원·역할: 미정
+- 주요 산출물: 공문·안내문, 설문 설계·결과 정리, 정관 개정 자료, 간담회 의제 정리, 카드뉴스
+- 진행 상황: `STATUS.md`. 산출물 원본(md)은 `docs/`.
+
+## Drive 경로
+- 재료: `claude/usca/in` — 내가 올린다.
+- 결과물: `claude/usca/out` — Claude가 올린다. 파일명 `YYYY-MM-DD_<주제>_v<n>.<ext>`.
+- 이 프로젝트의 과거 자료는 Drive `archive/usca/`(구조는 home `drive/plan.md`). file_id는 home `drive/inventory.csv`.
+
+## 모델 정책 (요약, 전체는 `.claude/rules/models.md`)
+- 세션 기본 Opus. 출력물은 최소 Sonnet. Fable은 뼈대·디자인·최종 퇴고.
+- 워커는 `.claude/agents/`의 `model:`을 따른다. 미지정 상속 금지. ultracode는 예외.
+
+## home 규칙 적용
+- 입출력 `.claude/rules/io.md`, 한국어 `.claude/rules/korean.md`, 안전 `.claude/rules/safety.md`, 세션 `.claude/rules/session.md`.
+- 회사 업무 자료 금지. Drive `trash_file` 금지. 바이너리 커밋 금지.
+- 질문은 모아서 한 번에. 판단이 안 서면 "미정"으로 두고 진행.
+
+## 소통
+- 한국어, 결론 먼저, 밀도 높게. 종료 시 `STATUS.md` 갱신 + 한 문단 보고.
