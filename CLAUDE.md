@@ -1,18 +1,20 @@
 # usca
 
-전총협(전국 총학생회 협의체 추정, 정식 명칭 미정) 활동 지원 이 저장소는 **맥락과 산출물 규칙**만 둔다. 공통 역량(에이전트·규칙·스킬)은 `home` 저장소가 원본이고 여기엔 복사본(`.claude/agents`, `.claude/rules`, `.claude/settings.json`)이 있다. 바꿀 땐 home에서 바꾸고 `templates/project/apply.sh`로 다시 적용한다.
+전국총학생회협의회(전총협) 활동 지원. 이 저장소는 **맥락과 산출물 규칙**만 둔다. 공통 역량(에이전트·규칙·스킬)은 `home` 저장소가 원본이고 여기엔 복사본(`.claude/agents`, `.claude/rules`, `.claude/settings.json`)이 있다. 바꿀 땐 home에서 바꾸고 `templates/project/apply.sh`로 다시 적용한다.
 
 ## 프로젝트
-- 정식 명칭: 미정
+- 정식 명칭: 전국총학생회협의회(전총협)
 - 내 역할: 미정
 - 구성원·역할: 미정
 - 주요 산출물: 공문·안내문, 설문 설계·결과 정리, 정관 개정 자료, 간담회 의제 정리, 카드뉴스
 - 진행 상황: `STATUS.md`. 산출물 원본(md)은 `docs/`.
+- 공문 문서번호 `[공문 26-001]`: 연도 2자리-일련 3자리, 연도별 리셋. 발신 명의는 미정(`official-letter` 스킬의 `[발신 기관/직위]` 자리).
+- 진행 중 등심위 2026 자료는 Drive `claude/usca/in/tuition-committee/`(F2에서 이동).
 
 ## Drive 경로
 - 재료: `claude/usca/in` — 내가 올린다.
 - 결과물: `claude/usca/out` — Claude가 올린다. 파일명 `YYYY-MM-DD_<주제>_v<n>.<ext>`.
-- 이 프로젝트의 과거 자료는 Drive `archive/usca/`(구조는 home `drive/plan.md`). file_id는 home `drive/inventory.csv`.
+- 이 프로젝트의 과거 자료는 Drive `archive/usca/<연도>/`(구조는 home `drive/plan.md`). file_id는 home `drive/inventory.csv`.
 
 ## 모델 정책 (요약, 전체는 `.claude/rules/models.md`)
 - 세션 기본 Opus. 출력물은 최소 Sonnet. Fable은 뼈대·디자인·최종 퇴고.
