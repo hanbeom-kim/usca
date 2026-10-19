@@ -8,6 +8,7 @@
 - Drive 폴더 ID는 `drive/folders.json`(home 저장소)에 있다. 검색으로 다시 찾지 않는다.
 - Drive 올리기: `create_file`(`parentId`=out 폴더 ID). 텍스트는 `textContent`, 바이너리는 `base64Content`, Google 형식 변환은 `disableConversionToGoogleType: true`로 막는다.
 - Drive 읽기: 먼저 `drive/inventory.csv`(또는 `index/drive-index.md`)에서 file_id를 찾고 `read_file_content`. 인벤토리를 다시 긁지 않는다. 긁어야 하면 `drive/tools/ingest.py`.
+- **발행은 `python3 -I tools/publish.py <md> --project <p> --topic <주제> --version <n>`**(파일명 규칙 강제, pandoc docx·html, pdf는 Playwright 인쇄, `out/<p>/`에 산출·manifest에 sha256·Drive out 폴더 ID; 업로드는 하지 않는다).
 - 변환 도구: md→docx/pdf는 pandoc, pptx는 pptx 스킬, html→png는 Playwright(Chromium 사전 설치), 이미지는 ImageMagick.
 - 결과물을 올린 뒤 채팅 보고에 Drive 경로와 파일명을 적는다.
 - **HTML 결과물(안내 페이지·카드뉴스 미리보기·보드·대시보드)은 `Artifact` 도구로 발행하고 그 링크를 보고와 보드 `posts`에 적는다(2026-10-18 사용자: iOS에서 HTML을 바로 보고 싶다).** 아티팩트는 비공개 기본값이고 폰의 Claude 앱·Safari에서 바로 열린다. 사용자는 https://claude.ai/code/artifacts 한 곳에서 전부 찾는다. Drive `out`의 .html은 보존용 사본이다(Drive 앱은 HTML을 렌더링하지 않는다). 다른 사람에게 보낼 페이지는 공유 설정 변경이 필요하므로 "사용자 할 일"에 남긴다. 같은 페이지를 고칠 때는 같은 파일 경로(또는 `url`)로 다시 발행해 링크를 유지한다.
