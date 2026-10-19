@@ -1,6 +1,6 @@
 # STATUS — usca
 
-마지막 갱신: 2026-10-19 10:45 KST (home 관리 세션 5) — home 공통 자산 재적용(de52cfa), 스킬 `bylaw`·`usca-notice`와 docs 6건 반입(home `setup/pending/usca`에서). 이 저장소에서 쓰기 작업 가능.
+마지막 갱신: 2026-10-19 10:20 KST (home 관리 세션 5) — home 공통 자산 재적용(de52cfa), 스킬 `bylaw`·`usca-notice`와 docs 6건 반입(home `setup/pending/usca`에서). 이 저장소에서 쓰기 작업 가능.
 현재 상태: 초기화 완료. 작업 없음.
 
 ## 진행 중
