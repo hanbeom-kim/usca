@@ -1,0 +1,16 @@
+# 입출력 규칙
+
+- 재료는 Drive `claude/<project>/in`. 앱에서 올린 파일은 `/mnt/user-data/uploads/`. 두 곳 외의 자료는 `index/`의 색인에서 찾아 요청한다.
+- 결과물은 Drive `claude/<project>/out`. 파일명 `YYYY-MM-DD_<주제>_v<n>.<ext>` (예 `2026-10-17_정관개정_쟁점정리_v1.docx`). 띄어쓰기 대신 `_`.
+- 같은 주제를 고치면 `v<n>`을 올린다. 기존 파일을 덮어쓰지 않는다.
+- 텍스트 원본(md·txt·csv)은 저장소에 커밋한다. 결과물이 docx·pptx·pdf·png면 그 원본 md/html도 함께 커밋한다.
+- 바이너리(이미지·pptx·pdf·zip)는 커밋하지 않는다. Drive로.
+- Drive 폴더 ID는 `drive/folders.json`(home 저장소)에 있다. 검색으로 다시 찾지 않는다.
+- Drive 올리기: `create_file`(`parentId`=out 폴더 ID). 텍스트는 `textContent`, 바이너리는 `base64Content`, Google 형식 변환은 `disableConversionToGoogleType: true`로 막는다.
+- Drive 읽기: 먼저 `drive/inventory.csv`(또는 `index/drive-index.md`)에서 file_id를 찾고 `read_file_content`. 인벤토리를 다시 긁지 않는다. 긁어야 하면 `drive/tools/ingest.py`.
+- 변환 도구: md→docx/pdf는 pandoc, pptx는 pptx 스킬, html→png는 Playwright(Chromium 사전 설치), 이미지는 ImageMagick.
+- 결과물을 올린 뒤 채팅 보고에 Drive 경로와 파일명을 적는다.
+- **HTML 결과물(안내 페이지·카드뉴스 미리보기·보드·대시보드)은 `Artifact` 도구로 발행하고 그 링크를 보고와 보드 `posts`에 적는다(2026-10-18 사용자: iOS에서 HTML을 바로 보고 싶다).** 아티팩트는 비공개 기본값이고 폰의 Claude 앱·Safari에서 바로 열린다. 사용자는 https://claude.ai/code/artifacts 한 곳에서 전부 찾는다. Drive `out`의 .html은 보존용 사본이다(Drive 앱은 HTML을 렌더링하지 않는다). 다른 사람에게 보낼 페이지는 공유 설정 변경이 필요하므로 "사용자 할 일"에 남긴다. 같은 페이지를 고칠 때는 같은 파일 경로(또는 `url`)로 다시 발행해 링크를 유지한다.
+- 복붙용 텍스트(지침·프롬프트·세션 첫 메시지·카톡 공지)는 문서 속 코드 블록이 아니라 각각 별도 파일로 준다. 사용자가 파일을 열어 전체 복사만 하면 되게 한다(2026-10-17 claude.ai 메모리 반영).
+- Drive 커넥터 한계(2026-10-17 실측): `download_file_content`는 10 MB 상한이고, 실제로는 원본 약 3 MB(base64 약 4 M자)를 넘으면 MCP 연결이 끊긴다. 큰 파일은 노트북에서 2.5 MB 조각으로 나눠 올리고 조각별로 받는다(`setup/laptop/README.md`). `search_files` 페이지 경계 중복은 id로 제거한다.
+- 노트북 → Drive 대량 반입은 rclone(`setup/laptop/`): `--tpslimit 8 --transfers 8`, Drive 데스크톱은 그동안 일시중지. 반입 인벤토리는 Drive를 다시 긁지 않고 rclone 매니페스트(`claude/home/in/laptop-reports/manifest-*.json`)로 만든다.
