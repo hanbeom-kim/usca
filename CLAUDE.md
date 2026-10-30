@@ -5,9 +5,9 @@
 ## 프로젝트
 - 정식 명칭: 전국총학생회협의회(전총협)
 - 내 역할: 학생자치협력국장
-- 구성원·역할: 미정
+- 구성원·역할: 현행 직제(정관 개정 전, 2026-08-24 회의 참석 기준)는 사무총장·학생자치협력국·교류운영국(국장·차장)·미디어홍보국·권역(경기권역장·경기권역 부의장·대전세종권역장). 정관 개정안은 의장·부의장을 두지 않는 방향이다(`docs/charter/2026-10-30_확정전제와_남은결정.md`). 정관 개정은 사무총장과 학생자치협력국장이 함께 맡는다(2026-08-24). 개인별 명단은 미정(2026-10-30 반입 자료 근거: `docs/charter/2026-10-30_집행부회의록_0824_0928.md` 12행 '참석 직함 약어'). 대외 연락처는 `usca.korea@gmail.com`·인스타그램 `@usca_korea` — 대외 문서에 개인 번호 대신 쓴다(`docs/major-choice/2026-10-30_사업개요_일정_문안정리.md`)
 - 주요 산출물: 공문·안내문, 설문 설계·결과 정리, 정관 개정 자료, 간담회 의제 정리, 카드뉴스
-- 진행 상황: `STATUS.md`. 산출물 원본(md)은 `docs/`. 반입 자료 색인은 `docs/README.md`(2026-10-19: `tuition/`·`tuition-timeline.md`·`charter/CONTEXT.md`; 정관 01~09 전문은 home `docs/usca/bylaws/`).
+- 진행 상황: `STATUS.md`. 산출물 원본(md)은 `docs/`. 반입 자료 색인은 `docs/README.md`(2026-10-19: `tuition/`·`tuition-timeline.md`·`charter/CONTEXT.md`; 정관 01~09 전문은 home `docs/usca/bylaws/`; 2026-10-30: `sources/`·`charter/2026-10-30_*`·`major-choice/`). 정관 작업 최신 기준은 `docs/charter/2026-10-30_확정전제와_남은결정.md`(합의체 대표·회비 없음 — `CONTEXT.md`의 직선 의장·연회비 권고보다 우선).
 - 저장소 전용 스킬: `.claude/skills/usca-notice`(카톡·게시 공지), `.claude/skills/bylaw`(회칙·정관 개정). 공통 스킬 14개는 claude.ai 등록분(home `setup/claude-ai-skills-upload.md`). 공문은 공통 `official-letter`.
 - `docs/tuition/` 원문은 미검증 — 원문 PDF 대조 전 인용 금지. 게시용 새 공지는 `docs/notices/`에 새 파일.
 - 공통 자산 복사본 기준: home main de52cfa(2026-10-19, `templates/project/apply.sh`). 에이전트 10·규칙 5·훅 2(`permission-allow.py` 포함)·커맨드 3.
