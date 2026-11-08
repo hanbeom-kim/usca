@@ -10,7 +10,7 @@
 - 진행 상황: `STATUS.md`. 산출물 원본(md)은 `docs/`. 반입 자료 색인은 `docs/README.md`(2026-10-19: `tuition/`·`tuition-timeline.md`·`charter/CONTEXT.md`; 정관 01~09 전문은 home `docs/usca/bylaws/`; 2026-10-30: `sources/`·`charter/2026-10-30_*`·`major-choice/`). 정관 작업 최신 기준은 `docs/charter/2026-10-30_확정전제와_남은결정.md`(합의체 대표·회비 없음 — `CONTEXT.md`의 직선 의장·연회비 권고보다 우선).
 - 저장소 전용 스킬: `.claude/skills/usca-notice`(카톡·게시 공지), `.claude/skills/bylaw`(회칙·정관 개정). 공통 스킬 14개는 claude.ai 등록분(home `setup/claude-ai-skills-upload.md`). 공문은 공통 `official-letter`.
 - `docs/tuition/` 원문은 미검증 — 원문 PDF 대조 전 인용 금지. 게시용 새 공지는 `docs/notices/`에 새 파일.
-- 공통 자산 복사본 기준: 규칙 5(`.claude/rules/*.md`)는 home main ec9b4bd(2026-10-30, 사용자 안내 문구 폐지·세션 전환은 세션이 직접 반영); 에이전트 10·훅 2(`permission-allow.py` 포함)·커맨드 3·settings.json은 home main de52cfa(2026-10-19, `templates/project/apply.sh`).
+- 공통 자산 복사본 기준: 규칙 5·에이전트 10·훅 2(`permission-allow.py` 포함)·커맨드 3·settings.json 전부 home main 637b8b6(2026-11-08, `templates/project/apply.sh` 재적용 — `disableAutoMode` 제거로 Auto 선택 허용).
 - 공문 문서번호 `[공문 26-001]`: 연도 2자리-일련 3자리, 연도별 리셋. **발신 명의: 전국총학생회협의회 사무총장 최종규**(기본값, 달리 지시가 없으면 이 명의로 초안). 담당자 표기는 학생자치협력국장(나).
 - 등록금심의위원회(등심위)는 겨울 일정이며 2026년 건은 종료. 등심위 자료는 Drive `archive/student-union/tuition-committee/`, 전총협 등심위 교육 세션 자료는 `archive/usca/2026/`.
 

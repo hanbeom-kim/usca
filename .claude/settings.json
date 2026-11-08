@@ -9,7 +9,6 @@
   },
   "permissions": {
     "defaultMode": "acceptEdits",
-    "disableAutoMode": "disable",
     "allow": [
       "Read",
       "Glob",

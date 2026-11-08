@@ -11,6 +11,7 @@
 - **발행은 `python3 -I tools/publish.py <md> --project <p> --topic <주제> --version <n>`**(파일명 규칙 강제, pandoc docx·html, pdf는 Playwright 인쇄, `out/<p>/`에 산출·manifest에 sha256·Drive out 폴더 ID; 업로드는 하지 않는다).
 - 변환 도구: md→docx/pdf는 pandoc, pptx는 pptx 스킬, html→png는 Playwright(Chromium 사전 설치), 이미지는 ImageMagick.
 - 결과물을 올린 뒤 채팅 보고에 Drive 경로와 파일명을 적는다.
+- 사용자가 폰에서 열거나 붙여 넣을 산출물(md·txt)은 저장소 경로와 함께 Artifact 링크(또는 Drive 링크)로도 최종 보고에 준다. iOS 앱은 저장소의 한글·긴 경로 파일을 열지 못할 때가 있다(2026-10-31 토큰 일지: 정수기 리서치 세션에 19 시간 뒤 '파일이 안 열린다' 재방문, 냉각 8.3 USD).
 - **HTML 결과물(안내 페이지·카드뉴스 미리보기·보드·대시보드)은 `Artifact` 도구로 발행하고 그 링크를 보고와 보드 `posts`에 적는다(2026-10-18 사용자: iOS에서 HTML을 바로 보고 싶다).** 아티팩트는 비공개 기본값이고 폰의 Claude 앱·Safari에서 바로 열린다. 사용자는 https://claude.ai/code/artifacts 한 곳에서 전부 찾는다. Drive `out`의 .html은 보존용 사본이다(Drive 앱은 HTML을 렌더링하지 않는다). 다른 사람에게 보낼 페이지는 공유 설정 변경이 필요하므로 "사용자 할 일"에 남긴다. 같은 페이지를 고칠 때는 같은 파일 경로(또는 `url`)로 다시 발행해 링크를 유지한다.
 - 복붙용 텍스트(지침·프롬프트·세션 첫 메시지·카톡 공지)는 문서 속 코드 블록이 아니라 각각 별도 파일로 준다. 사용자가 파일을 열어 전체 복사만 하면 되게 한다(2026-10-17 claude.ai 메모리 반영).
 - Drive 커넥터 한계(2026-10-17 실측): `download_file_content`는 10 MB 상한이고, 실제로는 원본 약 3 MB(base64 약 4 M자)를 넘으면 MCP 연결이 끊긴다. 큰 파일은 노트북에서 2.5 MB 조각으로 나눠 올리고 조각별로 받는다(`setup/laptop/README.md`). `search_files` 페이지 경계 중복은 id로 제거한다.
