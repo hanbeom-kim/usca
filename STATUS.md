@@ -7,6 +7,7 @@
 - (없음)
 
 ## 다음
+- [ ] 【확인】 정관 HTML 2 종(2026-10-26 「전총협 정관 개정안 읽기」 N5QrnGtF2F1JQWEDquTWvG·「정관 개정 카드뉴스」 71JDhDUjHiUKD79iwzewan) 원본 html이 usca·home·Drive 인벤토리에 없다 — 아티팩트에서 받아 `docs/charter/`에 커밋할지(io.md: html 원본 커밋; 읽기 페이지 2.36 MB). 요지 `notes/qa/2026-11-11_정관_최신HTML페이지.md`
 - [ ] CLAUDE.md의 "미정" 항목 확정 — 직제는 2026-10-30 반입으로 채움, 개인별 명단만 미정
 - [ ] 【확인】 `docs/charter/CONTEXT.md` 갱신: 직선 의장·소액 연회비 권고가 10-01 합의체 대표·09-28 회비 없음 확정과 어긋남(`charter/2026-10-30_확정전제와_남은결정.md` 0절)
 - [ ] 【확인】 `docs/tuition/03-key-documents-summary.md` '미검증' 머리말 해제 여부(A·B·C 원문 일치, C의 '1/23 회장단 공유'만 확인 불가) — 해제 시 CLAUDE.md 미검증 줄도 고침
