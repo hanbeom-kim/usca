@@ -1,0 +1,205 @@
+[
+ {
+  "file_id": "1CgSaZK_PfFoQkn9RifO7hmM3TGSWllMN",
+  "issue": "[중부대 총학생회칙 2024.01.01 pdf] LATEST 판정이 틀렸고 같은 규정에 LATEST가 2개가 된다. Drive 원문으로 확인했다. C의 [중부대학교 금산캠퍼스] 총학생회칙 (2025.01.01) pdf(1hCTEF)도 제1조 '중부대학교 학생자치기구', 제3조 '충청국제캠퍼스 및 고양창의캠퍼스 내에 둔다'로 이 파일과 규정·적용 범위가 같다. 문언도 바뀌었다(제4조에 비대위 회장 추가, 제9조 '총학생회의 의결'). 따라서 더 새 판이다. '금산캠퍼스' 괄호 표기는 충청국제캠퍼스 표기일 뿐 별개 규정이 아니다. 학교 문자열이 달라서 plan.py의 (school, doc) 중복 검사도 이 겹침을 잡지 못한다.",
+  "suggested_verdict": "OUTDATED",
+  "suggested_superseded_by": "1hCTEFU4EIgY8nQ6FS_gOWkbTNhMtyul2",
+  "severity": "high"
+ },
+ {
+  "file_id": "1dyXvwcD6DMa6Rf7MxIxltNHIOeL8y6WD",
+  "issue": "[중부대 2024.01.01 md] ALT_FORMAT의 기준인 pdf(1CgSaZ)가 구판이므로 이 파일도 같이 구판이다. 본문 머리에 '2026 대학생활안내 pp.196-210 발췌, 텍스트 추출본'이 명시돼 있어 '추출 텍스트'에 해당하므로 REFERENCE로 보존하는 쪽도 가능하다. 지금처럼 LATEST 구판에 딸린 ALT_FORMAT으로 두면 안 된다.",
+  "suggested_verdict": "OUTDATED",
+  "suggested_superseded_by": "1hCTEFU4EIgY8nQ6FS_gOWkbTNhMtyul2",
+  "severity": "mid"
+ },
+ {
+  "file_id": "1LzKtwV9FqeMXzgN8Xcw0JIVOjj7EVpwR",
+  "issue": "[한국외대 사무처리세칙 B] 문제가 셋이다. (1) ALT_FORMAT은 '형식이 다름'이 정의인데 B와 C(1zNLDa)가 둘 다 pdf라 정의에 맞지 않는다. (2) 같은 판, 같은 확장자, 다른 크기(78,041 vs 96,565 B)이므로 규칙 1상 content_check=true여야 하는데 false다. (3) proposed_title의 '(2014.11.24 제정)'이 이 행의 version_date 2014-11-27, LATEST 파일명 '(2014.11.27 공포)'와 어긋난다. 편입하면 C 폴더에 같은 판이 날짜가 다른 두 파일로 남아 서로 다른 판처럼 보인다. 보존하려면 날짜 표기를 LATEST와 맞추고 content_check=true로 둔다.",
+  "suggested_verdict": "ALT_FORMAT",
+  "suggested_superseded_by": "1zNLDaBfBn2WJXhrTbKshkPS8u43-gCUM",
+  "severity": "mid"
+ },
+ {
+  "file_id": "1285gG1aTYLxcIVvg6QhnMJvlBQT4SMce",
+  "issue": "[유원대 아산 총학생회칙] 규칙 1 위반이다. [유원대학교] 1m1d-n과 크기(18,432 B), 확장자(hwp), 날짜(2016.09.01)가 모두 같으므로 같은 파일로 봐야 한다. 청운대 인천과 을지대 대전은 같은 상황(캠퍼스 표기만 다르고 크기가 같음)을 DUPLICATE로 처리했으니 기준도 어긋난다. 지금대로면 같은 파일 하나가 LATEST로 두 번 남는다. 'hwp는 512 B 단위라 우연히 같을 수 있다'는 근거도 약하다. 서울시립대 대의원회의 세칙(48,640 B hwp)의 C·D 사본을 md5로 대조해 보니 완전히 같았다(257ac273…). 18 KB 파일 2개를 받아 md5를 대조하면 확정할 수 있다.",
+  "suggested_verdict": "DUPLICATE",
+  "suggested_superseded_by": "1m1d-nlPH4Q05x1IvuMzKgItc2yFhOSqh",
+  "severity": "mid"
+ },
+ {
+  "file_id": "1RKA3lo7tP4O2wQzVm4ZoD2FltxT8m_PS",
+  "issue": "[광주교대 총학생회칙 2025.03.05 hwp] 삭제 후보인데 confidence가 low이고, reason 스스로 '연도 오기면 같은 판(ALT_FORMAT)'이라고 적었다. 월·일이 03.05로 같고, 새 판(1FjQCH)은 전학대회 자료집에서 발췌한 pdf라 이 hwp가 유일한 편집 원본이다. 오기라면 삭제는 원본 손실이다. 순서가 확정되지 않았으니 삭제 판정을 미뤄야 한다.",
+  "suggested_verdict": "UNCLEAR",
+  "suggested_superseded_by": "",
+  "severity": "mid"
+ },
+ {
+  "file_id": "1E7adKEWYak_RQvtfrh2BGbCcP0M0AyOF",
+  "issue": "[청운대 인천 총학생회칙] DUPLICATE이면서 content_check=true다. 그런데 plan.py는 content_check를 보지 않고 OUTDATED·DUPLICATE를 바로 _trash로 옮기므로 '확인 뒤 삭제'라는 의도가 실행되지 않는다. superseded_by 1RmAQ3은 이 판정 목록에 없고, plan.py가 '판정 대상 밖'으로 자동 LATEST를 줄 때만 성립한다(을지대 1JfpkE도 같다). 남는 파일명이 [청운대학교]라 인천캠퍼스 표기 정보가 사라진다. pdf이고 크기가 같으니 데이터 손실 위험은 낮다.",
+  "suggested_verdict": "DUPLICATE",
+  "suggested_superseded_by": "1RmAQ3Tu8Nj7IwVzCQHmTOD-knuMMj7GN",
+  "severity": "low"
+ },
+ {
+  "file_id": "1IQE7ecTXQBSFimh89wTn408OyoP52fpb",
+  "issue": "[청운대 인천 총학생회선거규정] 1E7adK와 같은 문제다. content_check=true인데 plan.py가 바로 삭제 이동하고, superseded_by 1gWh58은 판정 목록 밖이다(자동 LATEST에 기댐).",
+  "suggested_verdict": "DUPLICATE",
+  "suggested_superseded_by": "1gWh582afTlVM4E0qYOmWsFvKGHfBSTuw",
+  "severity": "low"
+ },
+ {
+  "file_id": "15nVqhkFsU_TolWKslolIyV_CKk3fgxRa",
+  "issue": "[배재대 학생자치기구 학생회 회칙 2024.08.07] 규정명이 다른데('학생자치기구 학생회 회칙'과 '총학생회칙') 크기가 비슷하다는 것(110,560≈110,996 B)만으로 삭제 판정을 내렸고, confidence mid에 content_check=false다. 규칙 2는 불확실하면 content_check를 요구한다. 방향(OUTDATED)은 그럴듯하다.",
+  "suggested_verdict": "OUTDATED",
+  "suggested_superseded_by": "1XMyFpagkVJBjyFfA583U3CfOmCotDeyY",
+  "severity": "low"
+ },
+ {
+  "file_id": "17Li5i8wXN4EZrkMhwrG1tiCd4x41WPMj",
+  "issue": "[가톨릭대 성심 C 총학생회칙] 규칙 6(A·B·D가 C보다 새 판이면 content_check=true)이 적용되지 않았다. C 파일은 '요람 2024~2025' 수록본이고 1,057,890 B로 A 묶음(510,507 B)의 두 배다. 회칙 말고 다른 규정이 들어 있는지 확인한 기록이 없다.",
+  "suggested_verdict": "OUTDATED",
+  "suggested_superseded_by": "1AzzaL8yNCtPju9ltCtrZSGGV2TqzPni3",
+  "severity": "low"
+ },
+ {
+  "file_id": "1Mi0CACUqVVy_07hE4qeQiXDkOkn58hQZ",
+  "issue": "[한국외대 사무처리규칙] proposed_title이 '(2014.12.01 개정)'인데 근거가 없다. 같은 묶음의 서울캠퍼스 세칙들은 2014.11.24에 한꺼번에 제정됐고, 이 규칙은 1주 뒤에 처음 나오며 이전 판이 없다. 제정일 가능성이 높다. 규칙 8에 따라 '제정'으로 쓰거나 원문으로 확인한다.",
+  "suggested_verdict": "LATEST",
+  "suggested_superseded_by": "",
+  "severity": "low"
+ },
+ {
+  "file_id": "1UjsDW5OLXgx-pWilNJzmyPmxycBQSwRD",
+  "issue": "[서울시립대 기숙사학생위원회 세칙] reason은 '2022.11.10이 개정인지 제정인지 미상'이라고 해 놓고 proposed_title에는 '(2022.11.10 개정)'으로 확정해 적었다. 근거 없는 표기다.",
+  "suggested_verdict": "LATEST",
+  "suggested_superseded_by": "",
+  "severity": "low"
+ },
+ {
+  "file_id": "13Sm3xiUg7wMCMenvWAaxjpYedmsTJv6_",
+  "issue": "[서울시립대 대의원회의 세칙] 정보성 지적이다. content_check는 해소할 수 있다. C(13Sm3x)와 D(1PTLR6)의 md5가 같고(257ac273710cceedf4dd0661468b4086), hwp 미리보기 텍스트의 마지막 개정이 '[2022. 8. 16 일부 개정]'이다. 따라서 C의 2022.08.16 표기가 맞고 D 파일명의 2023.08.16이 오기다. LATEST·content_check=false로 두고, 1PTLR6 DUPLICATE를 확정한다.",
+  "suggested_verdict": "LATEST",
+  "suggested_superseded_by": "",
+  "severity": "low"
+ },
+ {
+  "file_id": "10TCq0EZbCVJmWQ7YP7OFb_g5zmNkKvSK",
+  "issue": "[충남대 통합학생회칙 2016] 정보성 지적이다. 원문으로 확인하니 C 2024.10.07 총학생회칙과 장 구성(총학생회, 총대의원회, 단과대, 총동연, 교지, 재정, 선거, 회칙개정)과 전문 문형('전체 학생의 자발적 충의를 모아 … 회칙을 … 개정한다')이 같다. 같은 규정이 이름만 바뀐 것이므로 OUTDATED가 맞고, confidence high·content_check=false로 올려도 된다. 다만 2016판 제5장에는 총동아리연합회 회칙 전문(제76~146조)이 들어 있다. 2024판은 이 내용을 '총동아리연합회칙'에 위임하므로 그 조문은 이 파일에만 있다.",
+  "suggested_verdict": "OUTDATED",
+  "suggested_superseded_by": "1ZLRm2ZmcSK2ZmarPwb4F_KjVXz7NhB-E",
+  "severity": "low"
+ },
+ {
+  "file_id": "16XQcMg7cVtMzqsKcvDd6lVjwse09_6uO",
+  "issue": "[신라대 총학생회칙 09.11본] 사실 오류, 치명. DUPLICATE의 전제('같은 파일')가 틀렸다. 두 hwp 원본을 내려받아 대조했다. 크기는 50,176 B로 같지만 sha256이 다르다(8866e4… / 08a46e…). 본문도 3곳 다르다. 09.29본에는 '단과대학 학생회 예산안 인준은 단과대학 운영위원회에 위임' 조항과 '학년 대표 공석' 조항이 더 들어 있고, 09.11본은 단과대 예산도 확대운영위원회 인준이다. 마지막 부칙 날짜는 두 파일 모두 (2026.09.09.)라 어느 쪽이 시행본인지 원문만으로는 못 정한다. hwp는 512 B 섹터 단위로 크기가 정해져 크기 일치가 동일성 근거가 못 된다(기준1은 hwp에 쓰면 안 된다). plan.py는 content_check를 보지 않고 DUPLICATE를 _trash로 보낸다. (힌트: 09.29본 의결·공포를 확인할 때까지 보존. 확인되면 OUTDATED → 1j1asNzQ)",
+  "suggested_verdict": "UNCLEAR",
+  "suggested_superseded_by": "",
+  "severity": "high"
+ },
+ {
+  "file_id": "1_dti9WCm5vZTC9rHUl_xXJOsAZtwgCsN",
+  "issue": "[신라대 재정운용 및 선거시행 세칙 09.11본] 사실 오류, 치명. 같은 파일이 아니다. 원본 대조 결과 크기는 44,032 B로 같지만 sha256이 다르다(cba673… / 6d11ca…). 재정 조항 '④ 학과 및 학부 학생회'가 다르다. 09.11본은 '각 학년 총대의 서면 동의'이고, 09.29본은 '48시간 공고 후 구성원 5분의 1 이상 이의가 없으면 의결 갈음'이다. 부칙은 두 파일 모두 (2026. 09. 11.)이고 09.29 개정을 보여 주는 표기는 원문에 없다. 다른 판을 DUPLICATE로 지우는 셈이다. (힌트: 원문 확인 전 보존)",
+  "suggested_verdict": "UNCLEAR",
+  "suggested_superseded_by": "",
+  "severity": "high"
+ },
+ {
+  "file_id": "1t9wmNLR0yvhSRrQKTxcXcVFky7TZi6gF",
+  "issue": "[연세대 미래캠퍼스 총학생회칙] 전제 오류, 중요. 원문 78,855자를 확인했다. 첫 쪽은 '일부개정안 2026.04.30 중앙운영위원회'지만 본문은 신구대비 표가 아니라 부칙 제1~6조까지 이어지는 전문이다. '<2026.05.12. 개정>' 표기가 67곳 있고, 부칙 뒤에 학년대표까지 포함한 대의원 112명 명단이 붙어 있다. 발의 주체는 중앙운영위원회라 이 명단은 발의자 명단으로 보기 어렵고, 회칙 제180조②가 공포문에 넣으라고 한 '회칙 개정 찬성 대의원 명단'과 형식이 맞는다. A 사본 파일명 날짜 20260520도 공포일로 읽힌다. 같은 2026.05.12 세칙 4건은 LATEST로 두었다. 이 행만 REFERENCE로 두면 이 규정의 LATEST가 0개가 된다. 게다가 reason에 '확정 본문 별도 확보 필요'라고 쓰고도 content_check=false다. (힌트: 공포본일 개연성이 높으니 LATEST + content_check=true)",
+  "suggested_verdict": "LATEST",
+  "suggested_superseded_by": "",
+  "severity": "mid"
+ },
+ {
+  "file_id": "1ar_bRuPow1yFdWoKAkAOTALo-ZI7eNzW",
+  "issue": "[국립강릉원주대 학생회칙 2019] 빠진 관점·근거 부족, 중요. 2026-03-01 강원대·국립강릉원주대 통합으로 강릉원주대는 강원대 강릉·원주캠퍼스가 됐다(교육부 2025-05 승인. etnews 2025-05-29, dhnews '통합 강원대 출범'). 이 묶음의 C 1109jYsy '[강원대학교 원주캠퍼스] 총학생회 회칙' 원문을 확인했다. 제정 2026.3.17, 전부개정 2026.6.12이고, 부칙에 '명칭·조직은 2026년 3월 1일부터 적용'이 있다. 따라서 2019 공통 회칙은 원주 쪽에서 이미 대체됐다. 강릉캠퍼스 후속 회칙은 미확인이다. 그런데도 LATEST에 content_check=false이고, 이대로면 'C 2026 최신' 폴더에 통합 전 회칙이 최신으로 편입된다. proposed_title도 틀렸다. C에 이 학교 표기가 없으므로 정식 명칭 '국립강릉원주대학교'를 써야 한다(A 원본 표기, C의 [국립창원대학교]·[국립공주대학교] 관행). '[강릉원주대학교]'는 '국립'을 뺐다. (힌트: UNCLEAR 또는 REFERENCE + content_check=true)",
+  "suggested_verdict": "UNCLEAR",
+  "suggested_superseded_by": "",
+  "severity": "mid"
+ },
+ {
+  "file_id": "1hCTEFU4EIgY8nQ6FS_gOWkbTNhMtyul2",
+  "issue": "[중부대 '금산캠퍼스' 총학생회칙 2025.01.01] 캠퍼스 혼동, 중요. 원문 제3조는 '본회는 중부대학교 충청국제캠퍼스 및 고양창의캠퍼스 내에 둔다'이고, 제목은 '학생자치기구 회칙', 출처는 2026학년도 대학요람이다. 금산 전용이 아니라 두 캠퍼스 공통 규정이다. 그렇다면 이 목록에 없는 C '[중부대학교] 총학생회칙 (2024.01.01)' pdf 1CgSaZK_…와 md 1dyXvwcD…도 같은 규정의 구판이므로 OUTDATED → 1hCTEFU4여야 한다. 다른 묶음에서 LATEST로 남았다면 같은 규정에 LATEST가 2개다. 금산 2024 pdf·md의 OUTDATED → 1hCTEFU4는 맞다. (힌트: school을 '중부대학교'(공통)로 바꾸고 [중부대학교] 2024본 판정을 재점검)",
+  "suggested_verdict": "LATEST",
+  "suggested_superseded_by": "",
+  "severity": "mid"
+ },
+ {
+  "file_id": "16x0TXrZdFxufVUKzLZZbmQpfDfV14ehw",
+  "issue": "[상명대 천안 총학생회칙] 날짜 오류, 경미. 천안 캠퍼스 표기는 원문 제3조로 확인된다. 그런데 원문 마지막 부칙은 '이 회칙은 2025년 05월 07일부터 시행한다'이고, 2026.05.07은 원문에 근거가 없다. A 사본 파일명 20260507도 같은 오기로 보인다. version_date는 2025-05-07이 맞고 C 파일명도 고쳐야 한다. 같은 날짜로 적힌 천안 선거시행세칙 1CWIpaOK도 확인이 필요하다. LATEST와 A 사본 DUPLICATE는 그대로 유지한다.",
+  "suggested_verdict": "LATEST",
+  "suggested_superseded_by": "",
+  "severity": "low"
+ },
+ {
+  "file_id": "1j1asNzQUPyp4mQIH7rW87n1JgBjaEJER",
+  "issue": "[신라대 총학생회칙 09.29본] 근거 없음, 경미. reason의 '09.11본과 크기 같음(=동일)'은 사실이 아니다(내용이 다르다). '2026.09.29 개정'은 C 수집일(2026-09-29~30)과 같고 원문 부칙에도 없는 날짜다. 수집일을 개정일로 적었을 가능성이 있다. 이 판이 의결·공포됐는지 확인 전까지 '최신' 단정은 근거가 약하다. content_check=true 유지, version_date 재확인.",
+  "suggested_verdict": "LATEST",
+  "suggested_superseded_by": "",
+  "severity": "low"
+ },
+ {
+  "file_id": "1mpTrW8vwkp2VJY0UBCqKfsoBvyf0v0p9",
+  "issue": "[신라대 재정운용 및 선거시행 세칙 09.29본] 근거 없음, 경미. '크기 같음'을 근거로 썼지만 원문은 09.11본과 다르다. 2026.09.29는 수집일과 같고 원문 부칙은 (2026. 09. 11.)뿐이다. version_date와 시행 여부를 확인해야 한다.",
+  "suggested_verdict": "LATEST",
+  "suggested_superseded_by": "",
+  "severity": "low"
+ },
+ {
+  "file_id": "1OHHb69ThZrAUd-l-uw0FqB-FVpF7rTqB",
+  "issue": "[건국대 규정집 2021] 규칙 위반, 경미. 더 새 묶음은 없고 더 새 단독 총학생회칙(C 2026.09.18)만 있다. 기준4에 따라 content_check=true, confidence low여야 하는데 판정은 false·mid다. 묶음 안 세칙 4종(감사·선거·인권·회의진행)이 2021판이 마지막인지는 원문으로 확인되지 않았다. D docx 1quIfaPC(95,558 B)를 같은 판 ALT_FORMAT으로 본 것도 근거가 파일명뿐이다.",
+  "suggested_verdict": "LATEST",
+  "suggested_superseded_by": "",
+  "severity": "low"
+ },
+ {
+  "file_id": "1RmAQ3Tu8Nj7IwVzCQHmTOD-knuMMj7GN",
+  "issue": "[청운대 총학생회칙·선거규정] 누락 행·LATEST 중복 위험, 경미. 같은 바이트의 '[청운대학교 인천캠퍼스] 총학생회칙' 1E7adKEW(277,282 B pdf)와 인천 선거규정 1IQE7ecT(250,319 B, 1gWh582a와 같음)가 이 목록에 없다. reason대로 홍성·인천 공통 규정이면 인천 표기본 두 개는 각각 DUPLICATE → 1RmAQ3Tu·1gWh582a여야 한다. 다른 묶음에서 '청운대학교 인천캠퍼스' LATEST로 판정됐다면 같은 파일에 LATEST가 2개다.",
+  "suggested_verdict": "LATEST",
+  "suggested_superseded_by": "",
+  "severity": "low"
+ },
+ {
+  "file_id": "1JfpkECyZOIIWduSfVmkiG9PAS-TUQnAn",
+  "issue": "[을지대 총학생회칙] 누락 행·캠퍼스 정보, 경미. 같은 바이트의 '[을지대학교 대전캠퍼스]' 1o8w5W9-(225,321 B pdf) 행이 목록에 없다. 둘 중 하나는 DUPLICATE여야 한다. 을지대는 대전·성남·의정부 다캠퍼스라, 회칙이 대전 전용이면 전교 표기본을 남기는 쪽이 캠퍼스 정보를 잃는다. (힌트: 원문 설치 조항으로 남길 쪽 결정)",
+  "suggested_verdict": "LATEST",
+  "suggested_superseded_by": "",
+  "severity": "low"
+ },
+ {
+  "file_id": "1m1d-nlPH4Q05x1IvuMzKgItc2yFhOSqh",
+  "issue": "[유원대 총학생회칙] 전제 오류, 경미. hwp 크기 일치는 동일성 근거가 못 된다(신라대 두 쌍이 크기는 같고 내용은 달랐다). 아산캠퍼스본 1285gG1a(18,432 B)의 행이 목록에 없다. 원문 대조 전에는 DUPLICATE로 지우지 말고 둘 다 보존해야 한다.",
+  "suggested_verdict": "LATEST",
+  "suggested_superseded_by": "",
+  "severity": "low"
+ },
+ {
+  "file_id": "1KoNedqeDQCXGGWU5fYBEnz6sP0uq90Jf",
+  "issue": "[성균관대 전체학생대표자회의 운영세칙, 개정일 미상] 규칙 불일치, 경미. 날짜 없는 파일인데 content_check=false다. 명지대 자연캠 미상본은 같은 상황에서 true로 두었다(기준7 적용이 일관되지 않다). B 사본 DUPLICATE는 맞다.",
+  "suggested_verdict": "LATEST",
+  "suggested_superseded_by": "",
+  "severity": "low"
+ },
+ {
+  "file_id": "1hdXx7ZQE8VUKI6PezCzj6A9WhNBs56Jq",
+  "issue": "[충북대 총학생회칙] 규칙 불일치, 경미. 같은 판 형식 이본 중 A pdf를 LATEST, C md를 ALT_FORMAT으로 두었다. 국립공주대(C md LATEST, A pdf ALT)·울산과학기술원·국립창원대와 반대이고, 우선순위 C > A·B > D와도 어긋난다. 보존에는 영향이 없다.",
+  "suggested_verdict": "ALT_FORMAT",
+  "suggested_superseded_by": "1f3M8VPf3sM6S7PVwXt1PvkpJ4uosrjg9",
+  "severity": "low"
+ },
+ {
+  "file_id": "1pmwP4U6T5-VjKdJG088_TU2ZOn9q7Pro",
+  "issue": "[한남대 '총학생회칙 등' 요람 발췌] 분류 오류, 경미. '요람 발췌'는 REFERENCE 목록(개정안·대비표·해례본·요약 등)에 없다. 같은 2024.02.13 판 회칙 전문을 담은 pdf라면 ALT_FORMAT → 1hbcW87t가 규칙에 맞다. 총동문회 회칙이 함께 실린 점은 비고로 처리하면 된다. 보존에는 영향이 없다.",
+  "suggested_verdict": "ALT_FORMAT",
+  "suggested_superseded_by": "1hbcW87t2F3ZXZYvU6Mm8tFAYbO5E3SC6",
+  "severity": "low"
+ },
+ {
+  "file_id": "1r5nMRx4mhh85p-CdogpCpY0cP__sLyfA",
+  "issue": "[강원대 삼척 '총학생회칙'] 규정 혼동 가능, 경미. 실체는 '학생자치단체 운영 규칙'이라 대학 규칙일 수 있고, 총학생회칙과 같은 규정인지 불확실하다(기준2에 따르면 content_check). 요약본 1m1QssKM이 '전면개정(안) 요약 (2022.12.02)'로 제정일 12.01 다음 날이라, hwp가 전면개정 전 판인지 후 판인지도 불명이다. 2026 통합 뒤 삼척캠퍼스 후속 규정 여부도 미확인이다.",
+  "suggested_verdict": "LATEST",
+  "suggested_superseded_by": "",
+  "severity": "low"
+ }
+]

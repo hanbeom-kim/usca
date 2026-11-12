@@ -9,7 +9,7 @@ TRASH = '168hACnWXkPfMvlkOdjqFEtlQXlFNUWd7'
 ROOTPATH = {'A': 'Downloads/전총협 정관/최현준 파일/1. 총학생회칙', 'B': 'Downloads/전총협 정관/최현준 파일/2. 세칙 및 규칙, 단위자치규정',
             'C': 'Downloads/전총협 정관/총학생회칙 모음 (2026 최신)', 'D': 'Downloads/전총협 정관/총학생회칙 모음 (outdated)'}
 REF = re.compile(r'개정안|대비표|미발효|해례|부결|미확정|요약|추출|수집 목록|수집목록')
-KEEP = {'LATEST', 'ALT_FORMAT', 'REFERENCE'}
+KEEP = {'LATEST', 'ALT_FORMAT', 'REFERENCE', 'HOLD'}
 done = {r['file_id'] for r in csv.DictReader(open(os.path.join(D, 'moves.csv'), encoding='utf-8'))}
 rows, plan = [], []
 for fid, e in enum.items():
