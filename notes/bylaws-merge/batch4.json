@@ -1,0 +1,1039 @@
+{
+ "(학교미상)": [
+  {
+   "root": "C",
+   "file_id": "13mkzagHwQ7sEtPUJkU2Aw58jcWTHMNHj",
+   "title": "pdf_content.txt",
+   "size": "10048",
+   "ext": "txt",
+   "school": "",
+   "doc": "pdf_content",
+   "date": "",
+   "note": ""
+  },
+  {
+   "root": "C",
+   "file_id": "1r8EG_A6q_NzP-JfYS-ENsbuNkEaPQ_7Y",
+   "title": "election_rules_content.txt",
+   "size": "9882",
+   "ext": "txt",
+   "school": "",
+   "doc": "election_rules_content",
+   "date": "",
+   "note": ""
+  },
+  {
+   "root": "C",
+   "file_id": "1AtI17qb88Z7TQMFkyAgnspFS6174EtwG",
+   "title": "_목록/수집 목록.xlsx",
+   "size": "135193",
+   "ext": "xlsx",
+   "school": "",
+   "doc": "수집 목록",
+   "date": "",
+   "note": ""
+  },
+  {
+   "root": "C",
+   "file_id": "1tKiJK4-pXzH_L5GqJGf6xL6sPUZxHUS-",
+   "title": "_목록/수집 목록.csv",
+   "size": "299905",
+   "ext": "csv",
+   "school": "",
+   "doc": "수집 목록",
+   "date": "",
+   "note": ""
+  },
+  {
+   "root": "C",
+   "file_id": "1RIFjj6mVxNufcCh-pvjTegBp6OFkkHJ4",
+   "title": "_목록/수집 목록.md",
+   "size": "34500",
+   "ext": "md",
+   "school": "",
+   "doc": "수집 목록",
+   "date": "",
+   "note": ""
+  },
+  {
+   "root": "C",
+   "file_id": "1KYFRz56Rs1_MF76oi81G306AZghepGnG",
+   "title": "_신구비교/00_요약(11개교).md",
+   "size": "233962",
+   "ext": "md",
+   "school": "",
+   "doc": "00_요약(11개교)",
+   "date": "",
+   "note": ""
+  }
+ ],
+ "UNIST": [
+  {
+   "root": "A",
+   "file_id": "1fBK1m1DpG7t7QQlwxht1JwVT7-IM8B2X",
+   "title": "20240328_UNIST 학부 총학생회칙.pdf",
+   "size": "175940",
+   "ext": "pdf",
+   "school": "UNIST",
+   "doc": "학부 총학생회칙",
+   "date": "2024-03-28",
+   "note": ""
+  }
+ ],
+ "공주대학교": [
+  {
+   "root": "A",
+   "file_id": "1pUYs911NS65Jjn-OmyhczFyUYLX0SWsh",
+   "title": "20251202_공주대학교_총학생회칙.pdf",
+   "size": "195751",
+   "ext": "pdf",
+   "school": "공주대학교",
+   "doc": "총학생회칙",
+   "date": "2025-12-02",
+   "note": ""
+  },
+  {
+   "root": "C",
+   "file_id": "1kjlHOV89AiLLD0jbFI6Yr4cRQsj-SkJB",
+   "title": "[국립공주대학교] 총학생회칙 (2025.12.02 개정).md",
+   "size": "41456",
+   "ext": "md",
+   "school": "국립공주대학교",
+   "doc": "총학생회칙",
+   "date": "2025-12-02",
+   "note": "2025.12.02 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "1NERa5jZ-pospiXLv_uYJtuUfI9mjAxcs",
+   "title": "[국립공주대학교] 선거시행세칙 (2025.12.02 개정).md",
+   "size": "51994",
+   "ext": "md",
+   "school": "국립공주대학교",
+   "doc": "선거시행세칙",
+   "date": "2025-12-02",
+   "note": "2025.12.02 개정"
+  }
+ ],
+ "광주교육대학교": [
+  {
+   "root": "C",
+   "file_id": "1BL3UOoASEesP6ufVGhFxjEGm9Qln27R1",
+   "title": "[광주교육대학교] 총학생회칙 개정안 (2026.09.02 전학대회 상정, 제60조 사퇴 신설 등).pdf",
+   "size": "735946",
+   "ext": "pdf",
+   "school": "광주교육대학교",
+   "doc": "총학생회칙 개정안",
+   "date": "2026-09-02",
+   "note": "2026.09.02 전학대회 상정, 제60조 사퇴 신설 등"
+  },
+  {
+   "root": "C",
+   "file_id": "1RKA3lo7tP4O2wQzVm4ZoD2FltxT8m_PS",
+   "title": "[광주교육대학교] 총학생회칙 (2025.03.05 개정).hwp",
+   "size": "86016",
+   "ext": "hwp",
+   "school": "광주교육대학교",
+   "doc": "총학생회칙",
+   "date": "2025-03-05",
+   "note": "2025.03.05 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "1FjQCH__m-X_aIrDdkAv8oukzHxz36LM2",
+   "title": "[광주교육대학교] 총학생회칙 (2026.03.05 개정, 2026 하반기 전학대회 자료집 발췌).pdf",
+   "size": "594965",
+   "ext": "pdf",
+   "school": "광주교육대학교",
+   "doc": "총학생회칙",
+   "date": "2026-03-05",
+   "note": "2026.03.05 개정, 2026 하반기 전학대회 자료집 발췌"
+  },
+  {
+   "root": "C",
+   "file_id": "1Pto3IlpeSnJB-D2o0nsLeD3hFUq54C5L",
+   "title": "[광주교육대학교] 선거시행세칙 (2020.10.12 개정).pdf",
+   "size": "182362",
+   "ext": "pdf",
+   "school": "광주교육대학교",
+   "doc": "선거시행세칙",
+   "date": "2020-10-12",
+   "note": "2020.10.12 개정"
+  }
+ ],
+ "단국대학교": [
+  {
+   "root": "C",
+   "file_id": "1ar4ZTEqzRZUIq_XIi2m1RC1RVoa0sHPU",
+   "title": "[단국대학교] 학생자치단체 운영규정 (2025.02.20 개정, 총학생회칙 아님-대학 규정집).pdf",
+   "size": "77524",
+   "ext": "pdf",
+   "school": "단국대학교",
+   "doc": "학생자치단체 운영규정",
+   "date": "2025-02-20",
+   "note": "2025.02.20 개정, 총학생회칙 아님-대학 규정집"
+  },
+  {
+   "root": "C",
+   "file_id": "1o8MzRT7WCSBMmyN-tuBoaA-U8sDXaLny",
+   "title": "[단국대학교] 학생자치단체운영 규정 (2025.02.20 개정, 대학 규정·총학생회칙 아님).pdf",
+   "size": "77524",
+   "ext": "pdf",
+   "school": "단국대학교",
+   "doc": "학생자치단체운영 규정",
+   "date": "2025-02-20",
+   "note": "2025.02.20 개정, 대학 규정·총학생회칙 아님"
+  }
+ ],
+ "덕성여자대학교": [
+  {
+   "root": "A",
+   "file_id": "1tfd7SQrojajva7a5PI292nkjN3ovkglV",
+   "title": "20241007_덕성여자대학교 총학생회칙.pdf",
+   "size": "665954",
+   "ext": "pdf",
+   "school": "덕성여자대학교",
+   "doc": "총학생회칙",
+   "date": "2024-10-07",
+   "note": ""
+  },
+  {
+   "root": "C",
+   "file_id": "19MgipwE77vUi7h8dKYf2mov2QXBc-d8E",
+   "title": "[덕성여자대학교] 선거시행세칙 (2018.07.30 개정).hwp",
+   "size": "49152",
+   "ext": "hwp",
+   "school": "덕성여자대학교",
+   "doc": "선거시행세칙",
+   "date": "2018-07-30",
+   "note": "2018.07.30 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "1-fCgEmOgEKDwI9lKwUVGzO5hd9lofLz5",
+   "title": "[덕성여자대학교] 학생자치단체설립·운영및활동규정 (2022.07.01 개정).hwp",
+   "size": "67072",
+   "ext": "hwp",
+   "school": "덕성여자대학교",
+   "doc": "학생자치단체설립·운영및활동규정",
+   "date": "2022-07-01",
+   "note": "2022.07.01 개정"
+  }
+ ],
+ "부산대학교": [
+  {
+   "root": "A",
+   "file_id": "1XBeg_MNL90pRGLWoBJMy66XYik_uyMHP",
+   "title": "20251108_부산대학교_총학생회칙.pdf",
+   "size": "487191",
+   "ext": "pdf",
+   "school": "부산대학교",
+   "doc": "총학생회칙",
+   "date": "2025-11-08",
+   "note": ""
+  },
+  {
+   "root": "C",
+   "file_id": "1f4se0Ar3sM6S7PVwXt1PvkpJ4uosrjg9",
+   "title": "[부산대학교] 선거시행세칙 (2025.11.10 개정).pdf",
+   "size": "521355",
+   "ext": "pdf",
+   "school": "부산대학교",
+   "doc": "선거시행세칙",
+   "date": "2025-11-10",
+   "note": "2025.11.10 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "1WV5xauLwhA2CoNcNB3fXVhkAmFEgOBmJ",
+   "title": "[부산대학교] 총학생회칙 (2025.11.08 개정).pdf",
+   "size": "487191",
+   "ext": "pdf",
+   "school": "부산대학교",
+   "doc": "총학생회칙",
+   "date": "2025-11-08",
+   "note": "2025.11.08 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "1fz_4zsvnLXP7CkLNzhRLbYmQv3cdpPTW",
+   "title": "[부산대학교] 재정운용세칙 (2026.09.08 개정).pdf",
+   "size": "374183",
+   "ext": "pdf",
+   "school": "부산대학교",
+   "doc": "재정운용세칙",
+   "date": "2026-09-08",
+   "note": "2026.09.08 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "1ysZZbM94ayuiNwPWmWqTsawvmerc3V3w",
+   "title": "[부산대학교] 감사시행세칙 (2026.09.08 개정).pdf",
+   "size": "344066",
+   "ext": "pdf",
+   "school": "부산대학교",
+   "doc": "감사시행세칙",
+   "date": "2026-09-08",
+   "note": "2026.09.08 개정"
+  }
+ ],
+ "상명대학교": [
+  {
+   "root": "A",
+   "file_id": "1eMg5G8MyFCHWRU0LRFp8rt0bCRfQl8rD",
+   "title": "20260507_상명대학교_총학생회칙.pdf",
+   "size": "121023",
+   "ext": "pdf",
+   "school": "상명대학교",
+   "doc": "총학생회칙",
+   "date": "2026-05-07",
+   "note": ""
+  },
+  {
+   "root": "C",
+   "file_id": "1XnHOx-USV-6ODqTHWOLKrMi3Xsy23bqg",
+   "title": "[상명대학교] 총학생회선거 시행세칙 (2025.09.25 개정).pdf",
+   "size": "114155",
+   "ext": "pdf",
+   "school": "상명대학교",
+   "doc": "총학생회선거 시행세칙",
+   "date": "2025-09-25",
+   "note": "2025.09.25 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "16x0TXrZdFxufVUKzLZZbmQpfDfV14ehw",
+   "title": "[상명대학교 천안캠퍼스] 총학생회칙 (2026.05.07 개정).pdf",
+   "size": "121023",
+   "ext": "pdf",
+   "school": "상명대학교 천안캠퍼스",
+   "doc": "총학생회칙",
+   "date": "2026-05-07",
+   "note": "2026.05.07 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "1qfJFU5FlCpI67-kvIzJ3tnam2xaM4Cir",
+   "title": "[상명대학교] 총학생회칙 (2025.09.25 개정).hwpx",
+   "size": "58428",
+   "ext": "hwpx",
+   "school": "상명대학교",
+   "doc": "총학생회칙",
+   "date": "2025-09-25",
+   "note": "2025.09.25 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "1b8Jiu-PGDcCEVCywFUbXO9pw-243jKU9",
+   "title": "[상명대학교] 총학생회칙 (2025.09.25 개정).pdf",
+   "size": "121211",
+   "ext": "pdf",
+   "school": "상명대학교",
+   "doc": "총학생회칙",
+   "date": "2025-09-25",
+   "note": "2025.09.25 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "1w_wjUm0x-RN6kaoQ_qY7lGJSOgiiDeO-",
+   "title": "[상명대학교 천안캠퍼스] 감사 시행세칙 (2023.12.29 개정).pdf",
+   "size": "99177",
+   "ext": "pdf",
+   "school": "상명대학교 천안캠퍼스",
+   "doc": "감사 시행세칙",
+   "date": "2023-12-29",
+   "note": "2023.12.29 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "1CWIpaOKjDoIIADtu-Qe9-jXqr6hpLubl",
+   "title": "[상명대학교 천안캠퍼스] 총학생회선거 시행세칙 (2026.05.07 개정).pdf",
+   "size": "126235",
+   "ext": "pdf",
+   "school": "상명대학교 천안캠퍼스",
+   "doc": "총학생회선거 시행세칙",
+   "date": "2026-05-07",
+   "note": "2026.05.07 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "1QS9vzBgU9-gonw6550Pf1_5hU5S_-h-e",
+   "title": "[상명대학교] 총학생회선거 시행세칙 (2025.09.25 개정).hwpx",
+   "size": "55795",
+   "ext": "hwpx",
+   "school": "상명대학교",
+   "doc": "총학생회선거 시행세칙",
+   "date": "2025-09-25",
+   "note": "2025.09.25 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "1TfaPlk5lCdKnVbEfeZhMk-rhSpnLL0uZ",
+   "title": "[상명대학교 천안캠퍼스] 학생회비 수납 및 환불 기준 세칙 (2025.03.27 개정).pdf",
+   "size": "57269",
+   "ext": "pdf",
+   "school": "상명대학교 천안캠퍼스",
+   "doc": "학생회비 수납 및 환불 기준 세칙",
+   "date": "2025-03-27",
+   "note": "2025.03.27 개정"
+  }
+ ],
+ "서울대학교": [
+  {
+   "root": "A",
+   "file_id": "1xztFgLT109T4U3aPlryRJk_L8tlHkttu",
+   "title": "20230320_서울대학교 총학생회칙.pdf",
+   "size": "167189",
+   "ext": "pdf",
+   "school": "서울대학교",
+   "doc": "총학생회칙",
+   "date": "2023-03-20",
+   "note": ""
+  },
+  {
+   "root": "C",
+   "file_id": "1U9EjXmHKU_AgVGpW7DJQBlif7IvcaVOT",
+   "title": "[서울대학교] 총학생회 규정집 (2026.09.06 개정).pdf",
+   "size": "1346716",
+   "ext": "pdf",
+   "school": "서울대학교",
+   "doc": "총학생회 규정집",
+   "date": "2026-09-06",
+   "note": "2026.09.06 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "175yug5btGRFXMRrpadiJlDr04zcUvCW4",
+   "title": "[서울대학교] 총학생회칙 (2026.09.04 개정).pdf",
+   "size": "626386",
+   "ext": "pdf",
+   "school": "서울대학교",
+   "doc": "총학생회칙",
+   "date": "2026-09-04",
+   "note": "2026.09.04 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "1WkkKFHh0BljuPLW74b85KvOfNc2DEb-O",
+   "title": "[서울대학교] 총학생회칙 (2026.09.04 개정).md",
+   "size": "89597",
+   "ext": "md",
+   "school": "서울대학교",
+   "doc": "총학생회칙",
+   "date": "2026-09-04",
+   "note": "2026.09.04 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "1_HVZP_J3SgM7EfLQaLfOWuQO1FFT0Cmb",
+   "title": "_신구비교/[서울대학교] 신구비교.md",
+   "size": "37505",
+   "ext": "md",
+   "school": "서울대학교",
+   "doc": "신구비교",
+   "date": "",
+   "note": ""
+  },
+  {
+   "root": "D",
+   "file_id": "1L1WptQVleRfNE3xl6K9QDSxNQmXOjl4e",
+   "title": "[서울대] 총학생회칙_20230320 개정.pdf",
+   "size": "167189",
+   "ext": "pdf",
+   "school": "서울대학교",
+   "doc": "총학생회칙 20230320 개정",
+   "date": "2023-03-20",
+   "note": ""
+  },
+  {
+   "root": "D",
+   "file_id": "1sFAWho8XVELI8HEP3mQhUtbK8zx-FMXQ",
+   "title": "[서울대] 총학생회칙_20230320 개정.hwp",
+   "size": "100864",
+   "ext": "hwp",
+   "school": "서울대학교",
+   "doc": "총학생회칙 20230320 개정",
+   "date": "2023-03-20",
+   "note": ""
+  }
+ ],
+ "성균관대학교": [
+  {
+   "root": "A",
+   "file_id": "1mhOE2ebH32Igo-eWQitzdw_0sY_kpOGO",
+   "title": "20231030_성균관대학교 총학생회칙.pdf",
+   "size": "440663",
+   "ext": "pdf",
+   "school": "성균관대학교",
+   "doc": "총학생회칙",
+   "date": "2023-10-30",
+   "note": ""
+  },
+  {
+   "root": "A",
+   "file_id": "15XaPL7N56YeU2TNWhRpvBTsgehU6IaRB",
+   "title": "20221031_성균관대학교 총학생회칙.pdf",
+   "size": "206611",
+   "ext": "pdf",
+   "school": "성균관대학교",
+   "doc": "총학생회칙",
+   "date": "2022-10-31",
+   "note": ""
+  },
+  {
+   "root": "A",
+   "file_id": "1HdvZnzkwgFf7ppv9d1KyvHVUngrbWpmJ",
+   "title": "20240909_성균관대학교 총학생회칙.pdf",
+   "size": "257017",
+   "ext": "pdf",
+   "school": "성균관대학교",
+   "doc": "총학생회칙",
+   "date": "2024-09-09",
+   "note": ""
+  },
+  {
+   "root": "A",
+   "file_id": "15opTfBmrZc47rx7dWV3f4eqP73AyzNHn",
+   "title": "20251103_성균관대학교_총학생회칙.pdf",
+   "size": "296072",
+   "ext": "pdf",
+   "school": "성균관대학교",
+   "doc": "총학생회칙",
+   "date": "2025-11-03",
+   "note": ""
+  },
+  {
+   "root": "B",
+   "file_id": "1Wl5QPLQpl0ALr6jghGNuydHrxxPtxM_3",
+   "title": "일자미상_성균관대학교_전체학생대표자회의_운영세칙.pdf",
+   "size": "63788",
+   "ext": "pdf",
+   "school": "성균관대학교",
+   "doc": "전체학생대표자회의 운영세칙",
+   "date": "",
+   "note": ""
+  },
+  {
+   "root": "C",
+   "file_id": "1ZUFGPm9BySteGbPqEX6vLlE7cUIFDgFD",
+   "title": "[성균관대학교] 재정운용세칙 (2023.10.23 개정).pdf",
+   "size": "191306",
+   "ext": "pdf",
+   "school": "성균관대학교",
+   "doc": "재정운용세칙",
+   "date": "2023-10-23",
+   "note": "2023.10.23 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "12RvXYp0ymsP_ftL5xx5rvThvp4Qz4X-A",
+   "title": "[성균관대학교] 총학생회칙 (2025.11.03 개정).pdf",
+   "size": "296072",
+   "ext": "pdf",
+   "school": "성균관대학교",
+   "doc": "총학생회칙",
+   "date": "2025-11-03",
+   "note": "2025.11.03 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "1b7ZenbAftz9Gwm6zYXAYNeC1KNHZOBVq",
+   "title": "[성균관대학교 자연과학캠퍼스] 총학생회 선거운동규칙 (2025.11.05 개정).pdf",
+   "size": "163336",
+   "ext": "pdf",
+   "school": "성균관대학교 자연과학캠퍼스",
+   "doc": "총학생회 선거운동규칙",
+   "date": "2025-11-05",
+   "note": "2025.11.05 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "1Lwrfm_9QYU_aZuN946L23h6v9IEiThS5",
+   "title": "[성균관대학교 인문사회과학캠퍼스] 총학생회 선거운동규칙 (2025.11.05 개정).pdf",
+   "size": "165774",
+   "ext": "pdf",
+   "school": "성균관대학교 인문사회과학캠퍼스",
+   "doc": "총학생회 선거운동규칙",
+   "date": "2025-11-05",
+   "note": "2025.11.05 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "1NAuodr_gNysO0cWQsaGZHQXb6dHiJyHC",
+   "title": "[성균관대학교] 총학생회 선거시행세칙 (2025.10.31 개정).pdf",
+   "size": "239698",
+   "ext": "pdf",
+   "school": "성균관대학교",
+   "doc": "총학생회 선거시행세칙",
+   "date": "2025-10-31",
+   "note": "2025.10.31 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "1KoNedqeDQCXGGWU5fYBEnz6sP0uq90Jf",
+   "title": "[성균관대학교] 전체학생대표자회의 운영세칙 (개정일 미상).pdf",
+   "size": "63788",
+   "ext": "pdf",
+   "school": "성균관대학교",
+   "doc": "전체학생대표자회의 운영세칙",
+   "date": "",
+   "note": "개정일 미상"
+  },
+  {
+   "root": "C",
+   "file_id": "1r9rkXbG4uicbdXZKOvygEnICeBTa7lox",
+   "title": "[성균관대학교] 학생회비 운용 가이드라인 (2023.07.17 채택).pdf",
+   "size": "770595",
+   "ext": "pdf",
+   "school": "성균관대학교",
+   "doc": "학생회비 운용 가이드라인",
+   "date": "2023-07-17",
+   "note": "2023.07.17 채택"
+  },
+  {
+   "root": "C",
+   "file_id": "1FVtOCwqrCcepbVGcCXULGqAGvkv51mn5",
+   "title": "_신구비교/[성균관대학교] 신구비교.md",
+   "size": "34118",
+   "ext": "md",
+   "school": "성균관대학교",
+   "doc": "신구비교",
+   "date": "",
+   "note": ""
+  },
+  {
+   "root": "D",
+   "file_id": "1Q8LV7xc4G73EcC5vCJPr-q7Na4MwVmdS",
+   "title": "[성균관대] 총학생회_선거시행세칙_(일부개정_2022.10.30.).pdf",
+   "size": "161292",
+   "ext": "pdf",
+   "school": "성균관대학교",
+   "doc": "총학생회 선거시행세칙 (일부개정 2022.10.30.)",
+   "date": "2022-10-30",
+   "note": ""
+  },
+  {
+   "root": "D",
+   "file_id": "1gCOpNAv4JTsrtNLZa_12Hsli4H6dAI8g",
+   "title": "[성균관대] 총학생회칙_(전부개정_2022.10.31.) (1).pdf",
+   "size": "206611",
+   "ext": "pdf",
+   "school": "성균관대학교",
+   "doc": "총학생회칙 (전부개정 2022.10.31.) (1)",
+   "date": "2022-10-31",
+   "note": ""
+  }
+ ],
+ "신한대학교": [
+  {
+   "root": "A",
+   "file_id": "1S7Dnh5wpjUZjX4IWJwcPrMbPN_izD2Ls",
+   "title": "20251219_신한대학교_총학생회칙.pdf",
+   "size": "223707",
+   "ext": "pdf",
+   "school": "신한대학교",
+   "doc": "총학생회칙",
+   "date": "2025-12-19",
+   "note": ""
+  },
+  {
+   "root": "C",
+   "file_id": "1Uf2qqroPOVQgg0IPWwQdHSV6aHyy_QDi",
+   "title": "[신한대학교] 재정운용세칙 (2026.04.03 개정).pdf",
+   "size": "124855",
+   "ext": "pdf",
+   "school": "신한대학교",
+   "doc": "재정운용세칙",
+   "date": "2026-04-03",
+   "note": "2026.04.03 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "16HQZxtFlf0RBpW2EcQFkYJuEoIeglKaR",
+   "title": "[신한대학교] 총학생회칙 (2026.04.03 개정).pdf",
+   "size": "238731",
+   "ext": "pdf",
+   "school": "신한대학교",
+   "doc": "총학생회칙",
+   "date": "2026-04-03",
+   "note": "2026.04.03 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "1QfvT8rr7j9OTnV7k907BVY0gObJreMRw",
+   "title": "[신한대학교] 감사운영세칙 (2026.06.22 개정).pdf",
+   "size": "254997",
+   "ext": "pdf",
+   "school": "신한대학교",
+   "doc": "감사운영세칙",
+   "date": "2026-06-22",
+   "note": "2026.06.22 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "17zL-M41LKn-aZuzYPGDRTYQne6MGEitY",
+   "title": "[신한대학교] 선거시행세칙 (2025.12.19 개정).pdf",
+   "size": "210994",
+   "ext": "pdf",
+   "school": "신한대학교",
+   "doc": "선거시행세칙",
+   "date": "2025-12-19",
+   "note": "2025.12.19 개정"
+  }
+ ],
+ "영남신학대학교": [
+  {
+   "root": "A",
+   "file_id": "1gYcGD4kvNaUfg6e7qcCN2n4Sk_rWJ_KV",
+   "title": "20080416_영남신학대학교 총학생회칙.pdf",
+   "size": "93417",
+   "ext": "pdf",
+   "school": "영남신학대학교",
+   "doc": "총학생회칙",
+   "date": "2008-04-16",
+   "note": ""
+  },
+  {
+   "root": "C",
+   "file_id": "15vGyxhuqZyq8lgJiDfCOr_h-0_nZpcKC",
+   "title": "[영남신학대학교] 총학생회칙 (2021.12.10 개정).pdf",
+   "size": "98598",
+   "ext": "pdf",
+   "school": "영남신학대학교",
+   "doc": "총학생회칙",
+   "date": "2021-12-10",
+   "note": "2021.12.10 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "1gmsn-nd1c5NXjR2FNIgMsktwO-vy-Dvj",
+   "title": "[영남신학대학교] 총학생회칙 개정안 (2025.12.04 개정).pdf",
+   "size": "320012",
+   "ext": "pdf",
+   "school": "영남신학대학교",
+   "doc": "총학생회칙 개정안",
+   "date": "2025-12-04",
+   "note": "2025.12.04 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "1nzo6vBH--0GOiIw9PkbnK_Q6rYNzT5S_",
+   "title": "[영남신학대학교] 총학생회칙 (2008.04.16 개정).md",
+   "size": "29445",
+   "ext": "md",
+   "school": "영남신학대학교",
+   "doc": "총학생회칙",
+   "date": "2008-04-16",
+   "note": "2008.04.16 개정"
+  }
+ ],
+ "영산대학교": [
+  {
+   "root": "A",
+   "file_id": "1QY2pgN27RNBasKIeFMDDK8QyoigonJG3",
+   "title": "20230301_영산대학교 학생회선거 규정.pdf",
+   "size": "86019",
+   "ext": "pdf",
+   "school": "영산대학교",
+   "doc": "학생회선거 규정",
+   "date": "2023-03-01",
+   "note": ""
+  },
+  {
+   "root": "A",
+   "file_id": "1JhW6KUkmEtJQ0QxFrply-Arg6iaDs4P2",
+   "title": "20230301_영산대학교 총학생회칙.pdf",
+   "size": "92695",
+   "ext": "pdf",
+   "school": "영산대학교",
+   "doc": "총학생회칙",
+   "date": "2023-03-01",
+   "note": ""
+  },
+  {
+   "root": "C",
+   "file_id": "1wqGtzevAbfOJMgQyrV4fmK-9PQ2FIkuV",
+   "title": "[영산대학교] 총학생회칙 (2023.03.01 개정).pdf",
+   "size": "92695",
+   "ext": "pdf",
+   "school": "영산대학교",
+   "doc": "총학생회칙",
+   "date": "2023-03-01",
+   "note": "2023.03.01 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "10_Zklaue3XZfNxg0yPFNeVglGskedYQQ",
+   "title": "[영산대학교] 학생회선거규정 (2023.03.01 개정).pdf",
+   "size": "86019",
+   "ext": "pdf",
+   "school": "영산대학교",
+   "doc": "학생회선거규정",
+   "date": "2023-03-01",
+   "note": "2023.03.01 개정"
+  }
+ ],
+ "유원대학교": [
+  {
+   "root": "C",
+   "file_id": "1m1d-nlPH4Q05x1IvuMzKgItc2yFhOSqh",
+   "title": "[유원대학교] 총학생회칙 (2016.09.01 개정).hwp",
+   "size": "18432",
+   "ext": "hwp",
+   "school": "유원대학교",
+   "doc": "총학생회칙",
+   "date": "2016-09-01",
+   "note": "2016.09.01 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "1285gG1aTYLxcIVvg6QhnMJvlBQT4SMce",
+   "title": "[유원대학교 아산캠퍼스] 총학생회칙 (2016.09.01 개정).hwp",
+   "size": "18432",
+   "ext": "hwp",
+   "school": "유원대학교 아산캠퍼스",
+   "doc": "총학생회칙",
+   "date": "2016-09-01",
+   "note": "2016.09.01 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "17Z-AjZGNz17USXZiLXfvizARfj4rq9sH",
+   "title": "[유원대학교] 선거규정 (2024.03.01 개정).pdf",
+   "size": "87069",
+   "ext": "pdf",
+   "school": "유원대학교",
+   "doc": "선거규정",
+   "date": "2024-03-01",
+   "note": "2024.03.01 개정"
+  }
+ ],
+ "인천가톨릭대학교": [
+  {
+   "root": "C",
+   "file_id": "19JYkD_GSzv2CiRQR8v-e-luO6YcALt1-",
+   "title": "[인천가톨릭대학교 송도국제캠퍼스] 총학생회칙 (2025.03.07 개정).hwp",
+   "size": "146944",
+   "ext": "hwp",
+   "school": "인천가톨릭대학교 송도국제캠퍼스",
+   "doc": "총학생회칙",
+   "date": "2025-03-07",
+   "note": "2025.03.07 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "10rMkZacwZkuYqz3_qAEJ86sduZe_ZwGx",
+   "title": "[인천가톨릭대학교 송도국제캠퍼스] 총학생회칙 (2025.03.07 개정).pdf",
+   "size": "132954",
+   "ext": "pdf",
+   "school": "인천가톨릭대학교 송도국제캠퍼스",
+   "doc": "총학생회칙",
+   "date": "2025-03-07",
+   "note": "2025.03.07 개정"
+  }
+ ],
+ "충북도립대학교": [
+  {
+   "root": "A",
+   "file_id": "1s-wQRW4MNSYw1-VqYpU2Y7IDIMFtQ_uM",
+   "title": "20190101_충북도립대학교 총학생회칙.pdf",
+   "size": "110220",
+   "ext": "pdf",
+   "school": "충북도립대학교",
+   "doc": "총학생회칙",
+   "date": "2019-01-01",
+   "note": ""
+  },
+  {
+   "root": "A",
+   "file_id": "1Td47nu2hvHvNufyN2dAW6KDdwUtDT1jv",
+   "title": "20210504_충북도립대학교 총학생회칙.pdf",
+   "size": "116617",
+   "ext": "pdf",
+   "school": "충북도립대학교",
+   "doc": "총학생회칙",
+   "date": "2021-05-04",
+   "note": ""
+  },
+  {
+   "root": "A",
+   "file_id": "18LZoXId8ydQ2EAoklvj4XaH_AJA7z1Dj",
+   "title": "20200504_충북도립대학교 총학생회칙.pdf",
+   "size": "110893",
+   "ext": "pdf",
+   "school": "충북도립대학교",
+   "doc": "총학생회칙",
+   "date": "2020-05-04",
+   "note": ""
+  }
+ ],
+ "한국공학대학교": [
+  {
+   "root": "A",
+   "file_id": "124YulGMe0yP02MfEovfPm0ij-LN1rAB5",
+   "title": "20260415_한국공학대학교_총학생회칙.pdf",
+   "size": "588884",
+   "ext": "pdf",
+   "school": "한국공학대학교",
+   "doc": "총학생회칙",
+   "date": "2026-04-15",
+   "note": ""
+  },
+  {
+   "root": "C",
+   "file_id": "1F1Duf68v4wY_ClaoqwKZs1Fu2TPuXYMy",
+   "title": "[한국공학대학교] 총학생회칙 (2026.04.15 개정).hwp",
+   "size": "237056",
+   "ext": "hwp",
+   "school": "한국공학대학교",
+   "doc": "총학생회칙",
+   "date": "2026-04-15",
+   "note": "2026.04.15 개정"
+  }
+ ],
+ "홍익대학교": [
+  {
+   "root": "A",
+   "file_id": "17YcB5Es7mST7O4ypo74VMMFoq7v8l3SZ",
+   "title": "20210413 홍익대학교 총학생회칙.pdf",
+   "size": "325402",
+   "ext": "pdf",
+   "school": "홍익대학교",
+   "doc": "총학생회칙",
+   "date": "2021-04-13",
+   "note": ""
+  },
+  {
+   "root": "A",
+   "file_id": "1S1yabESeytigSW2iy3fga2IrYrbwToaZ",
+   "title": "20250407_홍익대학교 총학생회칙.pdf",
+   "size": "473991",
+   "ext": "pdf",
+   "school": "홍익대학교",
+   "doc": "총학생회칙",
+   "date": "2025-04-07",
+   "note": ""
+  },
+  {
+   "root": "C",
+   "file_id": "1MAv0MTN7XmVfZgfJuGew4IjPj6npjs5p",
+   "title": "[홍익대학교] 2026학년도 재선거 세부시행규칙 (2025.12.09 개정).pdf",
+   "size": "167952",
+   "ext": "pdf",
+   "school": "홍익대학교",
+   "doc": "2026학년도 재선거 세부시행규칙",
+   "date": "2025-12-09",
+   "note": "2025.12.09 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "16QbKoqB_tQTczCnAe-ta7itA2wcrtv5I",
+   "title": "[홍익대학교] 2026학년도 보궐선거 세부시행규칙 (2026.03.23 개정).pdf",
+   "size": "172617",
+   "ext": "pdf",
+   "school": "홍익대학교",
+   "doc": "2026학년도 보궐선거 세부시행규칙",
+   "date": "2026-03-23",
+   "note": "2026.03.23 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "16p_eH6eQmxzW704JS3sB38K9if9XOY2H",
+   "title": "[홍익대학교] 총학생회칙 (2025.04.07 개정).pdf",
+   "size": "473991",
+   "ext": "pdf",
+   "school": "홍익대학교",
+   "doc": "총학생회칙",
+   "date": "2025-04-07",
+   "note": "2025.04.07 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "1rj50y5JyVmQVd7fOXj1gaZGlsCHNJM5C",
+   "title": "[홍익대학교] 총졸업준비위원회칙 (2024.04.26 개정).pdf",
+   "size": "115447",
+   "ext": "pdf",
+   "school": "홍익대학교",
+   "doc": "총졸업준비위원회칙",
+   "date": "2024-04-26",
+   "note": "2024.04.26 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "1Iw5r4npci1se-iZW3wteEcGLGq5kTb6y",
+   "title": "[홍익대학교] 2026학년도 총선거 세부시행규칙 (2025.11.19 개정).pdf",
+   "size": "174864",
+   "ext": "pdf",
+   "school": "홍익대학교",
+   "doc": "2026학년도 총선거 세부시행규칙",
+   "date": "2025-11-19",
+   "note": "2025.11.19 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "1DU8nyc_PYqTt4V8kIXw2ufwC73g1yOR6",
+   "title": "[홍익대학교] 총선거세칙 (2025.04.07 개정).pdf",
+   "size": "272383",
+   "ext": "pdf",
+   "school": "홍익대학교",
+   "doc": "총선거세칙",
+   "date": "2025-04-07",
+   "note": "2025.04.07 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "12_wHXmpDolWWTnbnZeDyCpxC2Ly8pAF5",
+   "title": "[홍익대학교] 회의진행세칙 (2025.04.07 개정).pdf",
+   "size": "182559",
+   "ext": "pdf",
+   "school": "홍익대학교",
+   "doc": "회의진행세칙",
+   "date": "2025-04-07",
+   "note": "2025.04.07 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "1gTVbIACnnIkQfuseTzQ-gSvTkWVQFbzu",
+   "title": "[홍익대학교] 재정운용세칙 (2025.04.07 개정).pdf",
+   "size": "200817",
+   "ext": "pdf",
+   "school": "홍익대학교",
+   "doc": "재정운용세칙",
+   "date": "2025-04-07",
+   "note": "2025.04.07 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "1m-D_GGZQsQccPW_C3cbLvq8PrwJnGXT4",
+   "title": "[홍익대학교] 사무처리세칙 (2022.10.04 개정).pdf",
+   "size": "158816",
+   "ext": "pdf",
+   "school": "홍익대학교",
+   "doc": "사무처리세칙",
+   "date": "2022-10-04",
+   "note": "2022.10.04 개정"
+  },
+  {
+   "root": "C",
+   "file_id": "1YdDWDpTgwbjfOtpI3sc0L3YuD5K0gnF9",
+   "title": "_신구비교/[홍익대학교] 신구비교.md",
+   "size": "24450",
+   "ext": "md",
+   "school": "홍익대학교",
+   "doc": "신구비교",
+   "date": "",
+   "note": ""
+  },
+  {
+   "root": "D",
+   "file_id": "1oKNY2BPd0phWiE73sq3i8xlqGt1Xf81Z",
+   "title": "[홍익대] 총학생회칙 21차 개정안 [21.04.13].pdf",
+   "size": "325402",
+   "ext": "pdf",
+   "school": "홍익대학교",
+   "doc": "총학생회칙 21차 개정안 [21.04.13]",
+   "date": "2021-04-13",
+   "note": ""
+  }
+ ]
+}
