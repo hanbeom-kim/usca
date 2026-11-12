@@ -1,0 +1,412 @@
+school,doc,version_date,ext,verdict,source,final_title,file_id,scope_note,reason
+,수집 목록,,xlsx,REFERENCE,내 모음,수집 목록.xlsx,1AtI17qb88Z7TQMFkyAgnspFS6174EtwG,,_목록/ 수집 목록(xlsx)
+,수집 목록,,csv,REFERENCE,내 모음,수집 목록.csv,1tKiJK4-pXzH_L5GqJGf6xL6sPUZxHUS-,,_목록/ 수집 목록(csv)
+,수집 목록,,md,REFERENCE,내 모음,수집 목록.md,1RIFjj6mVxNufcCh-pvjTegBp6OFkkHJ4,,_목록/ 수집 목록(md)
+,신구비교 요약,,md,REFERENCE,내 모음,00_요약(11개교).md,1KYFRz56Rs1_MF76oi81G306AZghepGnG,,_신구비교/ 11개교 요약 md
+가야대학교,총학생회칙,2026-09-28,pdf,REFERENCE,내 모음,"[가야대학교] 총학생회칙 (개정안, 2026.09.28 찬반투표 게시본 - 미확정).pdf",1XlB5WV_3WQNJ9pD5pPsk_ifFw1zIX5JC,,판정 대상 밖(C 단독판)
+가야대학교,총학생회칙 신구조문 대비표,2004-03-01,pdf,REFERENCE,내 모음,[가야대학교] 총학생회칙 신구조문 대비표 (현행 2004.03.01 개정본 vs 2026 개정안).pdf,1VGIHBJW8KGpA1ZykXzbaUhqmoz3tPYAp,,판정 대상 밖(C 단독판)
+가천대학교,선거시행세칙,2025-02-27,pdf,LATEST,내 모음,[가천대학교] 선거시행세칙 (2025.02.27 개정).pdf,1owCum62cniF3sKvrH1DTuCaEt5u5WnMQ,,묶음 내 유일 판
+가천대학교,중앙동아리운영세칙,2026-03-11,pdf,LATEST,내 모음,[가천대학교] 중앙동아리운영세칙 (2026.03.11 개정).pdf,1WmHGVZl-vuMCQI2xEOsFLsmm1h6rTTB7,,묶음 내 유일 판
+가천대학교,총학생회칙,2025-08-19,pdf,LATEST,내 모음,[가천대학교] 총학생회칙 (2025.08.19 개정).pdf,1jS0HMvCAHBi9-19deh8dL7ti5SmZ6_hy,,최신판. A 동일 사본보다 C 우선
+가톨릭관동대학교,총학생회칙,2021-09-01,hwp,LATEST,내 모음,[가톨릭관동대학교] 총학생회칙 (2021.09.01 개정).hwp,1uGdSuv95uj_QB3InSOYTZqYHQEAN7dcC,,판정 대상 밖(C 단독판)
+가톨릭관동대학교,학생자치기구 중앙선거관리규약,2021-09-01,hwp,LATEST,내 모음,[가톨릭관동대학교] 학생자치기구 중앙선거관리규약 (2021.09.01 제정).hwp,1F4wRDpqOu7VRvYwJX6glIVnkHubuUWat,,판정 대상 밖(C 단독판)
+가톨릭꽃동네대학교,총학생회칙,2019-11-19,hwp,LATEST,내 모음,[가톨릭꽃동네대학교] 총학생회칙 (2019.11.19 개정).hwp,11ZTmz2NWmQpYbM-FSZg21-zxp6Hxdapp,,판정 대상 밖(C 단독판)
+가톨릭대학교 성심교정,총학생회칙 및 세칙,2024-12-04,pdf,LATEST,최현준,[가톨릭대학교 성심교정] 총학생회칙 및 세칙 (2024.12.04 개정).pdf,1AzzaL8yNCtPju9ltCtrZSGGV2TqzPni3,,"[원문] 목차에 총학생회칙 2024.12.04 개정 등 세칙 6종 수록, 본문에 성심교정 명시"
+감리교신학대학교,총학생회칙,2026-08-04,pdf,LATEST,내 모음,[감리교신학대학교] 총학생회칙 (2026.08.04 개정).pdf,1UKRwk7GyCxn3XU2Tc0SHMx9idSepmwh1,,판정 대상 밖(C 단독판)
+감리교신학대학교,학부 학생자치단체 선거규약,2024-12-12,pdf,LATEST,내 모음,[감리교신학대학교] 학부 학생자치단체 선거규약 (2024.12.12 개정).pdf,1cIh4U3E0e21_Px0HMe_WptjsowXjQSmG,,판정 대상 밖(C 단독판)
+감리교신학대학교,학생단체 및 학생지도 규정,2026-08-04,pdf,LATEST,내 모음,[감리교신학대학교] 학생단체 및 학생지도 규정 (2026.08.04 개정).pdf,1sNQxBLs4uuF7zYyZoq-yVsNFku0X6BXe,,판정 대상 밖(C 단독판)
+감리교신학대학교,학생단체 및 학생지도 규정 시행세칙,1997-11-01,pdf,LATEST,내 모음,[감리교신학대학교] 학생단체 및 학생지도 규정 시행세칙 (1997.11.01 제정).pdf,1MRIEg_k85MDDjFMHs5rWYb8q1nRmM52j,,판정 대상 밖(C 단독판)
+강릉원주대학교,총학생회칙,2019-10-08,pdf,LATEST,최현준,[강릉원주대학교] 학생회칙 (2019.10.08 개정).pdf,1ar_bRuPow1yFdWoKAkAOTALo-ZI7eNzW,,"[원문] 2019.10.08 개정. 2026-03 강원대 통합 뒤 원주캠퍼스는 2026.06.12 새 회칙, 강릉캠퍼스 후속 미확인"
+강서대학교,총학생회칙,2025-11-05,hwp,LATEST,내 모음,[강서대학교] 총학생회칙 (2025.11.05 개정).hwp,1jfIgEmmP8VZURKEikyfjplOQjseEPIQy,,판정 대상 밖(C 단독판)
+강원대학교,선거시행세칙,2026-08-19,pdf,LATEST,내 모음,[강원대학교] 선거시행세칙 (2026.08.19 개정).pdf,1FD6l7zeUNIyh1PNn8IJjta-tcKH0VKCb,,본교 선거시행세칙 최신판
+강원대학교,총학생회칙,2026-08-19,pdf,LATEST,내 모음,[강원대학교] 총학생회칙 (2026.08.19 개정).pdf,12xiMRF94pP6w784SHDYtZG28L4n4-9dU,,본교 총학생회칙 최신판
+강원대학교 삼척캠퍼스,총학생회칙,2022-12-01,hwp,LATEST,내 모음,"[강원대학교 삼척캠퍼스] 총학생회칙 (학생자치단체 운영 규칙, 2022.12.01 제정).hwp",1r5nMRx4mhh85p-CdogpCpY0cP__sLyfA,,삼척캠퍼스 학생자치단체 운영 규칙 유일본
+강원대학교 삼척캠퍼스,학생자치단체 운영 규칙 전면개정(안) 요약,2022-12-02,pdf,REFERENCE,내 모음,[강원대학교 삼척캠퍼스] 학생자치단체 운영 규칙 전면개정(안) 요약 (2022.12.02).pdf,1m1QssKMxQFJYfuFR1Zmcp2uwlWdSol3l,,개정안 요약. 시행 판 아님
+강원대학교 원주캠퍼스,총학생회칙,2026-06-12,hwp,LATEST,내 모음,[강원대학교 원주캠퍼스] 총학생회칙 (2026.06.12 개정).hwp,1109jYsysAFydzb0_8nRR034vsLqL5oHw,,원주캠퍼스 총학생회칙 유일본
+건국대학교,신구비교 메모,,md,REFERENCE,내 모음,[건국대학교] 신구비교.md,1Dj9aMGrdIQcz3I4sfhmcw6X0vowFOY5H,,_신구비교 메모
+건국대학교,총학생회 규정집,2021-10-10,pdf,LATEST,최현준,[건국대학교] 총학생회 규정집 (2021.10.10 개정).pdf,1OHHb69ThZrAUd-l-uw0FqB-FVpF7rTqB,,"[원문] 학생회칙+감사시행세칙·선거시행세칙·인권위원회세칙·회의진행규정 수록, 2021.10.10 하반기 개정 확인. 2026 단독 회칙에는 이 세칙들 없음"
+건국대학교,총학생회 규정집,2021-10-10,docx,ALT_FORMAT,내 outdated,[건국대학교] 총학생회 규정집 (2021.10.10 개정).docx,1quIfaPCxclNU-AW_SQUSM7kq4oxLNd4j,,A 규정집(2021.10.10 확인)과 같은 판의 docx
+건국대학교,총학생회칙,2026-09-18,pdf,LATEST,내 모음,[건국대학교] 총학생회칙 (2026.09.18 개정).pdf,1jZWED1UYFTLTVIEMNj-pp7yxz34DpnAa,,최신 총학생회칙(2026.09.18)
+건양대학교,총대의원회 회칙,2023-01-04,hwp,LATEST,내 모음,[건양대학교] 총대의원회 회칙 (2023.01.04 개정).hwp,1pvgIEXRZgmadg4HJP9E5q71Xc7haG914,,판정 대상 밖(C 단독판)
+건양대학교,총학생회칙,2023-01-04,hwp,LATEST,내 모음,[건양대학교] 총학생회칙 (2023.01.04 개정).hwp,1VLxgUgKnwA6EWRlOwF3ShIT8AZWI0U5H,,판정 대상 밖(C 단독판)
+건양대학교,학생자치기구 감사시행세칙,2018-02-20,pdf,LATEST,내 모음,[건양대학교] 학생자치기구 감사시행세칙 (2018.02.20 제정).pdf,10LUW6b2527z0PH_GcLTZf0iVdR-YjRJP,,판정 대상 밖(C 단독판)
+건양대학교,학생자치기구 선거시행세칙,2020-09-25,pdf,LATEST,내 모음,[건양대학교] 학생자치기구 선거시행세칙 (2020.09.25 개정).pdf,1ENBamML2vdDlSipD07ViiWr9gaEkpkYq,,판정 대상 밖(C 단독판)
+경기대학교,총학생회칙,2025-11-03,pdf,LATEST,내 모음,[경기대학교] 총학생회칙 (2025.11.03 개정).pdf,1GsxzLT7C5Se_RdlhC7itMTKqq3XbNKy0,,판정 대상 밖(C 단독판)
+경동대학교,학생단체 등록과 운영에 관한 규정,2022-09-01,pdf,LATEST,내 모음,"[경동대학교] 학생단체 등록과 운영에 관한 규정 (2022.09.01 개정, 총학생회칙 아님-대학 규정집).pdf",1gwdeJaFt6UkjK-Az5yNG0OFfiAk5Yt6E,,판정 대상 밖(C 단독판)
+경상국립대학교,감사시행세칙,2024-05-09,pdf,LATEST,최현준,[경상국립대학교] 감사시행세칙 (2024.05.09 개정).pdf,1W3Z-9RRibLsqVBVHHKYYaJMaE-ww3NuH,,묶음 내 유일 판. C에 없음 → C로 편입
+경상국립대학교,선거시행세칙,2024-10-07,pdf,LATEST,최현준,[경상국립대학교] 선거시행세칙 (2024.10.07 개정).pdf,1cX8qDrYJi1hJCIeoSUPyvCjsTqTyAZCE,,묶음 내 유일 판. C에 없음 → C로 편입
+경상국립대학교,총학생회칙,2024-10-07,pdf,LATEST,최현준,[경상국립대학교] 총학생회칙 (2024.10.07 개정).pdf,1_WK4N5UCtxNTM2qGj0RzDfMOTyrwjvQR,,묶음 내 유일 판. C에 없음 → C로 편입
+경운대학교,총학생회칙,2022-04-01,pdf,LATEST,내 모음,[경운대학교] 총학생회칙 (2022.04.01 개정).pdf,1a3NGqlWtbPHpjK1D6u06E2tuTARZsNRq,,총학생회칙 2022.04.01 판 pdf. hwp는 형식 이본
+경운대학교,총학생회칙,2022-04-01,hwp,ALT_FORMAT,내 모음,[경운대학교] 총학생회칙 (2022.04.01 개정).hwp,1xNHxfXNpTjmOwP2_2LrIML6ogqlqkZAa,,같은 2022.04.01 판 hwp
+경운대학교,총학생회회칙 추출 텍스트,2022-04-01,txt,REFERENCE,내 모음,pdf_content.txt,13mkzagHwQ7sEtPUJkU2Aw58jcWTHMNHj,,[원문] 경운대학교 총학생회회칙(부칙 2022.04.01) PDF 추출 텍스트. 이 묶음 학교 아님
+경운대학교,학생지도위원회규정,2022-04-01,pdf,LATEST,내 모음,[경운대학교] 학생지도위원회규정 (2022.04.01 개정).pdf,1EWKOAqnfGMs1slhLPELVXrWvLkpPaLQA,,해당 규정 유일본
+경운대학교,학생활동에관한규정,2022-04-01,pdf,LATEST,내 모음,[경운대학교] 학생활동에관한규정 (2022.04.01 개정).pdf,1bN9LlPLfgLX-nuyIVVgLRPqZdgmKO6vp,,해당 규정 유일본
+경운대학교,학생회선거관리위원회규정,2025-04-22,pdf,LATEST,내 모음,[경운대학교] 학생회선거관리위원회규정 (2025.04.22 개정).pdf,1m32WJIsnFnzHRE4cLb2iVo9KVieiRNin,,해당 규정 유일본
+경운대학교,학생회선거관리위원회규정 추출 텍스트,2025-04-22,txt,REFERENCE,내 모음,election_rules_content.txt,1r8EG_A6q_NzP-JfYS-ENsbuNkEaPQ_7Y,,[원문] 경운대학교 학생회선거관리위원회규정(부칙 2025.04.22) 추출 텍스트
+경운대학교,학생회임원승인규정,2019-03-01,pdf,LATEST,내 모음,[경운대학교] 학생회임원승인규정 (2019.03.01 개정).pdf,1ngDq2V3my0NADkDE2TrtixTEQbBuRKs9,,해당 규정 유일본
+경희대학교 국제캠퍼스,선거시행세칙,2026-03-04,pdf,LATEST,내 모음,[경희대학교 국제캠퍼스] 선거시행세칙 (2026.03.04 개정).pdf,1nwUs_T6IusUepReQRA2VwI8YLzH0_Re8,,국제캠퍼스 선거시행세칙 유일본
+경희대학교 국제캠퍼스,재정운용세칙,,pdf,LATEST,내 모음,[경희대학교 국제캠퍼스] 재정운용세칙 (개정일 미상).pdf,1ooX4Z8kulD-zopjYCkMQVxfV7MkY1zYS,,유일본이라 비교 대상 없음. 개정일 미상
+경희대학교 국제캠퍼스,총학생회칙,2024-11-28,pdf,LATEST,내 모음,[경희대학교 국제캠퍼스] 총학생회칙 (2024.11.28 개정).pdf,1x_cMFC9Po4LAxieuBe9gdCEyfrh8Cz_6,,국제캠퍼스 총학생회칙 시행 판. 제14차 개정안은 미발효
+경희대학교 국제캠퍼스,총학생회칙 제14차 개정안 해례본,2026-03-05,pdf,REFERENCE,내 모음,"[경희대학교 국제캠퍼스] 총학생회칙 제14차 개정안 해례본 (2026.03.05 발의, 학생총투표 무산 미발효).pdf",1g79cGiWWKqrr6RRy3snQLGhznOu3j0KE,,미발효 개정안 해례본
+경희대학교 서울캠퍼스,총학생회 규정집,2021-11-24,pdf,LATEST,최현준,[경희대학교 서울캠퍼스] 총학생회 규정집 (2021.11.24 개정).pdf,16GZ1svNFTq1n1rYtRtLcaCGSo8tKs14d,,서울캠퍼스 규정집 유일 판. C에 서울캠퍼스 판 없음
+계명대학교,총학생회칙,2021-03-17,hwp,LATEST,내 모음,[계명대학교] 총학생회칙 (2021.03.17 개정).hwp,1uTIawfKueSG3NSy1sXB4D8wX8fvl_n62,,판정 대상 밖(C 단독판)
+고려대학교,선거시행세칙 선거운동자금에 관한 규칙,2025-11-09,pdf,LATEST,내 모음,[고려대학교] 선거시행세칙 선거운동자금에 관한 규칙 (2025.11.09 개정).pdf,1U1aCE-UzppBQvEXnaEknhE9q9agCjsSz,,판정 대상 밖(C 단독판)
+고려대학교,선거시행세칙 일부개정 신구조문대비표,2026-05-16,pdf,REFERENCE,내 모음,[고려대학교] 선거시행세칙 일부개정 신구조문대비표 (2026.05.16 개정).pdf,1F2poTgPL5YUZLopy9N1ZfZiCo5B_UQni,,판정 대상 밖(C 단독판)
+고려대학교,선거시행세칙 일부개정 제안이유와 주요내용,2026-05-16,pdf,LATEST,내 모음,[고려대학교] 선거시행세칙 일부개정 제안이유와 주요내용 (2026.05.16 개정).pdf,1UFeXngrG4DM_RfDCwM3ruEDh10hsUN3l,,판정 대상 밖(C 단독판)
+고려대학교,신구비교,,md,REFERENCE,내 모음,[고려대학교] 신구비교.md,1-MsddvFD_Kff6jR9Dk3RrbUJ6clqcCcu,,판정 대상 밖(C 단독판)
+고려대학교,재정운용규칙 제1호 자치예산 운용규칙,2025-06-09,pdf,LATEST,내 모음,[고려대학교] 재정운용규칙 제1호 자치예산 운용규칙 (2025.06.09 개정).pdf,1D25J70ZfmgDC5Hg7Jr0OlPV6v_zwTNfB,,판정 대상 밖(C 단독판)
+고려대학교,총학생회칙 및 세칙 규정집,2025-10-12,pdf,LATEST,내 모음,[고려대학교] 총학생회칙 및 세칙 규정집 (2025.10.12 개정).pdf,1iWqh1olDQq_0BAvAd1vrsPIwH03DTF81,,판정 대상 밖(C 단독판)
+고려대학교,총학생회칙 일부개정 신구조문대비표,2026-08-29,pdf,REFERENCE,내 모음,[고려대학교] 총학생회칙 일부개정 신구조문대비표 (2026.08.29 개정).pdf,1Vr1YT8HIT0cJDHUP4RPHvXA-jevdO6sA,,판정 대상 밖(C 단독판)
+고려대학교,총학생회칙 일부개정 제안이유와 주요내용,2026-08-29,pdf,LATEST,내 모음,[고려대학교] 총학생회칙 일부개정 제안이유와 주요내용 (2026.08.29 개정).pdf,1KUw0gFrbQbX4_tOVJ9BaFtfVf_qhmyB3,,판정 대상 밖(C 단독판)
+고려대학교,총학생회칙 일부개정안 제10차 중비대위 발의,2026-04-11,pdf,REFERENCE,내 모음,[고려대학교] 총학생회칙 일부개정안 제10차 중비대위 발의 (2026.04.11 개정).pdf,1_Znez8dF28UsAF_V6tC5fOnY95GX9hyJ,,판정 대상 밖(C 단독판)
+고려대학교,총학생회칙 일부개정안 제11차 중비대위 발의,2026-04-11,pdf,REFERENCE,내 모음,[고려대학교] 총학생회칙 일부개정안 제11차 중비대위 발의 (2026.04.11 개정).pdf,1XujPbqeJHn1xPOPWw_OU3H_T8qs0RGo8,,판정 대상 밖(C 단독판)
+고려대학교 세종캠퍼스,세칙에 부수된 규칙,2021-04-08,pdf,LATEST,내 모음,[고려대학교 세종캠퍼스] 세칙에 부수된 규칙 (2021.04.08 개정).pdf,1-pxoSx9ztmvCI_HYbg6cIkAN19iW03qs,,판정 대상 밖(C 단독판)
+고려대학교 세종캠퍼스,일반규칙,2024-03-09,pdf,LATEST,내 모음,[고려대학교 세종캠퍼스] 일반규칙 (2024.03.09 개정).pdf,17IJKLnoT-mUSJ2hBaXzxy09airSCG4fd,,판정 대상 밖(C 단독판)
+고려대학교 세종캠퍼스,총학생회칙,2024-03-09,pdf,LATEST,내 모음,[고려대학교 세종캠퍼스] 총학생회칙 (2024.03.09 개정).pdf,1WvkWt2CVOQb4wxBPUvbn-Mob0Lvd8V_Z,,판정 대상 밖(C 단독판)
+공주교육대학교,총학생회칙,2020-10-04,pdf,LATEST,내 모음,[공주교육대학교] 총학생회칙 (2020.10.04 개정).pdf,1mPU3FwlWKwuzk2NEDq-Cq_Om3MlzGQS0,,판정 대상 밖(C 단독판)
+광신대학교,총학생회칙,2011-09-28,md,LATEST,내 모음,[광신대학교] 총학생회칙 (2011.09.28 개정).md,1cW306eSebt4WbFJQNz1USQ4p8DCZCvvQ,,판정 대상 밖(C 단독판)
+광주교육대학교,선거시행세칙,2020-10-12,pdf,LATEST,내 모음,[광주교육대학교] 선거시행세칙 (2020.10.12 개정).pdf,1Pto3IlpeSnJB-D2o0nsLeD3hFUq54C5L,,선거시행세칙 단독판
+광주교육대학교,총학생회칙,2025-03-05,hwp,HOLD,내 모음,[광주교육대학교] 총학생회칙 (2025.03.05 개정).hwp,1RKA3lo7tP4O2wQzVm4ZoD2FltxT8m_PS,,"[검토] 유일한 hwp 편집 원본, 2026판과 연도 오기 가능성 → 보존"
+광주교육대학교,총학생회칙,2026-03-05,pdf,LATEST,내 모음,"[광주교육대학교] 총학생회칙 (2026.03.05 개정, 2026 하반기 전학대회 자료집 발췌).pdf",1FjQCH__m-X_aIrDdkAv8oukzHxz36LM2,,[원문] 부칙 제6조 '본 회칙은 2026년 3월 5일 개정되었다' 확인. 2025.03.05 hwp와의 연도 오기 여부만 미확인
+광주교육대학교,총학생회칙 개정안,2026-09-02,pdf,REFERENCE,내 모음,"[광주교육대학교] 총학생회칙 개정안 (2026.09.02 전학대회 상정, 제60조 사퇴 신설 등).pdf",1BL3UOoASEesP6ufVGhFxjEGm9Qln27R1,,전학대회 상정 개정안. 가결 여부는 파일명으로 모름
+국립경국대학교,총학생회 선거시행규칙,2022-11-02,hwp,LATEST,내 모음,"[국립경국대학교] 총학생회 선거시행규칙 (2022.11.02 개정, 구 안동대학교).hwp",1-jacHYLSnTOpcpzJYPlBQCxBS27mI8ac,,판정 대상 밖(C 단독판)
+국립경국대학교,학생활동에 관한 규정,2025-02-28,pdf,LATEST,내 모음,[국립경국대학교] 학생활동에 관한 규정 (2025.02.28 제정).pdf,1NPP8mD4-dxRBCRkHnCV9RBRZyfWLchXs,,판정 대상 밖(C 단독판)
+국립공주대학교,선거시행세칙,2025-12-02,md,LATEST,내 모음,[국립공주대학교] 선거시행세칙 (2025.12.02 개정).md,1NERa5jZ-pospiXLv_uYJtuUfI9mjAxcs,,선거시행세칙 단독판
+국립공주대학교,총학생회칙,2025-12-02,pdf,ALT_FORMAT,최현준,[국립공주대학교] 총학생회칙 (2025.12.02 개정).pdf,1pUYs911NS65Jjn-OmyhczFyUYLX0SWsh,,C md(2025.12.02)와 같은 판의 pdf
+국립공주대학교,총학생회칙,2025-12-02,md,LATEST,내 모음,[국립공주대학교] 총학생회칙 (2025.12.02 개정).md,1kjlHOV89AiLLD0jbFI6Yr4cRQsj-SkJB,,최신판(C 우선). A pdf는 같은 판 다른 형식
+국립순천대학교,선거시행세칙,2020-05-21,pdf,LATEST,내 모음,[국립순천대학교] 선거시행세칙 (2020.05.21 개정).pdf,1DRTII4ABolIQbpeV9FKExv7NETuPVvLY,,묶음 내 유일 판
+국립순천대학교,총학생회칙,2018-09-03,pdf,LATEST,내 모음,[국립순천대학교] 총학생회칙 (2018.09.03 개정).pdf,1CJUkKnTlaPyk-4pQTSvRVOU9rb6Ey4HG,,A 동일 사본 중 C 우선
+국립창원대학교,선거시행세칙,2023-03-02,pdf,ALT_FORMAT,최현준,[국립창원대학교] 선거시행세칙 (2023.03.02 개정).pdf,1exnc0rDUvnX4Uffp7bk0I7UDi3L01UKf,,"C hwp와 같은 개정일(2023.03.02), pdf 형식"
+국립창원대학교,선거시행세칙,2023-03-02,hwp,LATEST,내 모음,[국립창원대학교] 선거시행세칙 (2023.03.02 개정).hwp,1dPjEWY3rQHaaqAaeOBRHeCf5dgF1qbSd,,묶음 내 유일 판. 같은 판 B pdf는 ALT_FORMAT
+국립창원대학교,총학생회칙,2024-10-28,pdf,ALT_FORMAT,최현준,[국립창원대학교] 총학생회칙 (2024.10.28 개정).pdf,1POsyIdY9vXW9FAh3pMMQoR_YH-ZC1kO7,,"C hwp와 같은 개정일(2024.10.28), pdf 형식"
+국립창원대학교,총학생회칙,2024-10-28,hwp,LATEST,내 모음,[국립창원대학교] 총학생회칙 (2024.10.28 개정).hwp,1LTJGxZ9Q2kuMputqLuTK_U8y5yGPyuzP,,묶음 내 최신 판. 같은 판 A pdf는 ALT_FORMAT
+국립한국교통대학교,선거시행세칙,2026-02-02,hwp,LATEST,내 모음,[국립한국교통대학교] 학생자치기구 선거시행세칙 (2026.02.02 개정).hwp,1PZmWrjXYHWY93vXwxrqQoeA1lP3nH_sW,,묶음 내 유일 판(학생자치기구 선거시행세칙)
+국립한국교통대학교,총학생회칙,2026-04-01,hwp,LATEST,내 모음,[국립한국교통대학교] 총학생회칙 (2026.04.01 개정).hwp,1DwTf5QP9gl98paSIGYdkOnCe3W4Mivz7,,묶음 내 최신 판(A 2025.09.10·2023.10.13보다 새 판)
+국립한국교통대학교,총학생회칙 개정사유 및 신구조문대비표,2026-04-01,hwp,REFERENCE,내 모음,[국립한국교통대학교] 총학생회칙 개정사유 및 신구조문대비표 (2026.04.01 개정).hwp,1Yeg43S3CaxIwbYyevX8l8IX0BXSNv6Uv,,개정사유·신구조문 대비표(판 아님)
+국립한국해양대학교,총학생회칙,2025-12-03,hwp,LATEST,내 모음,[국립한국해양대학교] 총학생회칙 (2025.12.03 개정).hwp,1JWSe0Jdba0sIh6024DpuTb9byPgVnQO0,,판정 대상 밖(C 단독판)
+국립한밭대학교,총학생회장 자격요건지침,2024-09-09,hwp,LATEST,내 모음,[국립한밭대학교] 총학생회장 자격요건지침 (2024.09.09 개정).hwp,1TcXS40DBKCTGSE8GPqhquI0dSFOs3eGd,,판정 대상 밖(C 단독판)
+국민대학교,총학생회 규정집,2025-10-15,pdf,LATEST,내 모음,[국민대학교] 총학생회칙 (2025.10.15 개정).pdf,1xKsY_XfE5MSGs9zOf6zq41y_pvb8KIU6,,A 2025 규정집과 동일 바이트. C 파일명은 총학생회칙이나 실체는 규정집 묶음
+금강대학교,총학생회칙,2008-10-01,pdf,LATEST,내 모음,[금강대학교] 총학생회칙 (2008.10.01 개정).pdf,1S69TlnxXS6dLazps0-Lhy8DTBGjRRlac,,판정 대상 밖(C 단독판)
+김천대학교,총학생회선거규정,2013-09-12,hwp,LATEST,내 모음,[김천대학교] 총학생회선거규정 (2013.09.12 개정).hwp,1YgH-OZ-_4O0-7bXWRhOyZIf3bzwD6oim,,판정 대상 밖(C 단독판)
+김천대학교,총학생회칙,2015-11-02,hwp,LATEST,내 모음,[김천대학교] 총학생회칙 (2015.11.02 개정).hwp,1_ywGNxntEgcjgauVpmpTioUmvrn0dkgK,,판정 대상 밖(C 단독판)
+나사렛대학교,총학생회칙,2011-11-16,pdf,LATEST,내 모음,[나사렛대학교] 총학생회칙 (2011.11.16 개정).pdf,1skK0p6xQcAtngYgZBuRALSDfk3n1_ppk,,판정 대상 밖(C 단독판)
+남부대학교,총학생회칙,2022-09-22,pdf,LATEST,내 모음,[남부대학교] 총학생회칙 (2022.09.22 개정).pdf,1Dcs6E8-fKMJQ0-82lKWKsl3NNaHz3pbQ,,판정 대상 밖(C 단독판)
+남서울대학교,총학생회칙,2024-01-22,hwp,LATEST,내 모음,[남서울대학교] 총학생회칙 (2024.01.22 개정).hwp,1qvNJ07ppDGsCkRieK51cz0UT8G28YNPP,,판정 대상 밖(C 단독판)
+단국대학교,학생자치단체 운영규정,2025-02-20,pdf,LATEST,내 모음,"[단국대학교] 학생자치단체 운영규정 (2025.02.20 개정, 총학생회칙 아님-대학 규정집).pdf",1ar4ZTEqzRZUIq_XIi2m1RC1RVoa0sHPU,,대학 규정(총학생회칙 아님) 2025.02.20판. 같은 크기 사본 1개 존재
+대구대학교,감사시행세칙,2024-09-11,hwp,LATEST,내 모음,[대구대학교] 감사시행세칙 (2024.09.11 개정).hwp,1g5dRNWhrWdP8V7GTkuLNLgmJFctxOBu0,,판정 대상 밖(C 단독판)
+대구대학교,선거시행세칙,2025-10-01,hwp,LATEST,내 모음,[대구대학교] 선거시행세칙 (2025.10.01 개정).hwp,1-Gw0HsOmX1sotrcja7-Cf5E9sYb14fyi,,판정 대상 밖(C 단독판)
+대구대학교,총학생회칙,2025-04-02,hwp,LATEST,내 모음,[대구대학교] 총학생회칙 (2025.04.02 개정).hwp,1rAo2IM5GrTAHgYYJ_rnGVsgbRPwmPb1r,,판정 대상 밖(C 단독판)
+대구예술대학교,총학생회칙,2019-06-20,pdf,LATEST,내 모음,[대구예술대학교] 총학생회칙 (2019.06.20 개정).pdf,1RUOnQd9LcpAClIPjK_kbtJqLCwyHV1Hr,,유일 판. 같은 개정일 hwp는 ALT_FORMAT
+대구예술대학교,총학생회칙,2019-06-20,hwp,ALT_FORMAT,내 모음,[대구예술대학교] 총학생회칙 (2019.06.20 개정).hwp,1USS5KHy_4Xfhrubmmsh_ZhM3rtTQtmxf,,같은 개정일(2019.06.20) pdf와 형식만 다름(hwp)
+대신대학교,총학생회칙,2023-11-29,pdf,LATEST,내 모음,[대신대학교] 총학생회칙 (2023.11.29 개정).pdf,1oDSiZ6gECysQsGLsQlowH_l4yupWksn_,,판정 대상 밖(C 단독판)
+대전가톨릭대학교,총학생회칙,2009-03-01,pdf,LATEST,내 모음,[대전가톨릭대학교] 총학생회칙 (2009.03.01 시행).pdf,12tNwiI1j-A7_vZofVeyWzT4H9TuBAv8t,,판정 대상 밖(C 단독판)
+대전가톨릭대학교,학생선거규정,2009-03-01,pdf,LATEST,내 모음,[대전가톨릭대학교] 학생선거규정 (2009.03.01 시행).pdf,1xoG2ApRmwpD6D_nLAsUozdkdrwHq6EDv,,판정 대상 밖(C 단독판)
+대전대학교,총학생회칙,2023-10-24,pdf,LATEST,내 모음,[대전대학교] 총학생회칙 (2023.10.24 개정).pdf,1dePaw7iOldnw9MO2Zu130QJVQccEMpyz,,판정 대상 밖(C 단독판)
+대전대학교,학생회선거 시행규칙,2024-10-28,pdf,LATEST,내 모음,[대전대학교] 학생회선거 시행규칙 (2024.10.28 개정).pdf,1vXgwA4hjOJVbyJHU94MOyM7FkeYSgKR1,,판정 대상 밖(C 단독판)
+대전신학대학교,총학생회칙,2019-11-19,pdf,LATEST,내 모음,[대전신학대학교] 총학생회칙 (2019.11.19 개정).pdf,16wxQnuBoQqSO14GsBvJGBfFGWJ-OX-v2,,판정 대상 밖(C 단독판)
+덕성여자대학교,선거시행세칙,2018-07-30,hwp,LATEST,내 모음,[덕성여자대학교] 선거시행세칙 (2018.07.30 개정).hwp,19MgipwE77vUi7h8dKYf2mov2QXBc-d8E,,선거시행세칙 단독판
+덕성여자대학교,총학생회칙,2024-10-07,pdf,LATEST,최현준,[덕성여자대학교] 총학생회칙 (2024.10.07 개정).pdf,1tfd7SQrojajva7a5PI292nkjN3ovkglV,,C에 덕성여대 총학생회칙 없음. 유일판이라 편입
+덕성여자대학교,학생자치단체설립·운영및활동규정,2022-07-01,hwp,LATEST,내 모음,[덕성여자대학교] 학생자치단체설립·운영및활동규정 (2022.07.01 개정).hwp,1-fCgEmOgEKDwI9lKwUVGzO5hd9lofLz5,,대학 규정 단독판
+동국대학교,감사시행세칙,2025-10-01,hwp,LATEST,내 모음,[동국대학교] 감사시행세칙 (2025.10.01 개정).hwp,190CORIHDIr5fppRZa76KE-QoyZZmliMd,,묶음 내 유일 판
+동국대학교,비상대책위원회 구성에 관한 시행세칙,2025-10-01,hwp,LATEST,내 모음,[동국대학교] 비상대책위원회 구성에 관한 시행세칙 (2025.10.01 개정).hwp,1dd3PK4aBvF04C7fa03vPd_GBOQrBPfYv,,묶음 내 유일 판
+동국대학교,선거시행세칙,2025-02-18,hwp,LATEST,내 모음,[동국대학교] 선거시행세칙 (2025.02.18 개정).hwp,1sR7mPna-MZbnPhMBGFDU17TcRlv-IJaO,,묶음 내 유일 판
+동국대학교,신구비교 메모,,md,REFERENCE,내 모음,[동국대학교] 신구비교.md,1ZHdElwFyWfb5kvrvWsvC8qsT6tX-hInN,,_신구비교 메모
+동국대학교,재정시행세칙,2025-05-14,hwp,LATEST,내 모음,[동국대학교] 재정시행세칙 (2025.05.14 개정).hwp,1rShzNzAaSnggmV36dz1sKkDGlMIujd4L,,묶음 내 유일 판
+동국대학교,총대의원회칙,2025-05-14,hwp,LATEST,내 모음,[동국대학교] 총대의원회 회칙 (2025.05.14 개정).hwp,1GMJjgJmfUPs8o1N0yyvxHnFOm2nkc1R-,,묶음 내 유일 판
+동국대학교,총학생회칙,2025-11-05,hwp,LATEST,내 모음,[동국대학교] 총학생회칙 (2025.11.05 개정).hwp,1mhoKoioYtRPcZqMgE8OJdcrxvtAeaHmw,,최신 총학생회칙. A·D 2022판 대체
+동국대학교,회의진행세칙,2024-05-01,hwp,LATEST,내 모음,[동국대학교] 회의진행세칙 (2024.05.01 개정).hwp,1STTiPSnbh0FmoQu8lArhsOt7mY28j2v3,,묶음 내 유일 판
+동덕여자대학교,총학생회칙,2026-05-10,pdf,LATEST,내 모음,[동덕여자대학교] 총학생회칙 (2026.05.10 개정).pdf,1bcp3WjpX5veRmBbrSK3MJSVSrgEfvQTk,,판정 대상 밖(C 단독판)
+동명대학교,총학생회칙,2021-10-09,hwp,LATEST,내 모음,[동명대학교] 총학생회칙 (2021.10.09 개정).hwp,1ChSeFhxCeWwc2nCcQcDAxWUMoodQhKcj,,판정 대상 밖(C 단독판)
+루터대학교,총학생회칙 및 선거시행세칙 변경·추가안,2024-03-29,hwp,LATEST,내 모음,"[루터대학교] 총학생회칙 및 선거시행세칙 변경·추가안 (2024.03.29 게시, 부분본).hwp",1gxN0QYGiuJMGfFg-XfyhkLN9QsvjACsC,,판정 대상 밖(C 단독판)
+명지대학교,총학생회칙,2026-03-13,pdf,LATEST,내 모음,[명지대학교] 총학생회칙 (2026.03.13 개정).pdf,1qecza-gkaZHNo2X6syOcY1T5KefUW8qD,,최신판. 자연캠퍼스 회칙과 별개 규정
+명지대학교,총학생회칙 신구조문대비표,2026-03-13,pdf,REFERENCE,내 모음,[명지대학교] 총학생회칙 개정안 신구조문대비표 (2026.03.13 개정).pdf,1fQWh1F6WRxzy4e4deB4Klh9Y8NXPi-2y,,2026.03.13 개정 신구조문대비표
+명지대학교,학생·자치회비 운영세칙,2026-03-06,pdf,LATEST,내 모음,[명지대학교] 학생·자치회비 운영세칙 (2026.03.06 개정).pdf,1oXQgt7JFWUcwge9ip1_CxpwzsneiMq3i,,묶음 내 유일 판
+명지대학교 자연캠퍼스,선거시행세칙,2025-10-07,hwp,LATEST,내 모음,[명지대학교 자연캠퍼스] 선거시행세칙 (2025.10.07 개정).hwp,1cf8SU5ATnZCWLNxMbOfIVntva6SsuMqJ,,자연캠퍼스 유일 판
+명지대학교 자연캠퍼스,총학생회칙,,hwp,LATEST,내 모음,[명지대학교 자연캠퍼스] 총학생회칙 (개정일 미상).hwp,1P5sO5z8bROxmPRgbeQs4DjC91AeqR1u8,,"hwp라 원문 미확인. 자연캠퍼스 유일 판, 개정일 미상, [명지대학교]판과 별개 규정인지 확인 필요"
+배재대학교,총대의원회칙,2024-12-19,pdf,LATEST,내 모음,[배재대학교] 총대의원회 회칙 (2024.12.19 개정).pdf,19PAqwq-1bPmKKjbcxCE8PBEXaU-vhRE6,,최신판. A 동일 사본보다 C 우선
+배재대학교,총학생회칙,2024-12-18,pdf,LATEST,내 모음,[배재대학교] 총학생회칙 (2024.12.18 개정).pdf,1XMyFpagkVJBjyFfA583U3CfOmCotDeyY,,최신 총학생회칙. A 동일 사본보다 C 우선
+배재대학교,총학생회칙 신구조문대비표,2024-12-10,pdf,REFERENCE,내 모음,[배재대학교] 총학생회칙 개정 신구조문대비표 (2024.12.10 의결).pdf,1vOeajih8LzwH6vxkf4TIP0cK-K7g68Ql,,2024.12.10 의결 신구조문대비표
+배재대학교,학생선거시행세부규칙,2026-03-05,pdf,LATEST,내 모음,[배재대학교] 학생선거시행세부규칙 (2026.03.05 개정).pdf,1LMV1MpthtNoFAxadKUZVizEpe396A1yU,,묶음 내 유일 판
+부산대학교,감사시행세칙,2026-09-08,pdf,LATEST,내 모음,[부산대학교] 감사시행세칙 (2026.09.08 개정).pdf,1ysZZbM94ayuiNwPWmWqTsawvmerc3V3w,,감사시행세칙 단독판
+부산대학교,선거시행세칙,2025-11-10,pdf,LATEST,내 모음,[부산대학교] 선거시행세칙 (2025.11.10 개정).pdf,1f4se0Ar3sM6S7PVwXt1PvkpJ4uosrjg9,,선거시행세칙 단독판
+부산대학교,재정운용세칙,2026-09-08,pdf,LATEST,내 모음,[부산대학교] 재정운용세칙 (2026.09.08 개정).pdf,1fz_4zsvnLXP7CkLNzhRLbYmQv3cdpPTW,,재정운용세칙 단독판
+부산대학교,총학생회칙,2025-11-08,pdf,LATEST,내 모음,[부산대학교] 총학생회칙 (2025.11.08 개정).pdf,1WV5xauLwhA2CoNcNB3fXVhkAmFEgOBmJ,,"최신판. A 사본과 동일 파일, C 우선"
+부산장신대학교,총학생회칙,2012-11-15,pdf,LATEST,내 모음,[부산장신대학교] 총학생회칙 (2012.11.15 개정).pdf,1Qp16PzjPtrC_sriFjCrJoPDc8TFqBa1L,,판정 대상 밖(C 단독판)
+삼육대학교,총학생회칙,,md,LATEST,내 모음,[삼육대학교] 총학생회칙 (개정일 미상).md,1_xyuxCkG8pob3TDGnxpQ-mTXracwN0nU,,판정 대상 밖(C 단독판)
+상명대학교,총학생회선거 시행세칙,2025-09-25,pdf,LATEST,내 모음,[상명대학교] 총학생회선거 시행세칙 (2025.09.25 개정).pdf,1XnHOx-USV-6ODqTHWOLKrMi3Xsy23bqg,,서울캠 선거시행세칙 2025.09.25 pdf. hwpx는 같은 판
+상명대학교,총학생회선거 시행세칙,2025-09-25,hwpx,ALT_FORMAT,내 모음,[상명대학교] 총학생회선거 시행세칙 (2025.09.25 개정).hwpx,1QS9vzBgU9-gonw6550Pf1_5hU5S_-h-e,,서울캠 선거시행세칙 2025.09.25판 hwpx
+상명대학교,총학생회칙,2025-09-25,hwpx,ALT_FORMAT,내 모음,[상명대학교] 총학생회칙 (2025.09.25 개정).hwpx,1qfJFU5FlCpI67-kvIzJ3tnam2xaM4Cir,,서울캠 2025.09.25판 hwpx(pdf와 같은 판)
+상명대학교,총학생회칙,2025-09-25,pdf,LATEST,내 모음,[상명대학교] 총학생회칙 (2025.09.25 개정).pdf,1b8Jiu-PGDcCEVCywFUbXO9pw-243jKU9,,"서울캠 최신판. 천안판(121,023 B)과 크기 근접하나 캠퍼스 표기 따름"
+상명대학교 천안캠퍼스,감사 시행세칙,2023-12-29,pdf,LATEST,내 모음,[상명대학교 천안캠퍼스] 감사 시행세칙 (2023.12.29 개정).pdf,1w_wjUm0x-RN6kaoQ_qY7lGJSOgiiDeO-,,천안캠 감사 시행세칙 단독판
+상명대학교 천안캠퍼스,총학생회선거 시행세칙,2026-05-07,pdf,LATEST,내 모음,[상명대학교 천안캠퍼스] 총학생회선거 시행세칙 (2026.05.07 개정).pdf,1CWIpaOKjDoIIADtu-Qe9-jXqr6hpLubl,,천안캠 선거시행세칙 단독판(서울캠과 별개)
+상명대학교 천안캠퍼스,총학생회칙,2025-05-07,pdf,LATEST,내 모음,[상명대학교 천안캠퍼스] 총학생회칙 (2026.05.07 개정).pdf,16x0TXrZdFxufVUKzLZZbmQpfDfV14ehw,,[검토] 원문 부칙 2025.05.07 시행. 파일명 2026.05.07은 오기로 보임
+상명대학교 천안캠퍼스,학생회비 수납 및 환불 기준 세칙,2025-03-27,pdf,LATEST,내 모음,[상명대학교 천안캠퍼스] 학생회비 수납 및 환불 기준 세칙 (2025.03.27 개정).pdf,1TfaPlk5lCdKnVbEfeZhMk-rhSpnLL0uZ,,천안캠 학생회비 세칙 단독판
+상지대학교,총학생회칙,,pdf,LATEST,내 모음,[상지대학교] 총학생회칙 (개정일 미상).pdf,1e-F5W6M7PC2FIBZeJs1c36t8PXrGHr0B,,개정일 미상이나 같은 규정의 다른 판이 없음(단일 판)
+서강대학교,총학생회칙 및 세칙,2024-11-04,pdf,LATEST,내 모음,[서강대학교] 총학생회칙 (2024.11.04 개정).pdf,1nOMOQwEg7KQmBrvEsMQxFQOoopugISuw,,A 묶음과 동일 바이트라 실제로는 회칙 및 세칙 묶음. 파일명 보완 권장
+서경대학교,총학생회 보궐선거시행세칙,2026-01-04,hwp,LATEST,내 모음,[서경대학교] 총학생회 보궐선거시행세칙 (2026.01.04 기준).hwp,11M3nSnjRcdTyn5rhhVsV9_GRHOq2E9ke,,판정 대상 밖(C 단독판)
+서경대학교,총학생회칙,2026-03-05,pdf,LATEST,내 모음,[서경대학교] 총학생회칙 (2026.03.05 개정).pdf,1GhCyBj7B4P6HQC-neCVEyDmffBzc9OXb,,판정 대상 밖(C 단독판)
+서경대학교,총학생회칙 개정안 신구조문대조표,2026-08-24,pdf,REFERENCE,내 모음,[서경대학교] 총학생회칙 개정안 신구조문대조표 (2026.08.24 발의).pdf,16K1Abkum8bs8fxOh7oE2og2HL1k0xZ-9,,판정 대상 밖(C 단독판)
+서경대학교,총학생회칙 제3차 개정안 발의 공고,2026-08-24,pdf,REFERENCE,내 모음,[서경대학교] 총학생회칙 제3차 개정안 발의 공고 (2026.08.24).pdf,1FELdWermRPi3-OUPjMSmX3gMEh4JILL5,,판정 대상 밖(C 단독판)
+서울과학기술대학교,중앙감사시행세칙,2026-09-28,pdf,LATEST,내 모음,[서울과학기술대학교] 중앙감사시행세칙 (2026.09.28 개정).pdf,1ALvQ--5b3EsHfjpGaH1TXUhAt5JW8v8u,,판정 대상 밖(C 단독판)
+서울과학기술대학교,중앙선거시행세칙,2026-09-28,pdf,LATEST,내 모음,[서울과학기술대학교] 중앙선거시행세칙 (2026.09.28 개정).pdf,1Lg01vD9VZV26hk7PG8hw0VWSRo7ZPrIS,,판정 대상 밖(C 단독판)
+서울과학기술대학교,총학생회칙,2026-09-28,pdf,LATEST,내 모음,[서울과학기술대학교] 총학생회칙 (2026.09.28 개정).pdf,19aTDz-vxJTWAAXKyFDHxgqaPPGIbsOIe,,판정 대상 밖(C 단독판)
+서울교육대학교,선거시행세칙,2026-09-21,pdf,LATEST,내 모음,[서울교육대학교] 선거시행세칙 (2026.09.21 개정).pdf,1K2GlTu1_4ws08U6dGb2HEq2E_3zSOpX2,,판정 대상 밖(C 단독판)
+서울기독대학교,총학생회선거 시행세칙,,hwp,LATEST,내 모음,[서울기독대학교] 총학생회선거 시행세칙 (개정일 미상).hwp,1f7TaeGp2rfTbPhjWrKb1mvwp_F-SmDWj,,판정 대상 밖(C 단독판)
+서울기독대학교,총학생회칙,,hwp,LATEST,내 모음,[서울기독대학교] 총학생회칙 (개정일 미상).hwp,1xBvU-tWJP7ttKUP4_dlAbnTlxMDdQesV,,판정 대상 밖(C 단독판)
+서울대학교,신구비교,,md,REFERENCE,내 모음,[서울대학교] 신구비교.md,1_HVZP_J3SgM7EfLQaLfOWuQO1FFT0Cmb,,_신구비교/ md 메모
+서울대학교,총학생회 규정집,2026-09-06,pdf,LATEST,내 모음,[서울대학교] 총학생회 규정집 (2026.09.06 개정).pdf,1U9EjXmHKU_AgVGpW7DJQBlif7IvcaVOT,,"유일한 규정집 묶음, 회칙 단독본(09.04)보다 늦음"
+서울대학교,총학생회칙,2026-09-04,pdf,LATEST,내 모음,[서울대학교] 총학생회칙 (2026.09.04 개정).pdf,175yug5btGRFXMRrpadiJlDr04zcUvCW4,,총학생회칙 최신판 pdf. md는 같은 판
+서울대학교,총학생회칙,2026-09-04,md,ALT_FORMAT,내 모음,[서울대학교] 총학생회칙 (2026.09.04 개정).md,1WkkKFHh0BljuPLW74b85KvOfNc2DEb-O,,2026.09.04판 md
+서울사이버대학교,총학생회칙,2025-03-15,pdf,LATEST,최현준,[서울사이버대학교] 총학생회칙 (2025.03.15 개정).pdf,1xuHXzp-gjLke_DXoxsGaLTTbn_bNErUh,사이버대,묶음 내 유일 판. C에 없음 → C로 편입
+서울시립대학교,기숙사학생위원회 운영에 관한 기본세칙,2022-11-10,hwp,LATEST,내 outdated,[서울시립대학교] 기숙사학생위원회 운영에 관한 기본세칙 (2022.11.10).hwp,1UjsDW5OLXgx-pWilNJzmyPmxycBQSwRD,,"C에 없는 세칙, 유일 판. 2022.11.10이 개정인지 제정인지 미상"
+서울시립대학교,대의원회의 운영에 대한 기본세칙,2022-08-16,hwp,LATEST,내 모음,"[서울시립대학교] 대의원회의 운영에 대한 기본세칙 (2022.08.16 개정, 이후 개정분 미반영).hwp",13Sm3xiUg7wMCMenvWAaxjpYedmsTJv6_,,"D 1PTLR(2023.08.16 표기)과 동일 바이트. hwp라 원문 미확인, 개정일 표기 상충"
+서울시립대학교,도서관운영위원회 운영세칙,,hwp,LATEST,내 outdated,[서울시립대학교] 도서관운영위원회 운영세칙 (개정일 미상).hwp,1xUeVNHSIb8boEGoBo5R7AEIp-Y0DAoHB,,"C에 없는 세칙, 일자 없는 유일 판(비교 대상 없음)"
+서울시립대학교,선거시행세칙,2022-08-16,hwp,LATEST,내 모음,"[서울시립대학교] 선거시행세칙 (2022.08.16 개정, 이후 개정분 미반영).hwp",1YsXEW6fg1OSDCcVJFCF-8Xd5KyLQOyqn,,D 1Vewf와 동일 사본 중 C 우선
+서울시립대학교,신구비교,,md,REFERENCE,내 모음,[서울시립대학교] 신구비교.md,1IkSUrHljzpIYmHtd_cAOR74J9FDXW_zz,,_신구비교/ md 메모(판 아님)
+서울시립대학교,재정의 운영에 관한 기본세칙,2022-11-10,hwp,LATEST,내 모음,[서울시립대학교] 재정의 운영에 관한 기본세칙 (2022.11.10 개정).hwp,1Jak5Z0dLD6Xl0nUi7ZQTULAN80dw6Hhp,,D 14_dM과 동일 사본 중 C 우선
+서울시립대학교,재정의 운영에 관한 기본세칙 별표1 예산총칙,,pdf,LATEST,내 outdated,[서울시립대학교] 재정의 운영에 관한 기본세칙 별표1 예산총칙 (개정일 미상).pdf,1rys2p8UC0oDzABMsLWDbbiLb7e6wt86W,,일자 없는 별표. 2022.11.10 세칙 hwp에 포함됐는지·같은 판인지 확인
+서울시립대학교,재정의 운영에 관한 기본세칙 별표2 예산안(예시),,pdf,LATEST,내 outdated,[서울시립대학교] 재정의 운영에 관한 기본세칙 별표2 예산안(예시) (개정일 미상).pdf,11zR3oWzZdPKaePXxlCWMXTKN0Z8GX7JW,,일자 없는 별표(예시 서식). 2022.11.10 세칙 hwp 포함 여부·판 확인
+서울시립대학교,중앙운영위원회 운영에 관한 기본세칙,2020-01-29,hwp,LATEST,내 모음,[서울시립대학교] 중앙운영위원회 운영에 관한 기본세칙 (2020.01.29 제정).hwp,18TAW9uWV7o-BRacGz8iXgwtorJf7KtVT,,D 1K1gM과 동일 사본 중 C 우선(제정판)
+서울시립대학교,총학생회칙,2022-09-27,pdf,LATEST,내 모음,"[서울시립대학교] 총학생회칙 (2022.09.27 개정, 이후 개정분 미반영).pdf",1JiQtBufc5XDsndrypVhSEFm0WcE7XBFe,,"A·D 동일 사본 중 C 우선. '이후 개정분 미반영' 표기, 후속 판은 묶음에 없음"
+서울시립대학교,학과·부 학생회비 기본세칙,2017-08-27,pdf,LATEST,내 outdated,[서울시립대학교] 학과·부 학생회비 기본세칙 (2017.08.27 개정).pdf,1R3s6Z6f_BOUjywd7xhLKwPllbtw_RtMf,,"C에 없는 세칙, 묶음 내 유일 판"
+서울시립대학교,학생 권익 보호를 위한 기본세칙,2020-06-17,hwp,LATEST,내 outdated,[서울시립대학교] 학생 권익 보호를 위한 기본세칙 (2020.06.17 시행).hwp,1lkW_4nLeA6pAEuPRWctnIETTqdy9ROCJ,,"C에 없는 세칙, 유일 판. 파일명 날짜는 시행일"
+서울시립대학교,학생총투표 시행세칙,2020-01-29,hwp,LATEST,내 outdated,[서울시립대학교] 학생총투표 시행세칙 (2020.01.29 제정).hwp,1kfMcx8FSZdXiVeLanyP4viHVVG4YBr4h,,"C에 없는 세칙, 유일 판(제정)"
+서울시립대학교,학생총회 의사진행에 대한 기본세칙,2015-01-27,pdf,LATEST,내 모음,[서울시립대학교] 학생총회 의사진행에 대한 기본세칙 (2015.01.27 개정).pdf,1HTrwcP8QDLaRkg0FasRn5NNM3vPEOqpt,,D 1y2Ja와 동일 사본 중 C 우선
+서울시립대학교,회칙개정위원회 운영에 관한 기본세칙,2020-01-28,hwp,LATEST,내 outdated,[서울시립대학교] 회칙개정위원회 운영에 관한 기본세칙 (2020.01.28 개정).hwp,1z6dAb5lzRzEbCcCHLsHsCTaAEKab_yan,,"C에 없는 세칙, 묶음 내 유일 판"
+서울신학대학교,총학생회칙,2023-09-07,md,LATEST,내 모음,[서울신학대학교] 총학생회칙 (2023.09.07 개정).md,13YSMhDqyslBoRBjZSFtkOVKLwTIQa92D,,판정 대상 밖(C 단독판)
+서울장신대학교,선거시행세칙,,pdf,LATEST,내 모음,[서울장신대학교] 선거시행세칙 (개정일 미상).pdf,12-jYTbOnJWwodwjZxUuGKptxsINi-FoT,,판정 대상 밖(C 단독판)
+서울장신대학교,총학생회칙,,pdf,LATEST,내 모음,[서울장신대학교] 총학생회칙 (개정일 미상).pdf,1MzpgxNGedwRm9RsVKNxU_Rv1gjN3XzO7,,판정 대상 밖(C 단독판)
+서울장신대학교,총학생회칙 제20조 개정안 공고,2021-05-20,pdf,REFERENCE,내 모음,[서울장신대학교] 총학생회칙 제20조 개정안 공고 (2021.05.20).pdf,148TRgiMHsyk6EX6UpSztrsclVRh843rg,,판정 대상 밖(C 단독판)
+서원대학교,총학생회칙,2026-03-03,hwp,LATEST,내 모음,[서원대학교] 총학생회칙 (2026.03.03 개정).hwp,1afc8GoTQ66Yj0uowf4I2TsrnHnTJR-E0,,판정 대상 밖(C 단독판)
+서원대학교,총학생회칙 신구조문대비표,2026-03-03,hwp,REFERENCE,내 모음,[서원대학교] 총학생회칙 신구조문대비표 (2026.03.03 개정).hwp,1-MxXTnCKRjyvlw_5ShUw5a74nuHeKFti,,판정 대상 밖(C 단독판)
+서원대학교,학생자치단체 선거 규약,2025-04-29,hwp,LATEST,내 모음,[서원대학교] 학생자치단체 선거 규약 (2025.04.29 개정).hwp,1v2WxHQmdggFAEPn7COSf0n_91oZcMcN0,,판정 대상 밖(C 단독판)
+서원대학교,학생자치단체 예산 규약,2015-03-13,hwp,LATEST,내 모음,[서원대학교] 학생자치단체 예산 규약 (2015.03.13 개정).hwp,1TGqYti9GifqC2SO2IEL0RbvHsx01eN3x,,판정 대상 밖(C 단독판)
+성결대학교,선거시행세칙,,md,LATEST,내 모음,[성결대학교] 선거시행세칙 (개정일 미상).md,1O_GgPh9NXfd6S5CHzm3yyiwdqRkoWEdA,,판정 대상 밖(C 단독판)
+성결대학교,총학생회칙,2005-11-30,md,LATEST,내 모음,[성결대학교] 총학생회칙 (2005.11.30 개정).md,1O3D542cHU_nuQaDr2Hws8v13aCQajODu,,판정 대상 밖(C 단독판)
+성공회대학교,총학생회칙,2018-03-22,hwp,LATEST,내 모음,[성공회대학교] 총학생회칙 (2018.03.22 개정).hwp,1bnhbTOaRZ5gfU7Syl_4krwaiLn4Sp_x_,,판정 대상 밖(C 단독판)
+성균관대학교,신구비교,,md,REFERENCE,내 모음,[성균관대학교] 신구비교.md,1FVtOCwqrCcepbVGcCXULGqAGvkv51mn5,,_신구비교/ md 메모
+성균관대학교,재정운용세칙,2023-10-23,pdf,LATEST,내 모음,[성균관대학교] 재정운용세칙 (2023.10.23 개정).pdf,1ZUFGPm9BySteGbPqEX6vLlE7cUIFDgFD,,재정운용세칙 단독판
+성균관대학교,전체학생대표자회의 운영세칙,,pdf,LATEST,내 모음,[성균관대학교] 전체학생대표자회의 운영세칙 (개정일 미상).pdf,1KoNedqeDQCXGGWU5fYBEnz6sP0uq90Jf,,"유일판(개정일 미상). 비교할 날짜판 없음, B 사본과 동일"
+성균관대학교,총학생회 선거시행세칙,2025-10-31,pdf,LATEST,내 모음,[성균관대학교] 총학생회 선거시행세칙 (2025.10.31 개정).pdf,1NAuodr_gNysO0cWQsaGZHQXb6dHiJyHC,,선거시행세칙 최신판(D 2022.10.30판보다 새 판)
+성균관대학교,총학생회칙,2025-11-03,pdf,LATEST,내 모음,[성균관대학교] 총학생회칙 (2025.11.03 개정).pdf,12RvXYp0ymsP_ftL5xx5rvThvp4Qz4X-A,,총학생회칙 최신판(A 2022~2025판 중 가장 늦음과 동일)
+성균관대학교,학생회비 운용 가이드라인,2023-07-17,pdf,LATEST,내 모음,[성균관대학교] 학생회비 운용 가이드라인 (2023.07.17 채택).pdf,1r9rkXbG4uicbdXZKOvygEnICeBTa7lox,,채택된 가이드라인 단독판
+성균관대학교 인문사회과학캠퍼스,총학생회 선거운동규칙,2025-11-05,pdf,LATEST,내 모음,[성균관대학교 인문사회과학캠퍼스] 총학생회 선거운동규칙 (2025.11.05 개정).pdf,1Lwrfm_9QYU_aZuN946L23h6v9IEiThS5,,인사캠 선거운동규칙 단독판
+성균관대학교 자연과학캠퍼스,총학생회 선거운동규칙,2025-11-05,pdf,LATEST,내 모음,[성균관대학교 자연과학캠퍼스] 총학생회 선거운동규칙 (2025.11.05 개정).pdf,1b7ZenbAftz9Gwm6zYXAYNeC1KNHZOBVq,,자과캠 선거운동규칙 단독판(인사캠과 크기 다름)
+성신여자대학교,선거시행세칙,2024-09-03,hwp,LATEST,내 모음,[성신여자대학교] 선거시행세칙 (2024.09.03 개정).hwp,1ZV0MVBk8svCIPVGXt8K_QTZ3ZK08tJwS,,단독 선거시행세칙. 묶음(2022)보다 새 판
+성신여자대학교,총학생회칙 및 세칙,2022-12-11,pdf,LATEST,내 모음,[성신여자대학교] 총학생회칙 및 세칙 (2022.12.11 개정).pdf,17IZtlZmkCjP3Wl4EmB3lDG5W6Vcv-lMy,,묶음 2022.12.11 판 pdf
+성신여자대학교,총학생회칙 및 세칙,2022-12-11,hwp,ALT_FORMAT,내 모음,[성신여자대학교] 총학생회칙 및 세칙 (2022.12.11 개정).hwp,1jVtjG15GUvFzC0qrcKEQ09qRSBZfgzM9,,같은 2022.12.11 묶음 hwp
+세종대학교,총학생회 및 자치기구의 선거 후보자 자격요건에 관한 규정,1997-10-20,pdf,LATEST,내 모음,"[세종대학교] 총학생회 및 자치기구의 선거 후보자 자격요건에 관한 규정 (1997.10.20 시행, 대학 규정).pdf",1bgSLLGqxy29IBinSpZZKHAZkqazYCzjX,,판정 대상 밖(C 단독판)
+세한대학교,총학생회칙,,md,LATEST,내 모음,[세한대학교] 총학생회칙 (개정일 미상).md,1aZwS6yF9h-X7vRKr9D-5lvjU7iPSGEX2,,판정 대상 밖(C 단독판)
+세한대학교,총학생회칙 구 홈페이지본,2009-07-01,md,LATEST,내 모음,[세한대학교] 총학생회칙 구 홈페이지본 (2009.07.01 시행).md,1XkhPlzIR3hnOPkkv3AhRFxxJuY6vJGMq,,판정 대상 밖(C 단독판)
+수원가톨릭대학교,선거관리위원회 시행세칙,2024-03-14,pdf,LATEST,내 모음,[수원가톨릭대학교] 선거관리위원회 시행세칙 (2024.03.14 개정).pdf,139uS6Kp-7JqsWogvdWVED__TKNaFmdMy,,판정 대상 밖(C 단독판)
+수원가톨릭대학교,총학생회칙,2024-03-14,pdf,LATEST,내 모음,[수원가톨릭대학교] 총학생회칙 (2024.03.14 개정).pdf,1dhoFR9CegwAEmRdiBvRIrH0AitJlLSgO,,판정 대상 밖(C 단독판)
+수원대학교,선거시행세칙,2024-09-09,pdf,LATEST,내 모음,[수원대학교] 선거시행세칙 (2024.09.09 개정).pdf,1jq1-mWpZfBGlis5v7Ae7vgbKpR7DHNs1,,판정 대상 밖(C 단독판)
+수원대학교,재정운용세칙,2026-01-14,pdf,LATEST,내 모음,[수원대학교] 재정운용세칙 (2026.01.14 개정).pdf,1OaZZZTGsfGVLYrYRbdc9KkLQaZqaaZPA,,판정 대상 밖(C 단독판)
+수원대학교,총학생회칙,2026-01-14,pdf,LATEST,내 모음,[수원대학교] 총학생회칙 (2026.01.14 개정).pdf,1Jop_8U-hVC00olSqliycfMuJxGlcbF6G,,판정 대상 밖(C 단독판)
+숙명여자대학교,총학생회 선거시행세칙,2020-10-29,pdf,LATEST,내 모음,[숙명여자대학교] 총학생회 선거시행세칙 (2020.10.29 일부개정).pdf,1Ef6PTjOIR3XtjMtp4hxh2r21QeU1faBh,,판정 대상 밖(C 단독판)
+숙명여자대학교,총학생회칙,2025-03-20,pdf,LATEST,내 모음,"[숙명여자대학교] 총학생회칙 (2025.03.20 개정, 2026 대학요람 수록본).pdf",1XPARvRaeBm_Oz5yN5H-SkQQ3H9ON8Jgz,,판정 대상 밖(C 단독판)
+숭실대학교,IT지원위원회 운영세칙,2024-04-09,hwp,LATEST,내 모음,[숭실대학교] IT지원위원회 운영세칙 (2024.04.09 제정).hwp,1nL__m4jwy3B-BtuMySzaF7ZgryQ-vBcz,,묶음 내 유일 판(제정)
+숭실대학교,감사시행세칙,2024-09-10,pdf,LATEST,내 모음,[숭실대학교] 감사시행세칙 (2024.09.10 개정).pdf,1rccXXdZpsKZX9mTOa86J9AHQHSfR9oNW,,묶음 내 유일 판
+숭실대학교,교지편집위원회 운영세칙,2023-09-05,hwp,LATEST,내 모음,[숭실대학교] 교지편집위원회 운영세칙 (2023.09.05 개정).hwp,1TZIbxwkv9p6ym0ibX-NFpThWu7R2J9CG,,묶음 내 유일 판
+숭실대학교,선거시행세칙,2025-03-05,hwp,LATEST,내 모음,[숭실대학교] 선거시행세칙 (2025.03.05 개정).hwp,1_rfsHH7vKCq2IosaKGPNL0cLdCG6w-sL,,묶음 내 유일 판
+숭실대학교,총학생회칙,2026-04-07,hwp,LATEST,내 모음,[숭실대학교] 총학생회칙 (2026.04.07 개정).hwp,1kr6CNAOh3DqiEHFooIw1sbWblBXeluPL,,묶음 내 유일 판
+숭실대학교,학과(부) 학생회비 운용 시행세칙,2025-09-09,pdf,LATEST,내 모음,[숭실대학교] 학과(부) 학생회비 운용 시행세칙 (2025.09.09 개정).pdf,1LVlumcF61FvSlbpEmT_M_UOJDw1YLdBA,,같은 개정일 hwp와 쌍. pdf를 LATEST로
+숭실대학교,학과(부) 학생회비 운용 시행세칙,2025-09-09,hwp,ALT_FORMAT,내 모음,[숭실대학교] 학과(부) 학생회비 운용 시행세칙 (2025.09.09 개정).hwp,1E_phbEOIPYI1T4rPlfMol4dmfHE8VOyZ,,같은 개정일(2025.09.09) pdf와 형식만 다름(hwp)
+숭실대학교,학생복지위원회 운용세칙,2025-04-08,hwp,LATEST,내 모음,[숭실대학교] 학생복지위원회 운용세칙 (2025.04.08 개정).hwp,1PuZnKZSZq5khrS-PnHhkvE_rwhjm9M7H,,묶음 내 유일 판
+숭실대학교,학생인권위원회 운영세칙,2026-04-07,hwp,LATEST,내 모음,[숭실대학교] 학생인권위원회 운영세칙 (2026.04.07 개정).hwp,1r-dtwgYwnlv06n0NLhJRqYgOYIj7mYCj,,묶음 내 유일 판
+신경주대학교,선거시행세칙,2015-11-09,pdf,LATEST,내 모음,"[신경주대학교] 선거시행세칙 (학생자치단체선거시행세칙, 2015.11.09 개정).pdf",1k_imdjJJEqhEJYy-8kWlm3jNbHw_Ur4d,,묶음 내 유일 판. 2024 통합 이전 학교 판일 수 있음(가설)
+신경주대학교,총학생회칙,2024-12-12,pdf,LATEST,내 모음,"[신경주대학교] 총학생회칙 (학생회 회칙, 2024.12.12 개정).pdf",181j2MnQ3mDLnsOtmSeZj2b4VHs5pSGkT,,같은 '학생회 회칙'의 최신 판(2017.10.18 판보다 새 판)
+신라대학교,재정운용 및 선거시행 세칙,2026-09-11,hwp,HOLD,내 모음,[신라대학교] 재정운용 및 선거시행 세칙 (2026.09.11 개정).hwp,1_dti9WCm5vZTC9rHUl_xXJOsAZtwgCsN,,[검토] 크기는 09.29본과 같으나 sha256·본문이 다름. 어느 판이 시행본인지 원문으로 못 정함 → 보존
+신라대학교,재정운용 및 선거시행 세칙,2026-09-29,hwp,LATEST,내 모음,[신라대학교] 재정운용 및 선거시행 세칙 (2026.09.29 개정).hwp,1mpTrW8vwkp2VJY0UBCqKfsoBvyf0v0p9,,[검토] 09.11본과 내용이 다름. 2026.09.29는 수집일과 같아 개정일 근거 약함(원문 부칙엔 09.09·09.11)
+신라대학교,총학생회칙,2026-09-11,hwp,HOLD,내 모음,[신라대학교] 총학생회칙 (2026.09.11 개정).hwp,16XQcMg7cVtMzqsKcvDd6lVjwse09_6uO,,[검토] 크기는 09.29본과 같으나 sha256·본문이 다름. 어느 판이 시행본인지 원문으로 못 정함 → 보존
+신라대학교,총학생회칙,2026-09-29,hwp,LATEST,내 모음,[신라대학교] 총학생회칙 (2026.09.29 개정).hwp,1j1asNzQUPyp4mQIH7rW87n1JgBjaEJER,,[검토] 09.11본과 내용이 다름. 2026.09.29는 수집일과 같아 개정일 근거 약함(원문 부칙엔 09.09·09.11)
+신한대학교,감사운영세칙,2026-06-22,pdf,LATEST,내 모음,[신한대학교] 감사운영세칙 (2026.06.22 개정).pdf,1QfvT8rr7j9OTnV7k907BVY0gObJreMRw,,감사운영세칙 단독판
+신한대학교,선거시행세칙,2025-12-19,pdf,LATEST,내 모음,[신한대학교] 선거시행세칙 (2025.12.19 개정).pdf,17zL-M41LKn-aZuzYPGDRTYQne6MGEitY,,선거시행세칙 단독판
+신한대학교,재정운용세칙,2026-04-03,pdf,LATEST,내 모음,[신한대학교] 재정운용세칙 (2026.04.03 개정).pdf,1Uf2qqroPOVQgg0IPWwQdHSV6aHyy_QDi,,재정운용세칙 단독판
+신한대학교,총학생회칙,2026-04-03,pdf,LATEST,내 모음,[신한대학교] 총학생회칙 (2026.04.03 개정).pdf,16HQZxtFlf0RBpW2EcQFkYJuEoIeglKaR,,총학생회칙 최신판(A 2025.12.19판보다 새 판)
+아세아연합신학대학교,총학생회칙,2020-10-05,pdf,LATEST,최현준,[아세아연합신학대학교] 총학생회칙 (2020.10.05 개정).pdf,1cJfGNLts5Z3c4GRKg-mDat4nOEaHPLWM,,유일본. 정식 명칭 아세아연합신학대학교
+아신대학교,총학생회칙,2021-12-06,pdf,LATEST,내 모음,[아신대학교] 총학생회칙 (2021.12.06 개정).pdf,1DEPgFI2DSUoEYe1eW_m02f9nH5c4Us-4,,판정 대상 밖(C 단독판)
+아신대학교,총학생회칙 개정안 신구조문대조표,2021-12-06,pdf,REFERENCE,내 모음,[아신대학교] 총학생회칙 개정안 신구조문대조표 (2021.12.06 공포).pdf,1qzbKGTaO8szoLF0NZffYqyL91HumDKVh,,판정 대상 밖(C 단독판)
+아주대학교,온라인 선거시행세칙,2025-10-29,pdf,LATEST,내 모음,[아주대학교] 온라인 선거시행세칙 (2025.10.29 개정).pdf,1ykp-RgleTwoWq36vktay-H3mhwUamsMr,,판정 대상 밖(C 단독판)
+아주대학교,총학생회칙,2025-10-29,pdf,REFERENCE,내 모음,[아주대학교] 총학생회칙 (2025.10.29 개정안).pdf,1NB4nV_-Y6fV-XEic6QmerNSZIzxECFKN,,판정 대상 밖(C 단독판)
+연세대학교,신구비교,,md,REFERENCE,내 모음,[연세대학교] 신구비교.md,1A7AYO64ISuzPq3cOUqJeRHJwncb4qSIS,,_신구비교 md 메모
+연세대학교 미래캠퍼스,RC공동관리운영세칙,2026-05-12,pdf,LATEST,내 모음,[연세대학교 미래캠퍼스] RC공동관리운영세칙 (2026.05.12 제정).pdf,1bf48UxwurOz2h7mPZgiY_CNVLrPjS5St,,2026.05.12 제정 유일본
+연세대학교 미래캠퍼스,감사운영세칙,2026-05-12,pdf,LATEST,내 모음,[연세대학교 미래캠퍼스] 감사운영세칙 (2026.05.12 개정).pdf,1P3tm2HogcmNl6VFrDlYjBycJ8hjAr4XA,,해당 세칙 유일본. 개정안이 2026.05.12 신설로 표기한 세칙과 일치
+연세대학교 미래캠퍼스,기록물관리세칙,2026-05-12,pdf,LATEST,내 모음,[연세대학교 미래캠퍼스] 기록물관리세칙 (2026.05.12 개정).pdf,1X_uZFNx9uoz8Mmwvni7uU7WLI5sPxZod,,해당 세칙 유일본
+연세대학교 미래캠퍼스,사무처리세칙,2026-05-12,pdf,LATEST,내 모음,[연세대학교 미래캠퍼스] 사무처리세칙 (2026.05.12 개정).pdf,1g0BMNFtl72JmL7oIbw1X60XEbA4FXH5m,,해당 세칙 유일본
+연세대학교 미래캠퍼스,선거시행세칙,2024-10-30,pdf,LATEST,내 모음,[연세대학교 미래캠퍼스] 선거시행세칙 (2024.10.30 개정).pdf,1NEifbxv00G5qCizOIidcqin2q-WiLDOz,,해당 세칙 유일본
+연세대학교 미래캠퍼스,재정운용세칙,2024-10-30,pdf,LATEST,내 모음,[연세대학교 미래캠퍼스] 재정운용세칙 (2024.10.30 개정).pdf,1cFhRtHLsHljANl6zGlXBF_rIrcNkSX_R,,해당 세칙 유일본
+연세대학교 미래캠퍼스,총학생회칙,2026-05-12,pdf,LATEST,내 모음,[연세대학교 미래캠퍼스] 총학생회칙 (2026.05.12 개정).pdf,1t9wmNLR0yvhSRrQKTxcXcVFky7TZi6gF,,"[검토] 표지는 일부개정안이나 본문은 부칙까지 전문, <2026.05.12. 개정> 표기 67곳·찬성 대의원 명단 → 시행 전문"
+연세대학교 미래캠퍼스,학생회 및 학생단체 운영에 관한 규정,2026-02-07,md,LATEST,내 모음,[연세대학교 미래캠퍼스] 학생회 및 학생단체 운영에 관한 규정 (2026.02.07 개정).md,19_0MjMaA979QQcJ9gpQMsrC3w81ipxGc,,대학 규정 md 유일본
+연세대학교 미래캠퍼스,회의진행세칙,2024-10-30,pdf,LATEST,내 모음,[연세대학교 미래캠퍼스] 회의진행세칙 (2024.10.30 개정).pdf,1WSfulgSO0bcab-_V-6R9G9ZEaULE60Tj,,해당 세칙 유일본
+연세대학교 미래캠퍼스,회칙제정개정폐지에관한세칙,2024-10-30,pdf,LATEST,내 모음,[연세대학교 미래캠퍼스] 회칙제정개정폐지에관한세칙 (2024.10.30 개정).pdf,1qzvZJsRWpqJPJKgxV-4NyQf2F4rxpLbO,,해당 세칙 유일본
+연세대학교 신촌·국제캠퍼스,감사위원회 운영에 관한 세칙,2026-08-10,pdf,LATEST,내 모음,[연세대학교 신촌·국제캠퍼스] 감사위원회 운영에 관한 세칙 (2026.08.10 개정).pdf,1JgJxjaJACOlb0Ak6lWsjs-gInu3-Fzol,,해당 세칙 유일본
+연세대학교 신촌·국제캠퍼스,법제위원회 운영에 관한 세칙,2026-04-27,pdf,LATEST,내 모음,[연세대학교 신촌·국제캠퍼스] 법제위원회 운영에 관한 세칙 (2026.04.27 개정).pdf,1DXiS4NKu5BoWi0k9p-yHo0Rb78kmKTJ-,,해당 세칙 유일본
+연세대학교 신촌·국제캠퍼스,선거 및 학생총투표에 관한 세칙,2025-03-16,pdf,LATEST,내 모음,[연세대학교 신촌·국제캠퍼스] 선거 및 학생총투표에 관한 세칙 (2025.03.16 개정).pdf,1g087mV8WFaQILJyhbjUt2g1sr1-LtCrJ,,"[원문] 제110조 <개정 2025. 3. 16.> 확인, 신촌·국제 선거 세칙 최신판"
+연세대학교 신촌·국제캠퍼스,의결기구에 관한 세칙,2025-03-31,pdf,LATEST,내 모음,[연세대학교 신촌·국제캠퍼스] 의결기구에 관한 세칙 (2025.03.31 개정).pdf,1Pjs6y3iXIXPJpBouGxeXx-suPRf_Llo-,,B·D 2020.08.31 제정판보다 새 판
+연세대학교 신촌·국제캠퍼스,재정관리세칙,2022-10-10,pdf,LATEST,내 모음,[연세대학교 신촌·국제캠퍼스] 재정관리세칙 (2022.10.10 개정).pdf,1349mIE2a9lYswegSzapjczp4v6NPmtIj,,해당 세칙 유일본
+연세대학교 신촌·국제캠퍼스,총학생회칙,2025-09-11,pdf,LATEST,내 모음,[연세대학교 신촌·국제캠퍼스] 총학생회칙 (2025.09.11 개정).pdf,1B-sqnpywIGNzYiNb8zG73mJt5Gd7ugJy,,신촌·국제 총학생회칙 최신판
+연세대학교 신촌·국제캠퍼스,학생회 및 학생단체 운영에 관한 규정,2026-03-04,md,LATEST,내 모음,[연세대학교 신촌·국제캠퍼스] 학생회 및 학생단체 운영에 관한 규정 (2026.03.04 개정).md,1-jAdrmFsnK7ioJZEccmlZqpI80oTYOpB,,대학 규정 md 유일본
+연세대학교 신촌·국제캠퍼스,회원 등록 및 관리에 관한 세칙,2021-03-01,pdf,LATEST,내 모음,[연세대학교 신촌·국제캠퍼스] 회원 등록 및 관리에 관한 세칙 (2021.03.01 개정).pdf,1B-aobN71-c80DRkJ3hJcQyFsepPkXar0,,해당 세칙 유일본
+영남대학교,총학생회칙,2026-09-15,pdf,LATEST,내 모음,[영남대학교] 총학생회칙 (2026.09.15 개정).pdf,1jejk-tsqPI48DAz5NYu8rTiQTr1QTWh2,,판정 대상 밖(C 단독판)
+영남신학대학교,총학생회칙,2021-12-10,pdf,LATEST,내 모음,[영남신학대학교] 총학생회칙 (2021.12.10 개정).pdf,15vGyxhuqZyq8lgJiDfCOr_h-0_nZpcKC,,확정판 중 최신(개정안 원본 연혁 끝이 2021.12.10 학생총투표). 2025.12 수정안 가결 여부는 미확인
+영남신학대학교,총학생회칙 개정안,2025-12-04,pdf,REFERENCE,내 모음,[영남신학대학교] 총학생회칙 개정안 (2025.12.04 개정).pdf,1gmsn-nd1c5NXjR2FNIgMsktwO-vy-Dvj,,"[원문] 원본·수정안·대조자료 3부 구성 '개정안 세부사항'. 수정안 연혁 끝에 2025.12.02 정기총회 개정 표기, 가결·공포 증거 없음"
+영산대학교,총학생회칙,2023-03-01,pdf,LATEST,내 모음,[영산대학교] 총학생회칙 (2023.03.01 개정).pdf,1wqGtzevAbfOJMgQyrV4fmK-9PQ2FIkuV,,"최신판. A 사본과 동일, C 우선"
+영산대학교,학생회선거규정,2023-03-01,pdf,LATEST,내 모음,[영산대학교] 학생회선거규정 (2023.03.01 개정).pdf,10_Zklaue3XZfNxg0yPFNeVglGskedYQQ,,"최신판. A 사본과 동일, C 우선"
+예원예술대학교,총학생회칙,2026-07-22,pdf,LATEST,내 모음,[예원예술대학교] 총학생회칙 (2026.07.22 개정).pdf,1CxqEYRj1rn3kpuxAyMqL_Qm6866sji4w,,최신판(같은 판 pdf·hwp 중 pdf를 LATEST)
+예원예술대학교,총학생회칙,2026-07-22,hwp,ALT_FORMAT,내 모음,[예원예술대학교] 총학생회칙 (2026.07.22 개정).hwp,1b-dKhc2wr0KnNID4NoYHPJDHaX9R17Lo,,같은 2026.07.22판 hwp
+용인대학교,규정집,2026-09-09,hwpx,LATEST,내 모음,[용인대학교] 규정집 (2026.09.09 개정).hwpx,1byKFFVO77ZY3zEJKCL90insdvBh5lgSA,,판정 대상 밖(C 단독판)
+용인대학교,총학생회선거 시행세칙,2022-08-18,md,LATEST,내 모음,[용인대학교] 총학생회선거 시행세칙 (2022.08.18 개정).md,1N1vG0K-8taQ9UGaAKqbLE7nAOHAPa8I2,,판정 대상 밖(C 단독판)
+용인대학교,총학생회칙,2026-03-26,md,LATEST,내 모음,[용인대학교] 총학생회칙 (2026.03.26 개정).md,1BE-tke5qpbM1fp7mUqlqQEk-i2foaeaO,,판정 대상 밖(C 단독판)
+우석대학교,총학생회칙,2026-03-26,hwp,LATEST,내 모음,[우석대학교] 총학생회칙 (2026.03.26 개정).hwp,1LcZqvaEatwYeRCtBORatn5qs8v1xYMHq,,판정 대상 밖(C 단독판)
+우석대학교,학생회 선거시행규정,2025-10-31,hwp,LATEST,내 모음,[우석대학교] 학생회 선거시행규정 (2025.10.31 개정).hwp,1G0tD5V0Fj3BRh-6o8Bq5UXhHXIaxUsfM,,판정 대상 밖(C 단독판)
+우송대학교,총학생회칙,2024-04-09,pdf,LATEST,내 모음,[우송대학교] 총학생회칙 (2024.04.09 개정).pdf,1ek6jJi7OtCohqKERrZtSg83qMS-95xin,,A 학생회칙 2021판보다 새 판
+우송대학교,학생회장·부회장선거규정,2021-03-08,pdf,LATEST,내 모음,[우송대학교] 학생회장·부회장선거규정 (2021.03.08 개정).pdf,1I1dAQn_gWvQYAyHhHN-aqlOKZt2ZG6Zl,,해당 규정 유일본
+울산과학기술원,감사시행세칙,2025-06-04,md,LATEST,내 모음,[울산과학기술원] 감사시행세칙 (2025.06.04 개정).md,1Kyo335lyqgTH5jaSBWoI6iJ9hCesOe9t,,판정 대상 밖(C 단독판)
+울산과학기술원,기록물관리세칙,2022-12-05,md,LATEST,내 모음,[울산과학기술원] 기록물관리세칙 (2022.12.05 개정).md,1_3z2uF0Do2FUvTUh4pQdaBGTZek-oPnl,,판정 대상 밖(C 단독판)
+울산과학기술원,사무처리세칙,2022-12-05,md,LATEST,내 모음,[울산과학기술원] 사무처리세칙 (2022.12.05 개정).md,15bU1IB7_qjqahmzJFzZgQjZrE4QzsvHp,,판정 대상 밖(C 단독판)
+울산과학기술원,선거시행세칙,2024-03-28,md,LATEST,내 모음,[울산과학기술원] 선거시행세칙 (2024.03.28 개정).md,1FBzF1hmSbgw1FsWRAKYPfhp7JnHb7Ylq,,판정 대상 밖(C 단독판)
+울산과학기술원,재정운용세칙,2024-03-28,md,LATEST,내 모음,[울산과학기술원] 재정운용세칙 (2024.03.28 개정).md,1OhHohH-tQ-UB2-CXt3H__VVKyes3la-H,,판정 대상 밖(C 단독판)
+울산과학기술원,총학생회칙,2024-03-28,pdf,ALT_FORMAT,최현준,[울산과학기술원] 총학생회칙 (2024.03.28 개정).pdf,1fBK1m1DpG7t7QQlwxht1JwVT7-IM8B2X,,"배치 밖 C [울산과학기술원] 총학생회칙(2024.03.28).md와 같은 판, pdf 원본"
+울산과학기술원,총학생회칙,2024-03-28,md,LATEST,내 모음,[울산과학기술원] 총학생회칙 (2024.03.28 개정).md,1LIQ4PF37buvmQnyjzW7VSV7onYm5E5Gk,,판정 대상 밖(C 단독판)
+울산과학기술원,회의진행세칙,2022-12-05,md,LATEST,내 모음,[울산과학기술원] 회의진행세칙 (2022.12.05 개정).md,1y8yaHRm3Nrd9SP_X35Go5iG5aI7ovLGi,,판정 대상 밖(C 단독판)
+웅지세무대학교,총학생회칙,2020-12-16,pdf,LATEST,최현준,[웅지세무대학교] 총학생회칙 (2020.12.16 개정).pdf,1D0dgpdS_p0f32J76oghQBvg8rNxzAGVM,전문대,"C에 없음, 묶음 내 유일 판. 날짜는 A 규칙상 개정·공포일"
+위덕대학교,학생활동 규정,2024-02-20,hwp,LATEST,내 모음,[위덕대학교] 학생활동 규정 (2024.02.20 개정).hwp,1eA4OEmCYlva-3exU8wQJ4F3T8xijJr-O,,판정 대상 밖(C 단독판)
+유원대학교,선거규정,2024-03-01,pdf,LATEST,내 모음,[유원대학교] 선거규정 (2024.03.01 개정).pdf,17Z-AjZGNz17USXZiLXfvizARfj4rq9sH,,선거규정 단독판
+유원대학교,총학생회칙,2016-09-01,hwp,LATEST,내 모음,[유원대학교] 총학생회칙 (2016.09.01 개정).hwp,1m1d-nlPH4Q05x1IvuMzKgItc2yFhOSqh,,"hwp라 원문 미확인. 본교판. 아산캠판과 크기(18,432 B) 같아 동일 파일인지 확인"
+유원대학교 아산캠퍼스,총학생회칙,2016-09-01,hwp,LATEST,내 모음,[유원대학교 아산캠퍼스] 총학생회칙 (2016.09.01 개정).hwp,1285gG1aTYLxcIVvg6QhnMJvlBQT4SMce,,"본교판과 크기 동일하나 캠퍼스 다름. hwp라 원문 미확인, 512 B 단위라 우연 일치 가능"
+을지대학교,총학생회칙,2023-12-01,pdf,LATEST,내 모음,[을지대학교] 총학생회칙 (2023.12.01 개정).pdf,1JfpkECyZOIIWduSfVmkiG9PAS-TUQnAn,,대전캠퍼스 표기본과 동일 바이트. 학교 규정 출처로 보고 전교 표기 유지(가설)
+을지대학교,학생단체운영규정,2025-08-27,pdf,LATEST,내 모음,[을지대학교] 학생단체운영규정 (2025.08.27 개정).pdf,1iisQgifEeynGRfzF1tvkrngavZisY4Su,,묶음 내 유일 판
+을지대학교,학생선거규정,2023-12-01,pdf,LATEST,내 모음,[을지대학교] 학생선거규정 (2023.12.01 개정).pdf,1BV_pUo3mVCjdYeQ0xBbUoJY5KiQ9z7jc,,묶음 내 유일 판
+이화여자대학교,총학생회칙,2025-09-03,pdf,LATEST,내 모음,[이화여자대학교] 총학생회칙 (2025.09.03 개정).pdf,1ynlLXDBmcPAt5Q929H5EOypOfUHt5hIw,,묶음 내 최신 판
+인천가톨릭대학교 송도국제캠퍼스,총학생회칙,2025-03-07,hwp,ALT_FORMAT,내 모음,[인천가톨릭대학교 송도국제캠퍼스] 총학생회칙 (2025.03.07 개정).hwp,19JYkD_GSzv2CiRQR8v-e-luO6YcALt1-,,2025.03.07판 hwp(pdf와 같은 판)
+인천가톨릭대학교 송도국제캠퍼스,총학생회칙,2025-03-07,pdf,LATEST,내 모음,[인천가톨릭대학교 송도국제캠퍼스] 총학생회칙 (2025.03.07 개정).pdf,10rMkZacwZkuYqz3_qAEJ86sduZe_ZwGx,,최신판 pdf. hwp는 같은 판
+인하대학교,감사에 관한 세칙,2026-06-29,pdf,LATEST,내 모음,[인하대학교] 감사에 관한 세칙 (2026.06.29 개정).pdf,18C_vS1LaT0oedbHayb1Vdpy6VHVNjvJG,,해당 세칙 유일본
+인하대학교,선거관리위원회칙,2023-10-20,pdf,LATEST,내 모음,[인하대학교] 선거관리위원회칙 (2023.10.20 시행).pdf,1PuSTHsihGOn1DaLyWGJd1ChoU_xJAS2u,,선거관리위원회칙 유일본(선거에 관한 세칙과 별개)
+인하대학교,선거에 관한 세칙,2026-03-01,pdf,LATEST,내 모음,[인하대학교] 선거에 관한 세칙 (2026.03.01 개정).pdf,1z6TUiAfr-H0D-qU2WjgoDKsYfGDGU4N6,,해당 세칙 유일본
+인하대학교,재정·회계 세칙,2025-12-30,pdf,LATEST,내 모음,[인하대학교] 재정·회계 세칙 (2025.12.30 개정).pdf,16I0cgqsfe9Oi66W12xFBGXCwuGrfglz6,,해당 세칙 유일본
+인하대학교,총대의원회칙,2025-04-25,pdf,LATEST,내 모음,[인하대학교] 총대의원회칙 (2025.04.25 개정).pdf,135B6-JM7ftV4Ssmor-8bwlaInLF0t8AQ,,총대의원회칙 유일본
+인하대학교,총학생회 조직 구성에 관한 세칙,2024-07-12,pdf,LATEST,내 모음,[인하대학교] 총학생회 조직 구성에 관한 세칙 (2024.07.12 개정).pdf,1zrVukxLCTvUyjpzQAz42tgOSBAt6HNra,,해당 세칙 유일본
+인하대학교,총학생회칙,2023-01-01,pdf,LATEST,내 모음,[인하대학교] 총학생회칙 (2023.01.01 개정).pdf,1yH0RNwRW1h3tWFM3tEqRF2hpLWxJ8-T4,,A 중앙학생회칙과 동일 바이트. C 우선
+인하대학교,학생회칙 입법에 관한 세칙,2025-12-24,pdf,LATEST,내 모음,[인하대학교] 학생회칙 입법에 관한 세칙 (2025.12.24 개정).pdf,1QPhsTuSAtrn8pWRaV5M6acuGpmY2Qt3M,,"B와 동일본, C 우선"
+장로회신학대학교,총학생회칙,2023-03-13,pdf,LATEST,내 모음,[장로회신학대학교] 총학생회칙 (2023.03.13 개정).pdf,1ve8CUdv2KADcBVqpTfegBvBwDhnIZQ5s,,판정 대상 밖(C 단독판)
+전남대학교,감사시행세칙,2022-03-30,pdf,LATEST,내 모음,[전남대학교] 감사시행세칙 (2022.03.30 개정).pdf,185EDK5ESI9X_afzyybEACmPJgILpK-77,,판정 대상 밖(C 단독판)
+전남대학교,선거시행세칙,2026-09-23,pdf,LATEST,내 모음,[전남대학교] 선거시행세칙 (2026.09.23 개정).pdf,1Ti4swkwYNFF9Lwo4JPX2W1HPeDoRChlW,,판정 대상 밖(C 단독판)
+전남대학교,선거시행세칙 개정 신구조문대비표,2026-09-23,pdf,REFERENCE,내 모음,[전남대학교] 선거시행세칙 개정 신구조문대비표 (2026.09.23 개정).pdf,1O78rV1NNoAATR2XUWCQ5PCcZkD9S7VQy,,판정 대상 밖(C 단독판)
+전남대학교,선거시행세칙 개정안 공포문,2026-09-23,pdf,REFERENCE,내 모음,[전남대학교] 선거시행세칙 개정안 공포문 (2026.09.23 개정).pdf,15BQgpz0fqu436ZEtZK198I11ZTA3_ghs,,판정 대상 밖(C 단독판)
+전남대학교,총학생회칙,2025-09-24,pdf,LATEST,내 모음,[전남대학교] 총학생회칙 (2025.09.24 개정).pdf,1dUfzKBKHG1up1pT7hbl4Ir39JhAyB6v-,,판정 대상 밖(C 단독판)
+전남도립대학교,총학생회칙,2015-10-27,pdf,LATEST,최현준,[전남도립대학교] 총학생회칙 (2015.10.27 개정).pdf,1GW_sjRdifkXD3TavpOmzPxCRKOh2mBjN,도립대(전문대학),유일본
+전북대학교,감사시행세칙,2026-04-08,hwp,LATEST,내 모음,[전북대학교] 감사시행세칙 (2026.04.08 개정).hwp,19nuTSgGJ3xz9gdi9KjALEPQBf4rGOXh8,,판정 대상 밖(C 단독판)
+전북대학교,선거시행세칙,2026-04-08,hwp,LATEST,내 모음,[전북대학교] 선거시행세칙 (2026.04.08 개정).hwp,19y7OuUPBUmobMZgrMKuZybCX8TErnrt2,,판정 대상 밖(C 단독판)
+전북대학교,총학생회칙,2026-04-08,hwp,LATEST,내 모음,[전북대학교] 총학생회칙 (2026.04.08 개정).hwp,1zG-yJ85A1W_TagnwqzLfuGzvzpXTM9f6,,판정 대상 밖(C 단독판)
+전주교육대학교,총학생회칙,2025-04-20,pdf,LATEST,내 모음,[전주교육대학교] 총학생회칙 (2025.04.20 개정).pdf,1zN1lKue5zTEWcozh_dOxTiZwWOlSLrKt,,최신판. A 동일 사본보다 C 우선
+전주대학교,총학생회칙,2026-04-06,pdf,LATEST,내 모음,[전주대학교] 총학생회칙 (2026.04.06 개정).pdf,1TK9La-LCz7V_GTJNdA5MAUEiVPAmZtLE,,최신판. A 2025.10.19판 대체
+제주대학교,선거시행세칙,2026-09-18,pdf,REFERENCE,내 모음,"[제주대학교] 선거시행세칙 (2026학년도 개정안, 부칙 시행일 2026.09.18).pdf",1wP0Pq1G5jUJaRehogdfpcbDw5mBo17XI,,"[원문] 제목 '2026학년도 개정안', 부칙 제1조 시행일 2026.09.18·전부개정(종전 세칙 폐지). 의결·공포 여부는 원문에 없어 확인 필요. 확정되면 LATEST"
+제주대학교,총학생회칙,2025-09-18,pdf,LATEST,내 모음,[제주대학교] 총학생회칙 (2025.09.18 개정).pdf,1v4Uhe6kLhyMktQ9V9ZQ_FrQ9AWmo3kmo,,A 동일 사본 중 C 우선
+조선대학교,선거시행세칙,2023-09-25,hwp,LATEST,내 모음,[조선대학교] 선거시행세칙 (2023.09.25 개정).hwp,1e70FuUE5-rqzWpIwzxXOZD5Fo5krdvt1,,판정 대상 밖(C 단독판)
+조선대학교,총학생회칙,2016-03-25,hwp,LATEST,내 모음,[조선대학교] 총학생회칙 (2016.03.25 개정).hwp,1gNbdhz0zSTp9lrvulCZOkKLEr61PotcI,,판정 대상 밖(C 단독판)
+중부대학교 금산캠퍼스,선거시행세칙,2024-07-31,pdf,LATEST,내 모음,[중부대학교 금산캠퍼스] 선거시행세칙 (2024.07.31 개정).pdf,1Yjo-LUj7BI9XFgRGR5jc6evEse5Y4Ft6,,금산캠퍼스 유일 판
+중부대학교 금산캠퍼스,총학생회칙,2025-01-01,pdf,LATEST,내 모음,[중부대학교 금산캠퍼스] 총학생회칙 (2025.01.01 개정).pdf,1hCTEFU4EIgY8nQ6FS_gOWkbTNhMtyul2,,금산캠퍼스 최신 총학생회칙
+중앙대학교 다빈치캠퍼스,총학생회칙,2024-04-30,pdf,LATEST,내 모음,[중앙대학교 다빈치캠퍼스] 총학생회칙 (2024.04.30 개정).pdf,1VsT0zcIhQmSIoiu1v7TaqJJGktr91vfi,,다빈치캠퍼스 최신판. A 동일 사본보다 C 우선
+중앙대학교 서울캠퍼스,선거시행세칙,2026-09-11,pdf,LATEST,내 모음,[중앙대학교 서울캠퍼스] 총학생회 선거시행세칙 (2026.09.11 개정).pdf,1N9dF0pap8J4NAt_FaLETW7VdgQj1y3Lx,,묶음 내 유일 판
+중앙대학교 서울캠퍼스,성평등 문화 확산을 위한 학생회칙,2026-09-11,pdf,LATEST,내 모음,[중앙대학교 서울캠퍼스] 성평등 문화 확산을 위한 학생회칙 (2026.09.11 개정).pdf,1it7rw78aNqLSeSrZkFWMMDMlUQ1q9pwh,,묶음 내 유일 판
+중앙대학교 서울캠퍼스,예산자치제 규정,2026-09-11,pdf,LATEST,내 모음,[중앙대학교 서울캠퍼스] 예산자치제 규정 (2026.09.11 개정).pdf,17Af1I96JsUujpza_SVSrYZ8CDUp7RZIg,,묶음 내 유일 판
+중앙대학교 서울캠퍼스,전체학생대표자회의 시행세칙,2024-04-04,pdf,LATEST,내 모음,[중앙대학교 서울캠퍼스] 전체학생대표자회의 시행세칙 (2024.04.04 개정).pdf,1ALmp-5-98FGqC_kAVjnzSUVzXQTsvoOU,,최신판(같은 판 pdf·hwp 중 pdf를 LATEST)
+중앙대학교 서울캠퍼스,전체학생대표자회의 시행세칙,2024-04-04,hwp,ALT_FORMAT,내 모음,[중앙대학교 서울캠퍼스] 전체학생대표자회의 시행세칙 (2024.04.04 개정).hwp,1VhU-IKJX842uzEB-lgyTZbk7lJ7_TJqo,,같은 2024.04.04판 hwp
+중앙대학교 서울캠퍼스,중앙감사위원회 회칙,2020-06-03,pdf,LATEST,내 모음,[중앙대학교 서울캠퍼스] 중앙감사위원회 회칙 (2020.06.03 개정).pdf,1rEpETrb-XTDyJQztcaQwqwiNQvV5FN0n,,묶음 내 유일 판
+중앙대학교 서울캠퍼스,총학생회칙,2026-09-11,pdf,LATEST,내 모음,[중앙대학교 서울캠퍼스] 총학생회칙 (2026.09.11 개정).pdf,1oYkEkhxx67J17CoGXJF0sQAMku11dogV,,서울캠퍼스 유일 판
+중앙승가대학교,총학생회칙,2022-05-12,md,LATEST,내 모음,[중앙승가대학교] 총학생회칙 (2022.05.12 개정).md,1NLlwZecmdrnICf-WUzhNARg_02F6SxFC,,판정 대상 밖(C 단독판)
+중원대학교,총학생회칙,2022-02-07,pdf,LATEST,내 모음,[중원대학교] 총학생회칙 (2022.02.07 개정).pdf,1GrOj-kTtDXdmavpAb0OI87TAcadTxJnt,,판정 대상 밖(C 단독판)
+창신대학교,총학생회 선거규칙,2018-02-28,pdf,LATEST,내 모음,[창신대학교] 총학생회 선거규칙 (2018.02.28 개정).pdf,16RRCTttI_y9wJlxor8XfjQev8FQWJozS,,해당 규칙 유일본
+창신대학교,총학생회칙,2018-02-28,pdf,LATEST,내 모음,[창신대학교] 총학생회칙 (2018.02.28 개정).pdf,1G2gLEXExqzdnjtvucSj9qSCVGB4t3qrC,,"A와 동일본, C 우선"
+청운대학교,총학생회선거규정,2026-01-21,pdf,LATEST,내 모음,[청운대학교] 총학생회선거규정 (2026.01.21 개정).pdf,1gWh582afTlVM4E0qYOmWsFvKGHfBSTuw,,[원문] 부칙 <개정 2026.01.21.> 확인. 홍성·인천 공통 규정(학생회장·부회장 캠퍼스별 입후보)
+청운대학교,총학생회칙,2022-10-11,pdf,LATEST,내 모음,[청운대학교] 총학생회칙 (2022.10.11 개정).pdf,1RmAQ3Tu8Nj7IwVzCQHmTOD-knuMMj7GN,,[원문] 부칙 <개정 2022.10.11.> 확인. 제3조 홍성·인천 공통 회칙
+청주대학교,총학생회칙,2026-07-28,hwp,LATEST,내 모음,[청주대학교] 총학생회칙 (2026.07.28 개정).hwp,1VHkfF03DBK0hcgilZB4Mb-W1Asq-R9hT,,최신판. A 2019판 대체
+총신대학교,대의원총회 감사시행세칙,2020-07-02,md,LATEST,내 모음,[총신대학교] 대의원총회 감사시행세칙 (2020.07.02 제정).md,1jGm5NbhCZyDxeyybP0SrWZySIgqgebJl,,판정 대상 밖(C 단독판)
+총신대학교,대의원총회 회칙,2018-11-20,md,LATEST,내 모음,[총신대학교] 대의원총회 회칙 (2018.11.20 개정).md,13SUW8FfUvJGxPdKiu144OHnuO603Wku_,,판정 대상 밖(C 단독판)
+총신대학교,중앙선거관리위원회 학생자치단체 선거규약,,md,LATEST,내 모음,[총신대학교] 중앙선거관리위원회 학생자치단체 선거규약 (개정일 미상).md,1_W_rrAab-9YMkls8B7-sUs7xqs6V1np9,,판정 대상 밖(C 단독판)
+총신대학교,총학생회 의사진행규칙,,md,LATEST,내 모음,[총신대학교] 총학생회 의사진행규칙 (개정일 미상).md,1ch-Wejy_hNdmGipQgx5XAh0rv4osqf7M,,판정 대상 밖(C 단독판)
+총신대학교,총학생회칙,2018-11-20,md,LATEST,내 모음,[총신대학교] 총학생회칙 (2018.11.20 개정).md,1_uAtQAdDHpHZ-KRYBEsapCmAx7-7MWZ9,,판정 대상 밖(C 단독판)
+추계예술대학교,총학생회칙,2019-12-31,hwp,LATEST,내 모음,[추계예술대학교] 총학생회칙 (2019.12.31 개정).hwp,1KYdZHb0Xs9cElGYsdrEXSzLnUKxSdPdP,,판정 대상 밖(C 단독판)
+충남대학교,선거시행세칙,2023-10-05,pdf,LATEST,내 모음,[충남대학교] 선거시행세칙 (2023.10.05 개정).pdf,1U3W2HrUXRL_AtvtSl7YG9uzhKeR9bLGI,,해당 세칙 유일본
+충남대학교,총학생회칙,2024-10-07,pdf,LATEST,내 모음,[충남대학교] 총학생회칙 (2024.10.07 개정).pdf,1ZLRm2ZmcSK2ZmarPwb4F_KjVXz7NhB-E,,총학생회칙 최신판
+충북대학교,총학생회선거 규정,2004-10-05,md,LATEST,내 모음,[충북대학교] 총학생회선거 규정 (2004.10.05 개정).md,1Ol7eA9Lb_ZVJ33CAtYMfs9EXu6ktCrcK,,묶음 내 유일 판
+충북대학교,총학생회칙,2024-09-20,pdf,LATEST,최현준,[충북대학교] 총학생회칙 (2024.09.20 개정).pdf,1hdXx7ZQE8VUKI6PezCzj6A9WhNBs56Jq,,C md와 같은 2024.09.20판의 원본 pdf. C에 pdf 없음 → C로 편입
+충북대학교,총학생회칙,2024-09-20,md,ALT_FORMAT,내 모음,[충북대학교] 총학생회칙 (2024.09.20 개정).md,1f3M8VPfq83g9sQnkT3VlfS4LiXEJs6OM,,같은 2024.09.20판 md
+충북도립대학교,총학생회칙,2021-05-04,pdf,LATEST,최현준,[충북도립대학교] 총학생회칙 (2021.05.04 개정).pdf,1Td47nu2hvHvNufyN2dAW6KDdwUtDT1jv,도립대(전문대학),A 3개 판 중 최신. C에 없음
+칼빈대학교,총학생회칙,2024-08-26,pdf,LATEST,내 모음,[칼빈대학교] 총학생회칙 (2024.08.26 개정).pdf,13839XxWxQpM6TBjCSZEZN7zz1S08wqjb,,판정 대상 밖(C 단독판)
+평택대학교,선거시행세칙,2020-12-31,pdf,LATEST,내 모음,[평택대학교] 선거시행세칙 (2020.12.31 개정).pdf,1HC5a9WOWWaaEkw1h9Uckaw3y9iEe1JIg,,묶음 내 유일 판
+평택대학교,의사진행세칙,2021-11-17,pdf,LATEST,내 모음,[평택대학교] 의사진행세칙 (2021.11.17 개정).pdf,1B53_LFIZ5wXuutE0NHouf_wprQyC15fB,,묶음 내 유일 판
+평택대학교,재정관리세칙,2021-11-17,pdf,LATEST,내 모음,[평택대학교] 재정관리세칙 (2021.11.17 개정).pdf,1pgCo_CYSU93Xk7PbYLFKFgVmIIjAHSj9,,묶음 내 유일 판
+평택대학교,총학생회칙,2021-06-24,hwp,ALT_FORMAT,내 모음,"[평택대학교] 총학생회칙 (2021.06.24 개정, 2021.09.08 정리).hwp",18-aYk_UDDI2Q_lRD6aMPn5Ml0WtKo3pD,,같은 판(2021.06.24 개정·09.08 정리) pdf와 형식만 다름(hwp)
+평택대학교,총학생회칙,2021-06-24,pdf,LATEST,내 모음,"[평택대학교] 총학생회칙 (2021.06.24 개정, 2021.09.08 정리).pdf",174HCfmxEG-8AcVwA8Uox2Ksk7CtUTJjm,,A 동일 사본 중 C 우선. 같은 판 hwp는 ALT_FORMAT
+평택대학교,특별기구세칙,2021-11-17,pdf,LATEST,내 모음,[평택대학교] 특별기구세칙 (2021.11.17 개정).pdf,13A0x0AoNBQ1-JQL9IvgNdn5bu-saivKX,,묶음 내 유일 판
+포항공과대학교,총학생회칙,2019-12-01,pdf,LATEST,내 모음,[포항공과대학교] 총학생회칙 (2019.12.01 개정).pdf,1VCU4uLn-8UKfYthrPLliPETiMiEIIeuN,,판정 대상 밖(C 단독판)
+한국공학대학교,총학생회칙,2026-04-15,pdf,ALT_FORMAT,최현준,[한국공학대학교] 총학생회칙 (2026.04.15 개정).pdf,124YulGMe0yP02MfEovfPm0ij-LN1rAB5,,C hwp(2026.04.15)와 같은 판의 pdf
+한국공학대학교,총학생회칙,2026-04-15,hwp,LATEST,내 모음,[한국공학대학교] 총학생회칙 (2026.04.15 개정).hwp,1F1Duf68v4wY_ClaoqwKZs1Fu2TPuXYMy,,최신판(C 우선). A pdf는 같은 판 다른 형식
+한국과학기술원,감사시행세칙,,md,LATEST,내 모음,[한국과학기술원] 감사시행세칙 (개정일 미상).md,1pwBdgEYfA0VHBnHrq7Paqw_y1Y1ewMB2,,판정 대상 밖(C 단독판)
+한국과학기술원,선거시행세칙,,md,LATEST,내 모음,[한국과학기술원] 선거시행세칙 (개정일 미상).md,1Juc_bFuzyMi93kCol4POKyoLRw2EmhBq,,판정 대상 밖(C 단독판)
+한국과학기술원,의결기구운영세칙,,md,LATEST,내 모음,[한국과학기술원] 의결기구운영세칙 (개정일 미상).md,1Hcw6o27lovLTfpgnP6q2T-gVQh8Tm9dm,,판정 대상 밖(C 단독판)
+한국과학기술원,재정운용세칙,2025-04-03,md,LATEST,내 모음,[한국과학기술원] 재정운용세칙 (2025.04.03 개정).md,17Z6qzvLoMsKURAcGLZ8Mv0SdOttfy5mW,,판정 대상 밖(C 단독판)
+한국과학기술원,총학생회칙,2025-04-03,md,LATEST,내 모음,[한국과학기술원] 총학생회칙 (2025.04.03 개정).md,1bOZHuCfpY71aVLyMiq_e4psllJXG8JtB,,판정 대상 밖(C 단독판)
+한국과학기술원,회의진행규칙,,md,LATEST,내 모음,[한국과학기술원] 회의진행규칙 (개정일 미상).md,1Jkg_1ZDYN8fEPW9s4-ESSHK7ZROYMK7o,,판정 대상 밖(C 단독판)
+한국방송통신대학교 광주·전남지역,총학생회칙,2026-05-26,pdf,LATEST,최현준,[한국방송통신대학교 광주·전남지역] 총학생회칙 (2026.05.26 개정).pdf,1Upjl9JMM6DpV60NMXfcdxACk3ST-5ykv,원격대학(방송통신대),광주·전남지역 유일 판. C에 없음 → C로 편입
+한국성서대학교,총학생회 선거시행세칙,2025-12-11,pdf,LATEST,내 모음,[한국성서대학교] 총학생회 선거시행세칙 (2025.12.11 개정).pdf,1o80ZqVTBuNL385h3THE1SVFliUPK5Tl5,,판정 대상 밖(C 단독판)
+한국성서대학교,총학생회 재정운영세칙,2025-09-23,pdf,LATEST,내 모음,[한국성서대학교] 총학생회 재정운영세칙 (2025.09.23 개정).pdf,1_AeiCoxvF6auydFFJMTKVF5Xgaar-7VQ,,판정 대상 밖(C 단독판)
+한국성서대학교,총학생회칙,2025-12-11,pdf,LATEST,내 모음,[한국성서대학교] 총학생회칙 (2025.12.11 개정).pdf,1WVVKXcGXbuvK55hA-dkjGQ2T7M4gkVLx,,판정 대상 밖(C 단독판)
+한국예술종합학교,학생회 운영 및 지도규정,2026-02-05,hwp,LATEST,내 모음,[한국예술종합학교] 학생회 운영 및 지도규정 (2026.02.05 개정).hwp,18ICRa4z4jzT_CWSTeDppF3EH14mvrD6a,,판정 대상 밖(C 단독판)
+한국외국어대학교,공간운영세칙,2025-08-17,pdf,LATEST,내 모음,[한국외국어대학교] 공간운영세칙 (2025.08.17 개정).pdf,1URCZaMTzpx2PmgTT-ZWvCVhthS3mPZXU,,최신판. B 2014판 대체
+한국외국어대학교,기록물관리세칙,2025-10-09,pdf,LATEST,내 모음,[한국외국어대학교] 기록물관리세칙 (2025.10.09 개정).pdf,1ZhsNVfSvKRQxQH0uVA7zg0kSPN7lstAy,,최신판. B 2014판 대체
+한국외국어대학교,사무처리규칙,2014-12-01,pdf,LATEST,최현준,[한국외국어대학교] 사무처리규칙 (2014.12.01).pdf,1Mi0CACUqVVy_07hE4qeQiXDkOkn58hQZ,,세칙과 별개인 '규칙' 위계. 묶음 내 유일 판 → C로 편입
+한국외국어대학교,사무처리세칙,2014-11-27,pdf,LATEST,내 모음,[한국외국어대학교] 사무처리세칙 (2014.11.27 공포).pdf,1zNLDaBfBn2WJXhrTbKshkPS8u43-gCUM,,"[원문] 제정 2014.11.24, 공포 2014.11.27. B 본과 같은 판(B는 ALT_FORMAT)"
+한국외국어대학교,선거시행세칙,2026-02-11,pdf,LATEST,내 모음,[한국외국어대학교] 선거시행세칙 (2026.02.11 개정).pdf,1FEltorFsFiMiBRFPlYgGv7werZtQ2TsN,,최신판. B·D 2021판 대체
+한국외국어대학교,신구비교 메모,,md,REFERENCE,내 모음,[한국외국어대학교] 신구비교.md,1fWCI2XOSWXzk8Phi3ecLl3hXnwaPvkk3,,_신구비교 메모
+한국외국어대학교,재정·감사운영세칙,2026-02-11,pdf,LATEST,내 모음,[한국외국어대학교] 재정·감사운영세칙 (2026.02.11 개정).pdf,1UbCYv1UJUC5r_48Eb-KL6zudPtSrDoII,,최신판. B 2017판 대체
+한국외국어대학교,정회원등록제 시행 규칙,2025-10-09,pdf,LATEST,내 모음,[한국외국어대학교] 정회원등록제 시행 규칙 (2025.10.09 개정).pdf,1Km2oc07wM4vkatXr-Cti5e5DfNs4p7oW,,묶음 내 유일 판
+한국외국어대학교,체육시설협의회 구성 및 운영 등에 관한 규칙,2025-08-19,pdf,LATEST,내 모음,[한국외국어대학교] 체육시설협의회 구성 및 운영 등에 관한 규칙 (2025.08.19 제정).pdf,1O34D_T8Hz5LLi9uYT4rkVMIYsOaAg4by,,묶음 내 유일 판(제정)
+한국외국어대학교,총학생회칙,2026-02-11,pdf,LATEST,내 모음,[한국외국어대학교] 총학생회칙 (2026.02.11 개정).pdf,1R8Y1qqPlND3VubOfcoO7BQtnAfwmRtKr,,서울캠퍼스 최신판. A·D 2021판 대체
+한국외국어대학교,회의진행세칙,2025-10-09,pdf,LATEST,내 모음,[한국외국어대학교] 회의진행세칙 (2025.10.09 개정).pdf,1b-Ln3O2eOag--09cxDhlD2VhHlUnO-I3,,최신판. B 2016판 대체
+한국외국어대학교 글로벌캠퍼스,선거시행세칙,2024-01-29,hwp,LATEST,내 모음,[한국외국어대학교 글로벌캠퍼스] 선거시행세칙 (2024.01.29 개정).hwp,1EPh0vqwZ_OfRsV2ANhAlxTrhtxoX0Pj7,,글로벌캠퍼스 유일 판
+한국외국어대학교 글로벌캠퍼스,총학생회칙,2024-10-29,hwp,LATEST,내 모음,[한국외국어대학교 글로벌캠퍼스] 총학생회칙 (2024.10.29 개정).hwp,1sQ4-YaFsfQmoP2Hu2J_6bTTLgUm_FMYt,,글로벌캠퍼스 유일 판
+한국체육대학교,선거시행세칙,2023-06-19,pdf,LATEST,내 모음,[한국체육대학교] 총학생회 선거시행세칙 (2023.06.19 개정).pdf,1tuuq03aTeRV1Jof_x2pGrUAcVJZepT-4,,전문 중 최신. 2023.12.21 개정은 대비표만 있고 전문 미보유
+한국체육대학교,선거시행세칙 개정 신구조문대비표,2023-12-21,pdf,REFERENCE,내 모음,[한국체육대학교] 총학생회 선거시행세칙 개정 신구조문대비표 (2023.12.21 개정).pdf,1CTdlFZyh5zjG114TKzOmXnW9_0yXfH1B,,신구조문 대비표(판 아님)
+한국체육대학교,총학생회칙,2025-01-05,pdf,LATEST,최현준,[한국체육대학교] 총학생회칙 (2025.01.05 개정).pdf,1ssvJ_RBKC5_dkrmWDWMUxXvKc6Ht-U2G,,C md와 같은 개정일. 원본 형식 pdf를 LATEST로
+한국체육대학교,총학생회칙,2025-01-05,md,ALT_FORMAT,내 모음,[한국체육대학교] 총학생회칙 (2025.01.05 개정).md,1e5gmOCV5gwVdb9VceWK3EVWN9qxtziB6,,"A pdf와 같은 개정일(2025.01.05), md 형식"
+한국침례신학대학교,총학생회칙,2022-08-30,pdf,LATEST,내 모음,[한국침례신학대학교] 총학생회칙 (2022.08.30 개정).pdf,1zGw1i8F2LBH6vL-iWgxaEOI1R0djdu4y,,2022.08.30 판 pdf
+한국침례신학대학교,총학생회칙,2022-08-30,hwp,ALT_FORMAT,내 모음,[한국침례신학대학교] 총학생회칙 (2022.08.30 개정).hwp,1CGB0b-OnqdgsA6XQY3FNA2Te5spZF1ko,,같은 2022.08.30 판 hwp
+한국항공대학교,총학생회칙,1996-03-01,pdf,LATEST,내 모음,[한국항공대학교] 총학생회칙 (1996.03.01 개정).pdf,1NrQJ8MkyRfMSfseC-wWGqQ74MIXPaScI,,A 동일 사본 중 C 우선. 1996 판 이후 판은 묶음에 없음
+한남대학교,감사시행세칙,2009-10-13,hwp,LATEST,내 모음,[한남대학교] 감사시행세칙 (2009.10.13 개정).hwp,1yLKUY07R2qrLpyCMm6b1ipXfZ0z0rAIe,,[원문] A는 회칙 제62조의2에서 감사시행세칙을 언급만 하고 본문 미수록. C 단독본이 유일본
+한남대학교,선거시행세칙,2021-04-05,hwp,LATEST,내 모음,[한남대학교] 선거시행세칙 (2021.04.05 개정).hwp,1vs9VnDC5ApI_s48VuoZQRxGXnYLs2ILk,,[원문] A는 회칙 제71조에서 선거시행세칙을 언급만 하고 본문 미수록. C 단독본이 유일본
+한남대학교,총학생회칙,2024-02-13,hwp,LATEST,내 모음,[한남대학교] 총학생회칙 (2024.02.13 개정).hwp,1hbcW87t2F3ZXZYvU6Mm8tFAYbO5E3SC6,,단독 총학생회칙. A 요람 발췌와 같은 2024.02.13 판(A 연혁 확인)
+한남대학교,총학생회칙 (요람 발췌),2024-02-13,pdf,ALT_FORMAT,최현준,[한남대학교] 총학생회칙 요람 발췌본 (2024.02.13 개정).pdf,1pmwP4U6T5-VjKdJG088_TU2ZOn9q7Pro,,[검토] 같은 2024.02.13 판 회칙 요람 발췌 pdf(총동문회 회칙 함께 수록)
+한라대학교,총학생회칙,2025-02-19,hwp,LATEST,내 모음,[한라대학교] 총학생회칙 (2025.02.19 개정).hwp,11udfCu2rkF3D18YEjYs3sKSBicrIAMR1,,판정 대상 밖(C 단독판)
+한림대학교,선거시행세칙,2026-09-15,pdf,LATEST,내 모음,[한림대학교] 선거시행세칙 (2026.09.15 개정).pdf,1bcZhhadpLQvlN2U59b3sgCu45L7ioC9o,,묶음 내 유일 판
+한림대학교,총학생회칙,2026-06-04,pdf,LATEST,내 모음,[한림대학교] 총학생회칙 (2026.06.04 개정).pdf,1JIq79tF9zUZtzPrJcnHXPkSBImxsheWf,,최신판. A 2025.09.16판 대체
+한신대학교,선거시행세칙,2016-12-06,pdf,LATEST,내 모음,[한신대학교] 선거시행세칙 (2016.12.06 개정).pdf,1_P4d63gLWAz9seOr1VxFPnT2DhpnRhLh,,2016.12.06 판 pdf
+한신대학교,선거시행세칙,2016-12-06,hwp,ALT_FORMAT,내 모음,[한신대학교] 선거시행세칙 (2016.12.06 개정).hwp,1iSG7OqF3eKIpwebmhucB9mgEjDRNf1-5,,같은 2016.12.06 판 hwp
+한신대학교,총학생회칙,2020-08-05,hwp,LATEST,내 모음,[한신대학교] 총학생회칙 (2020.08.05 개정).hwp,1EioJ2zgXhdJZA9V-gPHzk7QXkTD_sFYv,,총학생회칙 최신판
+한양대학교,선거시행세칙 일부개정 공포문·신구조문대비표,2025-11-09,pdf,REFERENCE,내 모음,[한양대학교] 선거시행세칙 제2차 일부개정 공포문·신구조문대비표 (2025.11.09 공포).pdf,1uXXWQT_Xy4_94Gt8ZSasaZ1mxhIcWKxm,,공포문·신구조문 대비표(전문 판 아님)
+한양대학교,신구비교,,md,REFERENCE,내 모음,[한양대학교] 신구비교.md,1m9O66Mz8yrLZd7UmTOPcWFoL0eyMnnz9,,_신구비교/ md 메모(판 아님)
+한양대학교,전체학생대표자회의 서기록,2025-12-05,pdf,REFERENCE,내 모음,"[한양대학교] 2025학년도 제4차 전체학생대표자회의 서기록 (2025.12.05, 총학생회칙 제13차 전부개정 의결).pdf",1FrQxyrGhcS-Xptp7OSgxVUjJHhOlNyHq,,서기록(판 아님). 총학생회칙 제13차 전부개정 의결 기록
+한양대학교,전체학생대표자회의 서기록,2026-02-14,pdf,REFERENCE,내 모음,"[한양대학교] 2026학년도 제1차 전체학생대표자회의 서기록 (2026.02.14, 회칙·세칙 제개정 TF 결과보고).pdf",1JFEVa1Q2GZanMS72LqHIAYQa5ZR29swo,,서기록(판 아님). 회칙·세칙 제개정 TF 결과보고
+한양대학교,총학생회 규정집,2024-12-30,pdf,LATEST,내 모음,[한양대학교] 총학생회칙 규정집 (2024.12.30 개정).pdf,190YMo1cx0yNfvzGxePLG6cqKMsrQP946,,전문 중 최신. 2025.11 선거세칙·2025.12 회칙 전부개정 전문 미보유
+한양대학교 ERICA캠퍼스,감사 시행 별칙,2026-02-02,pdf,LATEST,내 모음,[한양대학교 ERICA캠퍼스] 감사 시행 별칙 (2026.02.02 신설).pdf,1ojG5By2q91SjUF8Ww8K-AcXqXtLlxH1e,,묶음 내 유일 판(신설)
+한양대학교 ERICA캠퍼스,중앙감사 세칙,2026-02-02,pdf,LATEST,내 모음,[한양대학교 ERICA캠퍼스] 중앙감사 세칙 (2026.02.02 개정).pdf,1uKPAUE37XTUUH9Gol8a8ks4F9QKSQjB1,,묶음 내 유일 판(전부개정)
+한양대학교 ERICA캠퍼스,총학생회칙 및 선거시행세칙,2025-10-24,pdf,LATEST,내 모음,[한양대학교 ERICA캠퍼스] 총학생회칙 및 선거시행세칙 (2025.10.24 개정).pdf,1Nsykpza9CLJaG9qblLp4QDCHFhPdoIWE,,ERICA 묶음 유일 판
+한양대학교 ERICA캠퍼스,확대운영위원회 회의록,2026-02-02,pdf,REFERENCE,내 모음,"[한양대학교 ERICA캠퍼스] 2026년 제1차 확대운영위원회 회의록 (2026.02.02, 중앙감사 세칙 전부개정 의결).pdf",1gW07HH_Lu70GrRc-wKDU6_0TqDNZaTny,,회의록(판 아님). 중앙감사 세칙 전부개정 의결 기록
+한일장신대학교,총학생회칙,2022-01-25,pdf,LATEST,내 모음,[한일장신대학교] 총학생회칙 (2022.01.25 개정).pdf,1gdbc8zJFrBRomFofqcNCq7Z5ur9_F4UM,,판정 대상 밖(C 단독판)
+한일장신대학교,총학생회칙 제63조 개정 의결 회의록,2023-11-13,hwp,LATEST,내 모음,[한일장신대학교] 총학생회칙 제63조 개정 의결 회의록 (2023.11.13).hwp,1id3NM2WUkfZvp_w9UmiinFt6KyocVS_A,,판정 대상 밖(C 단독판)
+호남대학교,총학생회칙,2022-09-02,pdf,LATEST,내 모음,[호남대학교] 총학생회칙 (2022.09.02 개정).pdf,1eqx-nX7J2cLugnf02RfFKdSlhzo0U2dA,,판정 대상 밖(C 단독판)
+호남신학대학교,총학생회 선거시행세칙,,pdf,LATEST,내 모음,[호남신학대학교] 총학생회 선거시행세칙 (개정일 미상).pdf,1HPzioqZ4VbInYo1WUbmsayi7U34Zlbvl,,판정 대상 밖(C 단독판)
+호남신학대학교,총학생회칙,,pdf,LATEST,내 모음,[호남신학대학교] 총학생회칙 (개정일 미상).pdf,1mSUjXqXv0hAl5MXDfO1CHy9WHGaHCEKr,,판정 대상 밖(C 단독판)
+호남신학대학교,학생단체의 등록과 운영에 관한 규정,1988-01-15,pdf,LATEST,내 모음,[호남신학대학교] 학생단체의 등록과 운영에 관한 규정 (1988.01.15 시행).pdf,1ChFtFEMiK6xDGwhW25Xhsd1FhHRkA6CG,,판정 대상 밖(C 단독판)
+홍익대학교,2026학년도 보궐선거 세부시행규칙,2026-03-23,pdf,LATEST,내 모음,[홍익대학교] 2026학년도 보궐선거 세부시행규칙 (2026.03.23 개정).pdf,16QbKoqB_tQTczCnAe-ta7itA2wcrtv5I,,보궐선거용 한시 규칙 단독판
+홍익대학교,2026학년도 재선거 세부시행규칙,2025-12-09,pdf,LATEST,내 모음,[홍익대학교] 2026학년도 재선거 세부시행규칙 (2025.12.09 개정).pdf,1MAv0MTN7XmVfZgfJuGew4IjPj6npjs5p,,재선거용 한시 규칙 단독판(총선거·보궐 규칙과 별개)
+홍익대학교,2026학년도 총선거 세부시행규칙,2025-11-19,pdf,LATEST,내 모음,[홍익대학교] 2026학년도 총선거 세부시행규칙 (2025.11.19 개정).pdf,1Iw5r4npci1se-iZW3wteEcGLGq5kTb6y,,총선거용 한시 규칙 단독판
+홍익대학교,사무처리세칙,2022-10-04,pdf,LATEST,내 모음,[홍익대학교] 사무처리세칙 (2022.10.04 개정).pdf,1m-D_GGZQsQccPW_C3cbLvq8PrwJnGXT4,,사무처리세칙 단독판
+홍익대학교,신구비교,,md,REFERENCE,내 모음,[홍익대학교] 신구비교.md,1YdDWDpTgwbjfOtpI3sc0L3YuD5K0gnF9,,_신구비교/ md 메모
+홍익대학교,재정운용세칙,2025-04-07,pdf,LATEST,내 모음,[홍익대학교] 재정운용세칙 (2025.04.07 개정).pdf,1gTVbIACnnIkQfuseTzQ-gSvTkWVQFbzu,,재정운용세칙 단독판
+홍익대학교,총선거세칙,2025-04-07,pdf,LATEST,내 모음,[홍익대학교] 총선거세칙 (2025.04.07 개정).pdf,1DU8nyc_PYqTt4V8kIXw2ufwC73g1yOR6,,총선거세칙 단독판
+홍익대학교,총졸업준비위원회칙,2024-04-26,pdf,LATEST,내 모음,[홍익대학교] 총졸업준비위원회칙 (2024.04.26 개정).pdf,1rj50y5JyVmQVd7fOXj1gaZGlsCHNJM5C,,총졸준위 회칙 단독판
+홍익대학교,총학생회칙,2025-04-07,pdf,LATEST,내 모음,[홍익대학교] 총학생회칙 (2025.04.07 개정).pdf,16p_eH6eQmxzW704JS3sB38K9if9XOY2H,,"총학생회칙 최신판. A 사본과 동일, C 우선"
+홍익대학교,회의진행세칙,2025-04-07,pdf,LATEST,내 모음,[홍익대학교] 회의진행세칙 (2025.04.07 개정).pdf,12_wHXmpDolWWTnbnZeDyCpxC2Ly8pAF5,,회의진행세칙 단독판
