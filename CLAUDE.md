@@ -25,7 +25,7 @@
 
 ## home 규칙 적용
 - 입출력 `.claude/rules/io.md`, 한국어 `.claude/rules/korean.md`, 안전 `.claude/rules/safety.md`, 세션 `.claude/rules/session.md`.
-- 현재 재직 중인 회사의 자료 금지(전 직장 자료는 일반 자료). Drive `trash_file` 금지. 바이너리 커밋 금지.
+- Drive `trash_file` 금지. 바이너리 커밋 금지.
 - 질문은 모아서 한 번에. 판단이 안 서면 "미정"으로 두고 진행.
 
 ## 소통

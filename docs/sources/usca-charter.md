@@ -56,4 +56,3 @@ build.py, content-review.md(18.6 KB), content.json, 발표_의견수렴_대본.m
 - 개인정보: 반입 후보 604개 중 지원자·명부·연락처 파일은 없었다. 다만 공문 양식 hwp에 담당자 개인 전화·이메일이 있어 발췌에서 뺐다. 회의 녹취에는 실명이 있어 직함으로 바꿨다. 정관 개정 의견 수합 시트(home bylaws README의 `1YVBdNZI702YPH3DYNB7NMC_mfgynelRyjQ0-Kf_2y7Q`)는 후보 목록에 없어 열지 않았다. 응답자 이름이 있을 수 있다.
 - 대외비: 0824 안건 2-1(등심위 법령 개정안)은 교육부와의 협의 사안으로 엠바고를 전제로 논의됐다. 내용은 저장소에 적지 않고 원본 file_id만 둔다(2026-10-30 방침, `notes/decisions.md`). 0824 회의 기준 원본은 복원 녹취록 `1iaQwn54jtrVIoM0LI_WHhvkYcXhNGv7V`, Notion 내보내기 `1x0iQgG4LRbh6FjjkrvTxmo_Qk183G5-O`는 보조 원본.
 - 크기·형식: 수 MB 단일 HTML·PDF, 600 KB 이상의 대형 md는 읽지 않고 이름과 크기만 색인했다.
-- 재직 회사 자료: 없음.
