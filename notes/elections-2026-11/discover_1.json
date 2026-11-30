@@ -1,0 +1,763 @@
+{
+ "6": {
+  "school": "고려대학교",
+  "candidates": [
+   {
+    "handle": "ku_studentunion",
+    "hits": 12,
+    "queries": [
+     "naver:고려대 총학 인스타",
+     "naver:고려대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "student.konkuk",
+    "hits": 6,
+    "queries": [
+     "naver:고려대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "donggukstuco",
+    "hits": 6,
+    "queries": [
+     "naver:고려대 총학 인스타"
+    ]
+   },
+   {
+    "handle": "koreauniv.official",
+    "hits": 6,
+    "queries": [
+     "naver:고려대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "kubs_ku",
+    "hits": 6,
+    "queries": [
+     "naver:고려대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "ku_gse_54thgsa",
+    "hits": 4,
+    "queries": [
+     "naver:고려대 총학 인스타",
+     "naver:고려대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "ku_edugrad",
+    "hits": 2,
+    "queries": [
+     "naver:고려대 총학 인스타"
+    ]
+   }
+  ]
+ },
+ "10": {
+  "school": "동국대학교",
+  "candidates": [
+   {
+    "handle": "donggukstuco",
+    "hits": 20,
+    "queries": [
+     "naver:동국대 총학 인스타",
+     "naver:동국대학교 총학생회 인스타그램",
+     "naver:동국대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "student.konkuk",
+    "hits": 6,
+    "queries": [
+     "naver:동국대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "dongguk_gsca",
+    "hits": 2,
+    "queries": [
+     "naver:동국대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "donggukfesta",
+    "hits": 1,
+    "queries": [
+     "daum:동국대학교 총학생회 인스타그램"
+    ]
+   }
+  ]
+ },
+ "14": {
+  "school": "상명대학교",
+  "candidates": [
+   {
+    "handle": "sangmyung_univ",
+    "hits": 6,
+    "queries": [
+     "naver:상명대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "chulan_kwak",
+    "hits": 6,
+    "queries": [
+     "naver:상명대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "bluepot_official",
+    "hits": 6,
+    "queries": [
+     "naver:상명대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "honam.univ",
+    "hits": 2,
+    "queries": [
+     "naver:상명대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "smu.festival",
+    "hits": 1,
+    "queries": [
+     "daum:상명대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "smu_wave",
+    "hits": 1,
+    "queries": [
+     "daum:상명대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "communicationempathy1",
+    "hits": 1,
+    "queries": [
+     "daum:상명대 선관위 인스타그램"
+    ]
+   }
+  ]
+ },
+ "18": {
+  "school": "서울교육대학교",
+  "candidates": [
+   {
+    "handle": "now_seouledu",
+    "hits": 22,
+    "queries": [
+     "naver:서울교육대 선관위 인스타그램",
+     "naver:서울교육대학교 총학생회 인스타그램",
+     "naver:서울교육대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "student.konkuk",
+    "hits": 7,
+    "queries": [
+     "daum:서울교육대 총학 인스타",
+     "naver:서울교육대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "hufsstudent",
+    "hits": 6,
+    "queries": [
+     "naver:서울교육대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "hy_stu",
+    "hits": 6,
+    "queries": [
+     "naver:서울교육대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "lucidian_leather",
+    "hits": 6,
+    "queries": [
+     "naver:서울교육대 선관위 인스타그램"
+    ]
+   },
+   {
+    "handle": "swu.official",
+    "hits": 6,
+    "queries": [
+     "naver:서울교육대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "smaller_architects",
+    "hits": 6,
+    "queries": [
+     "naver:서울교육대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "hanyang_mirae",
+    "hits": 6,
+    "queries": [
+     "naver:서울교육대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "snu.official",
+    "hits": 6,
+    "queries": [
+     "naver:서울교육대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "seoultech.official",
+    "hits": 6,
+    "queries": [
+     "naver:서울교육대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "snue._.official",
+    "hits": 4,
+    "queries": [
+     "daum:서울교육대학교 총학생회 인스타그램",
+     "naver:서울교육대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "ginue_st.7",
+    "hits": 2,
+    "queries": [
+     "naver:서울교육대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "uos_biz",
+    "hits": 2,
+    "queries": [
+     "naver:서울교육대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "cuk_student",
+    "hits": 1,
+    "queries": [
+     "daum:서울교육대 총학 인스타"
+    ]
+   }
+  ]
+ },
+ "22": {
+  "school": "서울여자대학교",
+  "candidates": [
+   {
+    "handle": "swu.official",
+    "hits": 18,
+    "queries": [
+     "naver:서울여대 선관위 인스타그램",
+     "naver:서울여자대학교 총학생회 인스타그램",
+     "naver:서울여자대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "hy_stu",
+    "hits": 6,
+    "queries": [
+     "naver:서울여자대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "dongduk_w_univ",
+    "hits": 6,
+    "queries": [
+     "naver:서울여자대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "october_seoul",
+    "hits": 5,
+    "queries": [
+     "naver:서울여대 선관위 인스타그램"
+    ]
+   },
+   {
+    "handle": "uos_biz",
+    "hits": 4,
+    "queries": [
+     "naver:서울여자대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "swu_festa",
+    "hits": 1,
+    "queries": [
+     "daum:서울여자대학교 총학생회 인스타그램"
+    ]
+   }
+  ]
+ },
+ "26": {
+  "school": "성신여자대학교",
+  "candidates": [
+   {
+    "handle": "sungshin.official",
+    "hits": 18,
+    "queries": [
+     "naver:성신여대 선관위 인스타그램",
+     "naver:성신여자대학교 총학생회 인스타그램",
+     "naver:성신여자대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "dongduk_w_univ",
+    "hits": 6,
+    "queries": [
+     "naver:성신여대 선관위 인스타그램"
+    ]
+   },
+   {
+    "handle": "swu.official",
+    "hits": 6,
+    "queries": [
+     "naver:성신여자대학교 학보 인스타그램"
+    ]
+   }
+  ]
+ },
+ "30": {
+  "school": "연세대학교",
+  "candidates": [
+   {
+    "handle": "yonsei_studentcouncil",
+    "hits": 13,
+    "queries": [
+     "daum:연세대학교 총학생회 인스타그램",
+     "naver:연세대학교 총학생회 인스타그램",
+     "naver:연세대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "yonsei_official",
+    "hits": 12,
+    "queries": [
+     "naver:연세대학교 총학생회 인스타그램",
+     "naver:연세대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "student.konkuk",
+    "hits": 6,
+    "queries": [
+     "naver:연세대 총학 인스타"
+    ]
+   },
+   {
+    "handle": "donggukstuco",
+    "hits": 6,
+    "queries": [
+     "naver:연세대 총학 인스타"
+    ]
+   },
+   {
+    "handle": "severance_insta",
+    "hits": 6,
+    "queries": [
+     "naver:연세대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "inyon_yonsei",
+    "hits": 6,
+    "queries": [
+     "naver:연세대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "yonsei_mirae_official",
+    "hits": 6,
+    "queries": [
+     "naver:연세대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "yonsei_alumnihall_wedding",
+    "hits": 6,
+    "queries": [
+     "naver:연세대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "barowalk",
+    "hits": 6,
+    "queries": [
+     "naver:연세대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "hanacho0320",
+    "hits": 6,
+    "queries": [
+     "naver:연세대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "yonsei_mate",
+    "hits": 2,
+    "queries": [
+     "naver:연세대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "yonsei",
+    "hits": 2,
+    "queries": [
+     "naver:연세대 총학 인스타"
+    ]
+   },
+   {
+    "handle": "yonsei_gukhagwi",
+    "hits": 1,
+    "queries": [
+     "daum:연세대학교 총학생회 인스타그램"
+    ]
+   }
+  ]
+ },
+ "34": {
+  "school": "총신대학교",
+  "candidates": [
+   {
+    "handle": "student.konkuk",
+    "hits": 7,
+    "queries": [
+     "daum:총신대 총학 인스타",
+     "naver:총신대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "hufsstudent",
+    "hits": 6,
+    "queries": [
+     "naver:총신대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "hy_stu",
+    "hits": 6,
+    "queries": [
+     "naver:총신대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "soongsil1897",
+    "hits": 6,
+    "queries": [
+     "naver:총신대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "swu.official",
+    "hits": 6,
+    "queries": [
+     "naver:총신대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "csu_eli",
+    "hits": 3,
+    "queries": [
+     "daum:총신대학교 총학생회 인스타그램",
+     "naver:총신대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "ptu_sai_4th",
+    "hits": 2,
+    "queries": [
+     "naver:총신대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "cuk_student",
+    "hits": 1,
+    "queries": [
+     "daum:총신대 총학 인스타"
+    ]
+   }
+  ]
+ },
+ "38": {
+  "school": "한국예술종합학교",
+  "candidates": [
+   {
+    "handle": "karts.global",
+    "hits": 18,
+    "queries": [
+     "naver:한국예술종합학교 선관위 인스타그램",
+     "naver:한국예술종합학교 총학생회 인스타그램",
+     "naver:한국예술종합학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "arkokorea",
+    "hits": 6,
+    "queries": [
+     "naver:한국예술종합학교 선관위 인스타그램"
+    ]
+   },
+   {
+    "handle": "kbc__news",
+    "hits": 4,
+    "queries": [
+     "naver:한국예술종합학교 총학 인스타",
+     "naver:한국예술종합학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "karts_studentunion",
+    "hits": 1,
+    "queries": [
+     "daum:한국예술종합학교 총학생회 인스타그램"
+    ]
+   }
+  ]
+ },
+ "42": {
+  "school": "한양대학교",
+  "candidates": [
+   {
+    "handle": "hy_stu",
+    "hits": 18,
+    "queries": [
+     "naver:한양대 총학 인스타",
+     "naver:한양대학교 총학생회 인스타그램",
+     "naver:한양대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "hanyang_erica_stu",
+    "hits": 8,
+    "queries": [
+     "naver:한양대 총학 인스타",
+     "naver:한양대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "donggukstuco",
+    "hits": 6,
+    "queries": [
+     "naver:한양대 총학 인스타"
+    ]
+   },
+   {
+    "handle": "hycu_official",
+    "hits": 6,
+    "queries": [
+     "naver:한양대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "hubs.official",
+    "hits": 2,
+    "queries": [
+     "naver:한양대학교 총학생회 인스타그램"
+    ]
+   }
+  ]
+ },
+ "46": {
+  "school": "배화여자대학교(전문대)",
+  "candidates": [
+   {
+    "handle": "swu.official",
+    "hits": 18,
+    "queries": [
+     "naver:배화여대 선관위 인스타그램",
+     "naver:배화여자대학교 총학생회 인스타그램",
+     "naver:배화여자대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "hufsstudent",
+    "hits": 6,
+    "queries": [
+     "naver:배화여자대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "hy_stu",
+    "hits": 6,
+    "queries": [
+     "naver:배화여자대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "dongduk_w_univ",
+    "hits": 6,
+    "queries": [
+     "naver:배화여대 선관위 인스타그램"
+    ]
+   },
+   {
+    "handle": "sungshin.official",
+    "hits": 6,
+    "queries": [
+     "naver:배화여자대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "baewha_univ_kindergarten",
+    "hits": 2,
+    "queries": [
+     "naver:배화여자대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "ewha.w.univ",
+    "hits": 2,
+    "queries": [
+     "naver:배화여자대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "bwu_fashion.archive",
+    "hits": 2,
+    "queries": [
+     "naver:배화여자대학교 학보 인스타그램"
+    ]
+   }
+  ]
+ },
+ "50": {
+  "school": "숭의여자대학교(전문대)",
+  "candidates": [
+   {
+    "handle": "sungshin.official",
+    "hits": 14,
+    "queries": [
+     "naver:숭의여자대학교 총학생회 인스타그램",
+     "naver:숭의여자대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "swu.official",
+    "hits": 12,
+    "queries": [
+     "naver:숭의여대 선관위 인스타그램",
+     "naver:숭의여자대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "sewc_tourism",
+    "hits": 12,
+    "queries": [
+     "naver:숭의여자대학교 총학생회 인스타그램",
+     "naver:숭의여자대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "dongduk_w_univ",
+    "hits": 12,
+    "queries": [
+     "naver:숭의여대 선관위 인스타그램",
+     "naver:숭의여자대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "student.konkuk",
+    "hits": 6,
+    "queries": [
+     "naver:숭의여자대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "hufsstudent",
+    "hits": 6,
+    "queries": [
+     "naver:숭의여자대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "swse_1903",
+    "hits": 6,
+    "queries": [
+     "naver:숭의여자대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "sewc_libraryis",
+    "hits": 6,
+    "queries": [
+     "naver:숭의여자대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "hy_stu",
+    "hits": 6,
+    "queries": [
+     "naver:숭의여자대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "sewu_itsw",
+    "hits": 6,
+    "queries": [
+     "naver:숭의여자대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "sewc__educare",
+    "hits": 6,
+    "queries": [
+     "naver:숭의여자대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "sewc_fo.od",
+    "hits": 6,
+    "queries": [
+     "naver:숭의여자대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "sungshinforus",
+    "hits": 2,
+    "queries": [
+     "naver:숭의여자대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "busan_arts",
+    "hits": 2,
+    "queries": [
+     "naver:숭의여대 총학 인스타"
+    ]
+   },
+   {
+    "handle": "chungah.tax_heeyu",
+    "hits": 2,
+    "queries": [
+     "naver:숭의여자대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "uos_biz",
+    "hits": 2,
+    "queries": [
+     "naver:숭의여자대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "sewu_ch",
+    "hits": 1,
+    "queries": [
+     "daum:숭의여자대학교 총학생회 인스타그램"
+    ]
+   }
+  ]
+ }
+}

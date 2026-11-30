@@ -1,0 +1,200 @@
+[
+ {
+  "row": 9,
+  "school": "덕성여자대학교",
+  "ig": [],
+  "ig_not_found": [
+   "총학생회",
+   "중선관위",
+   "신문사",
+   "방송국",
+   "교지·영자",
+   "선본",
+   "연석회의·비대위"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "웹검색(총학·학보·선관위 인스타)과 추측 handle(duksung_council, duksung_student) 모두 미확인. 선거 사실 못 찾음. 미완"
+ },
+ {
+  "row": 10,
+  "school": "동국대학교(서울캠퍼스)",
+  "ig": [],
+  "ig_not_found": [
+   "총학생회",
+   "중선관위",
+   "신문사",
+   "방송국",
+   "교지·영자",
+   "선본",
+   "연석회의·비대위"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "웹검색과 추측 handle(dgu_council, dongguk_council, dgu_student, dongguk_student) 모두 미확인. 동대신문 사이트 URL 못 찾음. 선거 사실 못 찾음. 미완"
+ },
+ {
+  "row": 11,
+  "school": "동덕여자대학교",
+  "ig": [],
+  "ig_not_found": [
+   "총학생회",
+   "중선관위",
+   "신문사",
+   "방송국",
+   "교지·영자",
+   "선본",
+   "연석회의·비대위"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "웹검색과 추측 handle(dwu_council, dwu_student, dwu_hakbo) 모두 미확인. 총학 명칭 '민주동덕 제58대 중앙운영위원회'(newsis 2026-01-09 기사 기준). 선거 사실 못 찾음. 미완"
+ },
+ {
+  "row": 12,
+  "school": "명지대학교(인문캠퍼스, 서울)",
+  "ig": [],
+  "ig_not_found": [
+   "총학생회",
+   "중선관위",
+   "신문사",
+   "방송국",
+   "교지·영자",
+   "선본",
+   "연석회의·비대위"
+  ],
+  "press_sites": [],
+  "facts": [
+   {
+    "text": "제 53대 총학생회 '도약'과 함께 하는 천원의 아침밥 (2026-2학기 행사 공지 제목: [인문캠퍼스] 2026-2학기 『천원의 아침밥』 행사 안내)",
+    "date": "2026-2학기",
+    "source": "https://mju.ac.kr/bbs/mjukr/141/235703/artclView.do"
+   }
+  ],
+  "notes": "학교 공지상 현 총학은 제53대 '도약'(인문캠퍼스). 계정 미확인(추측 handle mju_council, myongji_council, mju_student 없음). press.mju.ac.kr은 출판부 사이트로 학보 아님. 선거 사실 못 찾음. 미완"
+ },
+ {
+  "row": 13,
+  "school": "삼육대학교",
+  "ig": [
+   {
+    "handle": "syu.doldan",
+    "role": "교지·영자",
+    "profile_name": "삼육대학교 교지편집위원회 돌단",
+    "posts": 68,
+    "latest_post_kst": "2026-11-20 17:19",
+    "found_via": "https://www.syu.ac.kr/school-life/student-autonomy-organization/total-student-body"
+   },
+   {
+    "handle": "sahmyook_university",
+    "role": "기타",
+    "profile_name": "삼육대학교",
+    "posts": 2671,
+    "latest_post_kst": "2026-11-20 08:50",
+    "found_via": "https://www.syu.ac.kr/school-life/student-autonomy-organization/total-student-body (대학 공식 계정, 학생자치 아님; 도구 recent에 2163년 오류값 섞임)"
+   }
+  ],
+  "ig_not_found": [
+   "총학생회",
+   "중선관위",
+   "신문사",
+   "방송국(voiceofsahmyook 없음; 페이스북 voiceofsahmyook만 학교 페이지에 링크)",
+   "선본",
+   "연석회의·비대위"
+  ],
+  "press_sites": [],
+  "facts": [
+   {
+    "text": "총학생회장 임기는 1월 1일부터 12월 31일까지 1년으로 한다.",
+    "date": "최종수정 2025-06-26",
+    "source": "https://www.syu.ac.kr/simp"
+   }
+  ],
+  "notes": "총학 계정 미확인(추측 handle syu_council, syu_student, sahmyook_student 없음). 2026-03 입학식 기사에 '제66대 총학생회 비상대책위원장'(WebSearch 요약 인용, 원문 미확인). 총학 규정 최종수정 2025.06.26. 학보 사이트 미확인."
+ },
+ {
+  "row": 14,
+  "school": "상명대학교(서울캠퍼스)",
+  "ig": [
+   {
+    "handle": "smu_hanul_41st",
+    "role": "총학생회",
+    "profile_name": "상명대학교 제41대 총학생회 ‘한울’",
+    "posts": 230,
+    "latest_post_kst": "2026-11-18 17:08",
+    "found_via": "https://www.smu.ac.kr/kor/life/autonomousOrganization2.do"
+   }
+  ],
+  "ig_not_found": [
+   "중선관위",
+   "신문사",
+   "방송국",
+   "교지·영자",
+   "선본",
+   "연석회의·비대위"
+  ],
+  "press_sites": [],
+  "facts": [
+   {
+    "text": "[중앙선거관리위원회] 2027학년도 단과대학 학생회 본선거 당선자 확정 공고",
+    "date": "2026-11-30",
+    "source": "https://www.smu.ac.kr/lounge/campus/s_student.do?mode=view&articleNo=770748"
+   },
+   {
+    "text": "[중앙선거관리위원회] 2027학년도 단과대학 학생회 본선거 개표 결과 공고",
+    "date": "2026-11-27",
+    "source": "https://www.smu.ac.kr/lounge/campus/s_student.do?mode=view&articleNo=770742"
+   },
+   {
+    "text": "[중앙선거관리위원회] 2027학년도 단과대학 학생회 본선거 선거운동본부 주의 및 경고",
+    "date": "2026-11-30",
+    "source": "https://www.smu.ac.kr/lounge/campus/s_student.do?mode=view&articleNo=770747"
+   },
+   {
+    "text": "[중앙선거관리위원회] 2026학년도 총학생회 및 단과대 학생회 본선거 당선자 확정 공고 (WebSearch 요약상 2025-11-24 게시, 원문 미열람; 전년도 사례)",
+    "date": "2025-11-24",
+    "source": "https://www.smu.ac.kr/lounge"
+   }
+  ],
+  "notes": "총학 계정 smu_hanul_41st(제41대 '한울')는 학교 학생자치기구 표에 총학생회로 게재; 2027학년도 총학 선거 사실은 확인 못 함(단과대 본선거만 공고). smu.42d는 천안캠퍼스 대의원회라 제외. sangmyung_univ는 대학 공식이라 제외. 학보 사이트 미확인."
+ },
+ {
+  "row": 15,
+  "school": "서강대학교",
+  "ig": [
+   {
+    "handle": "sogang_press",
+    "role": "기타",
+    "profile_name": "서강대학교 언론사 협의체",
+    "posts": 33,
+    "latest_post_kst": "2026-06-04 22:54",
+    "found_via": "추측 확인"
+   }
+  ],
+  "ig_not_found": [
+   "총학생회",
+   "중선관위",
+   "신문사(서강학보)",
+   "방송국",
+   "교지·영자",
+   "선본",
+   "연석회의·비대위"
+  ],
+  "press_sites": [
+   {
+    "name": "서강학보",
+    "url": "https://sgunews.sogang.ac.kr/front/cmsboardlist.do?siteId=sgunews&bbsConfigFK=3606",
+    "latest_article_date": null,
+    "election_article_urls": []
+   }
+  ],
+  "facts": [
+   {
+    "text": "단독 후보 '항해'가 전체 투표 수 3,194표 중 2,799표(87.63%)를 득표해 당선 요건인 '전체 투표수 3분의 2 이상'의 표를 확보했다 (WebSearch 요약 인용, 2026년 2월 선거=제53대; 2027학년도 아님)",
+    "date": "2026-02",
+    "source": "https://sgunews.sogang.ac.kr/front/cmsboardlist.do?siteId=sgunews&bbsConfigFK=3606"
+   }
+  ],
+  "notes": "추측 handle 다수 없음. sogang_press는 '서강대학교 언론사 협의체'(언론사 협의체 계정, 최신 2026-06-04). 서강학보 sgunews.sogang.ac.kr은 WebFetch 403으로 열람 못 함. 2027 선거 사실 못 찾음. 미완"
+ }
+]

@@ -1,0 +1,144 @@
+[
+ {
+  "row": 2,
+  "school": "감리교신학대학교",
+  "ig": [],
+  "ig_not_found": [
+   "총학생회",
+   "중선관위",
+   "신문사",
+   "방송국",
+   "교지·영자"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "미착수(검색 도구 결과 부족, 호출 한도). 미완"
+ },
+ {
+  "row": 3,
+  "school": "강서대학교",
+  "ig": [],
+  "ig_not_found": [
+   "총학생회",
+   "중선관위",
+   "신문사",
+   "방송국",
+   "교지·영자"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "미착수. 미완"
+ },
+ {
+  "row": 4,
+  "school": "건국대학교(서울캠퍼스)",
+  "ig": [],
+  "ig_not_found": [
+   "총학생회",
+   "중선관위",
+   "신문사",
+   "방송국",
+   "교지·영자"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "미완. 총학·신문 handle 추측(konkuk_council, konkuk_press, konkuk_sc 등) 모두 없음. 웹검색으로 계정·선거 기사 못 찾음. kunews.ac.kr은 건대가 아니라 고려대 고대신문 사이트임."
+ },
+ {
+  "row": 5,
+  "school": "경희대학교(서울캠퍼스)",
+  "ig": [],
+  "ig_not_found": [
+   "총학생회",
+   "중선관위",
+   "신문사",
+   "방송국",
+   "교지·영자"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "미완. khu_council·khunews 등 추측 없음. khu_sc는 팔로워 2·게시물 3의 무관 계정이라 버림. press.khu.ac.kr은 HTTP 503."
+ },
+ {
+  "row": 6,
+  "school": "고려대학교(서울)",
+  "ig": [
+   {
+    "handle": "kunews_",
+    "role": "신문사",
+    "profile_name": "고대신문",
+    "posts": 1776,
+    "latest_post_kst": "2026-11-30 10:43",
+    "found_via": "https://www.kunews.ac.kr 하단 SNS 링크"
+   }
+  ],
+  "ig_not_found": [
+   "총학생회",
+   "중선관위",
+   "연석회의·비대위",
+   "방송국",
+   "교지·영자"
+  ],
+  "press_sites": [
+   {
+    "name": "고대신문",
+    "url": "https://www.kunews.ac.kr",
+    "latest_article_date": "2026-11-29",
+    "election_article_urls": [
+     "https://www.kunews.ac.kr/news/articleView.html?idxno=51917",
+     "https://www.kunews.ac.kr/news/articleView.html?idxno=51885",
+     "https://www.kunews.ac.kr/news/articleView.html?idxno=51872",
+     "https://www.kunews.ac.kr/news/articleView.html?idxno=51919 (세종총학, 서울 아님)"
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "text": "제56대 서울총학생회장단 2차 재선거가 선거운동본부(이하 ‘선본’) ‘고대답게(정후보=노민영)’의 후보 자격 박탈로 무산됐다.",
+    "date": "2026-11-27 입력(11-29 업데이트)",
+    "source": "https://www.kunews.ac.kr/news/articleView.html?idxno=51917"
+   },
+   {
+    "text": "선본 고대답게의 후보 자격 박탈과 선거 무산이 24일 최종 확정됐다.",
+    "date": "2026-11-27",
+    "source": "https://www.kunews.ac.kr/news/articleView.html?idxno=51917"
+   },
+   {
+    "text": "이지민 중앙비상대책위원회장과 임현 부중앙비상대책위원장의 임기는 다음 달 18일 종료되며, 3차 재선거는 내년 3월에 치러질 예정이다.",
+    "date": "2026-11-27",
+    "source": "https://www.kunews.ac.kr/news/articleView.html?idxno=51917"
+   }
+  ],
+  "notes": "서울캠퍼스. 서울총학 선거 무산 확정, 중앙비상대책위원회 체제. 총학·중선관위·비대위 handle은 못 찾음."
+ },
+ {
+  "row": 7,
+  "school": "광운대학교",
+  "ig": [],
+  "ig_not_found": [
+   "총학생회",
+   "중선관위",
+   "신문사",
+   "방송국",
+   "교지·영자"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "미완. kw_council은 게시물 0·팔로워 0 계정이라 버림. kwangwoon_sc 등 없음. press.kw.ac.kr은 이 세션에서 DNS 해석 불가(허용 도메인 밖)."
+ },
+ {
+  "row": 8,
+  "school": "국민대학교",
+  "ig": [],
+  "ig_not_found": [
+   "총학생회",
+   "중선관위",
+   "신문사",
+   "방송국",
+   "교지·영자"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "미완. kookmin_council 등 추측 없음. press.kookmin.ac.kr은 media.kookmin.ac.kr로 301 후 404. kookminnews.com은 국민대 아닌 매체."
+ }
+]

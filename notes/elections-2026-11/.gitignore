@@ -1,0 +1,8 @@
+igdata/
+*.log
+jobs_*.json
+discover_rows_*.txt
+naver_rows_*.txt
+ocr_files.txt
+ocr_handles.txt
+accounts_print.txt

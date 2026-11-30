@@ -1,0 +1,734 @@
+{
+ "8": {
+  "school": "국민대학교",
+  "candidates": [
+   {
+    "handle": "student.kookmin",
+    "hits": 12,
+    "queries": [
+     "naver:국민대학교 총학생회 인스타그램",
+     "naver:국민대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "kookmin.univ",
+    "hits": 12,
+    "queries": [
+     "naver:국민대학교 총학생회 인스타그램",
+     "naver:국민대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "student.konkuk",
+    "hits": 6,
+    "queries": [
+     "naver:국민대 총학 인스타"
+    ]
+   }
+  ]
+ },
+ "12": {
+  "school": "명지대학교(인문캠퍼스)",
+  "candidates": [
+   {
+    "handle": "myongji_univ",
+    "hits": 12,
+    "queries": [
+     "naver:명지대학교 총학생회 인스타그램",
+     "naver:명지대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "student.konkuk",
+    "hits": 6,
+    "queries": [
+     "naver:명지대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "myongji_college",
+    "hits": 6,
+    "queries": [
+     "naver:명지대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "kor.mcc",
+    "hits": 6,
+    "queries": [
+     "naver:명지대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "your_ashley",
+    "hits": 6,
+    "queries": [
+     "naver:명지대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "mju_saero",
+    "hits": 3,
+    "queries": [
+     "daum:명지대 총학 인스타",
+     "naver:명지대 총학 인스타"
+    ]
+   },
+   {
+    "handle": "mju_doyak",
+    "hits": 1,
+    "queries": [
+     "daum:명지대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "seoultech_40",
+    "hits": 1,
+    "queries": [
+     "daum:명지대 총학 인스타"
+    ]
+   }
+  ]
+ },
+ "16": {
+  "school": "서경대학교",
+  "candidates": [
+   {
+    "handle": "student.konkuk",
+    "hits": 7,
+    "queries": [
+     "daum:서경대 총학 인스타",
+     "naver:서경대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "sku_skon",
+    "hits": 6,
+    "queries": [
+     "naver:서경대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "sku.artech",
+    "hits": 6,
+    "queries": [
+     "naver:서경대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "hufsstudent",
+    "hits": 6,
+    "queries": [
+     "naver:서경대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "ajou_council",
+    "hits": 6,
+    "queries": [
+     "naver:서경대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "hy_stu",
+    "hits": 6,
+    "queries": [
+     "naver:서경대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "swu.official",
+    "hits": 6,
+    "queries": [
+     "naver:서경대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "dongduk_w_univ",
+    "hits": 6,
+    "queries": [
+     "naver:서경대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "sku_54th_core",
+    "hits": 4,
+    "queries": [
+     "naver:서경대 총학 인스타",
+     "naver:서경대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "sku",
+    "hits": 4,
+    "queries": [
+     "naver:서경대 총학 인스타",
+     "naver:서경대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "bookproject34",
+    "hits": 3,
+    "queries": [
+     "naver:서경대 선관위 인스타그램"
+    ]
+   },
+   {
+    "handle": "uos_biz",
+    "hits": 2,
+    "queries": [
+     "naver:서경대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "sku_52nd_hansup",
+    "hits": 2,
+    "queries": [
+     "naver:서경대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "cuk_student",
+    "hits": 1,
+    "queries": [
+     "daum:서경대 총학 인스타"
+    ]
+   }
+  ]
+ },
+ "20": {
+  "school": "서울대학교",
+  "candidates": [
+   {
+    "handle": "donggukstuco",
+    "hits": 12,
+    "queries": [
+     "naver:서울대 총학 인스타",
+     "naver:서울대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "hy_stu",
+    "hits": 6,
+    "queries": [
+     "naver:서울대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "snu.official",
+    "hits": 6,
+    "queries": [
+     "naver:서울대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "swu.official",
+    "hits": 6,
+    "queries": [
+     "naver:서울대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "dongseoul.university",
+    "hits": 6,
+    "queries": [
+     "naver:서울대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "smaller_architects",
+    "hits": 6,
+    "queries": [
+     "naver:서울대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "mariagej_",
+    "hits": 6,
+    "queries": [
+     "naver:서울대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "snu.moa",
+    "hits": 6,
+    "queries": [
+     "naver:서울대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "yonsei_official",
+    "hits": 6,
+    "queries": [
+     "naver:서울대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "snu_graduate_council",
+    "hits": 1,
+    "queries": [
+     "daum:서울대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "du_seoul_38th",
+    "hits": 1,
+    "queries": [
+     "daum:서울대학교 총학생회 인스타그램"
+    ]
+   }
+  ]
+ },
+ "24": {
+  "school": "성공회대학교",
+  "candidates": [
+   {
+    "handle": "yonghwanshim",
+    "hits": 6,
+    "queries": [
+     "naver:성공회대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "hufsstudent",
+    "hits": 6,
+    "queries": [
+     "naver:성공회대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "ajou_council",
+    "hits": 6,
+    "queries": [
+     "naver:성공회대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "iii_shelter_iii",
+    "hits": 6,
+    "queries": [
+     "naver:성공회대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "swu.official",
+    "hits": 6,
+    "queries": [
+     "naver:성공회대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "dongduk_w_univ",
+    "hits": 6,
+    "queries": [
+     "naver:성공회대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "mju_saero",
+    "hits": 3,
+    "queries": [
+     "daum:성공회대 총학 인스타",
+     "naver:성공회대 총학 인스타"
+    ]
+   },
+   {
+    "handle": "skhu_40",
+    "hits": 3,
+    "queries": [
+     "daum:성공회대 총학 인스타",
+     "naver:성공회대 총학 인스타"
+    ]
+   },
+   {
+    "handle": "puts_onjeong",
+    "hits": 2,
+    "queries": [
+     "naver:성공회대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "jnue_ieum",
+    "hits": 2,
+    "queries": [
+     "naver:성공회대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "jwu_2eum",
+    "hits": 2,
+    "queries": [
+     "naver:성공회대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "cue_42_neulsol",
+    "hits": 2,
+    "queries": [
+     "naver:성공회대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "cha_future_convergence",
+    "hits": 2,
+    "queries": [
+     "naver:성공회대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "cwu_incheon",
+    "hits": 2,
+    "queries": [
+     "naver:성공회대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "cje_student_council",
+    "hits": 2,
+    "queries": [
+     "naver:성공회대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "dnue_54_baro",
+    "hits": 2,
+    "queries": [
+     "naver:성공회대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "yourtoday2021",
+    "hits": 2,
+    "queries": [
+     "naver:성공회대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "skhu_41",
+    "hits": 2,
+    "queries": [
+     "daum:성공회대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "seoultech_40",
+    "hits": 2,
+    "queries": [
+     "naver:성공회대 총학 인스타"
+    ]
+   },
+   {
+    "handle": "sungshinchonghak",
+    "hits": 1,
+    "queries": [
+     "daum:성공회대 총학 인스타"
+    ]
+   }
+  ]
+ },
+ "28": {
+  "school": "숙명여자대학교",
+  "candidates": [
+   {
+    "handle": "sookmyung_womens_univ",
+    "hits": 12,
+    "queries": [
+     "naver:숙명여자대학교 총학생회 인스타그램",
+     "naver:숙명여자대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "swu.official",
+    "hits": 12,
+    "queries": [
+     "naver:숙명여자대학교 총학생회 인스타그램",
+     "naver:숙명여자대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "student.konkuk",
+    "hits": 6,
+    "queries": [
+     "naver:숙명여자대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "hy_stu",
+    "hits": 6,
+    "queries": [
+     "naver:숙명여자대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "mono.mansion",
+    "hits": 6,
+    "queries": [
+     "naver:숙명여대 선관위 인스타그램"
+    ]
+   },
+   {
+    "handle": "dongduk_w_univ",
+    "hits": 6,
+    "queries": [
+     "naver:숙명여대 선관위 인스타그램"
+    ]
+   },
+   {
+    "handle": "uos_biz",
+    "hits": 6,
+    "queries": [
+     "naver:숙명여자대학교 학보 인스타그램"
+    ]
+   }
+  ]
+ },
+ "32": {
+  "school": "장로회신학대학교",
+  "candidates": [
+   {
+    "handle": "bluepot_official",
+    "hits": 18,
+    "queries": [
+     "naver:장로회신학대 총학 인스타",
+     "naver:장로회신학대학교 총학생회 인스타그램",
+     "naver:장로회신학대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "hanshin_university",
+    "hits": 12,
+    "queries": [
+     "naver:장로회신학대학교 총학생회 인스타그램",
+     "naver:장로회신학대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "pianisthyunjungkim",
+    "hits": 6,
+    "queries": [
+     "naver:장로회신학대 총학 인스타"
+    ]
+   },
+   {
+    "handle": "cuk_student",
+    "hits": 1,
+    "queries": [
+     "daum:장로회신학대 총학 인스타"
+    ]
+   },
+   {
+    "handle": "student.konkuk",
+    "hits": 1,
+    "queries": [
+     "daum:장로회신학대 총학 인스타"
+    ]
+   }
+  ]
+ },
+ "36": {
+  "school": "한국방송통신대학교",
+  "candidates": [
+   {
+    "handle": "knou_official",
+    "hits": 30,
+    "queries": [
+     "naver:한국방송통신대 선관위 인스타그램",
+     "naver:한국방송통신대 총학 인스타",
+     "naver:한국방송통신대학교 총학생회 인스타그램",
+     "naver:한국방송통신대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "chamgoinsta",
+    "hits": 4,
+    "queries": [
+     "naver:한국방송통신대 선관위 인스타그램",
+     "naver:한국방송통신대 총학 인스타"
+    ]
+   }
+  ]
+ },
+ "40": {
+  "school": "한국체육대학교",
+  "candidates": [
+   {
+    "handle": "gj_knsu_boxing",
+    "hits": 15,
+    "queries": [
+     "naver:한국체육대 선관위 인스타그램",
+     "naver:한국체육대학교 총학생회 인스타그램",
+     "naver:한국체육대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "taekwon_hwarangkids",
+    "hits": 10,
+    "queries": [
+     "naver:한국체육대 선관위 인스타그램",
+     "naver:한국체육대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "hufsstudent",
+    "hits": 6,
+    "queries": [
+     "naver:한국체육대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "student.konkuk",
+    "hits": 6,
+    "queries": [
+     "naver:한국체육대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "knsu_stu",
+    "hits": 2,
+    "queries": [
+     "naver:한국체육대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "knsupe_official",
+    "hits": 2,
+    "queries": [
+     "naver:한국체육대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "official_sufa",
+    "hits": 2,
+    "queries": [
+     "naver:한국체육대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "yiu_40th_achieve",
+    "hits": 1,
+    "queries": [
+     "daum:한국체육대학교 총학생회 인스타그램"
+    ]
+   }
+  ]
+ },
+ "44": {
+  "school": "동양미래대학교(전문대)",
+  "candidates": [
+   {
+    "handle": "student.konkuk",
+    "hits": 6,
+    "queries": [
+     "naver:동양미래대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "hufsstudent",
+    "hits": 6,
+    "queries": [
+     "naver:동양미래대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "hy_stu",
+    "hits": 6,
+    "queries": [
+     "naver:동양미래대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "dmu_hanultari",
+    "hits": 1,
+    "queries": [
+     "daum:동양미래대학교 총학생회 인스타그램"
+    ]
+   }
+  ]
+ },
+ "48": {
+  "school": "서울여자간호대학교(전문대)",
+  "candidates": [
+   {
+    "handle": "swu.official",
+    "hits": 24,
+    "queries": [
+     "naver:서울여자간호대 선관위 인스타그램",
+     "naver:서울여자간호대 총학 인스타",
+     "naver:서울여자간호대학교 총학생회 인스타그램",
+     "naver:서울여자간호대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "student.konkuk",
+    "hits": 6,
+    "queries": [
+     "naver:서울여자간호대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "s_nicetomeetyou_c",
+    "hits": 2,
+    "queries": [
+     "naver:서울여자간호대학교 학보 인스타그램"
+    ]
+   }
+  ]
+ },
+ "52": {
+  "school": "한양여자대학교(전문대)",
+  "candidates": [
+   {
+    "handle": "hywoman_university",
+    "hits": 18,
+    "queries": [
+     "naver:한양여대 선관위 인스타그램",
+     "naver:한양여자대학교 총학생회 인스타그램",
+     "naver:한양여자대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "hy_stu",
+    "hits": 12,
+    "queries": [
+     "naver:한양여자대학교 총학생회 인스타그램",
+     "naver:한양여자대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "jin_pilates",
+    "hits": 6,
+    "queries": [
+     "naver:한양여대 선관위 인스타그램"
+    ]
+   },
+   {
+    "handle": "uos_biz",
+    "hits": 4,
+    "queries": [
+     "naver:한양여자대학교 학보 인스타그램"
+    ]
+   },
+   {
+    "handle": "hywu_ieum",
+    "hits": 1,
+    "queries": [
+     "daum:한양여자대학교 총학생회 인스타그램"
+    ]
+   },
+   {
+    "handle": "midsummer_hywu",
+    "hits": 1,
+    "queries": [
+     "daum:한양여대 선관위 인스타그램"
+    ]
+   },
+   {
+    "handle": "gyeomson_is_nothing",
+    "hits": 1,
+    "queries": [
+     "daum:한양여대 선관위 인스타그램"
+    ]
+   }
+  ]
+ }
+}

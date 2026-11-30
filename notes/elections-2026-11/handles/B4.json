@@ -1,0 +1,157 @@
+[
+ {
+  "row": 23,
+  "school": "서울한영대학교",
+  "ig": [],
+  "ig_not_found": [
+   "총학생회",
+   "중선관위",
+   "신문사",
+   "방송국"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "검색에서 한영대학교 공식 계정(@hanyeonguniversity, 팔로워 198, 게시물 198)만 나옴. 학교 공식 계정이고 최근 게시물 날짜가 2164년으로 이상값이라 채택하지 않음. 총학 계정 handle은 미확인."
+ },
+ {
+  "row": 24,
+  "school": "성공회대학교",
+  "ig": [
+   {
+    "handle": "skhu_mediacenter",
+    "role": "기타",
+    "profile_name": "성공회대학교 미디어센터",
+    "posts": 582,
+    "latest_post_kst": "2026-11-29 21:18",
+    "found_via": "WebSearch 결과 instagram.com/skhu_mediacenter (학내 공식 언론기관으로 소개)"
+   }
+  ],
+  "ig_not_found": [
+   "총학생회 현 계정(검색에 나온 @skhu_40 '제40대 총학생회 비상대책위원회'는 도구 확인에서 삭제·없음 응답, 미확인)",
+   "중선관위",
+   "교지·영자"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "skhu_40은 도구 응답 '프로필 삭제'. 선거 사실 못 찾음."
+ },
+ {
+  "row": 25,
+  "school": "성균관대학교(인문사회과학캠퍼스, 서울)",
+  "ig": [
+   {
+    "handle": "skku_speak__hssc",
+    "role": "총학생회",
+    "profile_name": "성균관대학교 제58대 인문사회과학캠퍼스 총학생회 S‘PEAK",
+    "posts": 2339,
+    "latest_post_kst": "2026-11-29 21:07",
+    "found_via": "https://student.skku.edu/"
+   },
+   {
+    "handle": "skku_skkuw",
+    "role": "신문사",
+    "profile_name": "성대신문",
+    "posts": 592,
+    "latest_post_kst": "2026-11-28 13:07",
+    "found_via": "https://www.skkuw.com"
+   }
+  ],
+  "ig_not_found": [
+   "중선관위",
+   "방송국",
+   "교지·영자",
+   "S:KNOW(제59대) 선본 계정(handle 후보 skku_sknow 등 도구 확인 시 없음)"
+  ],
+  "press_sites": [
+   {
+    "name": "성대신문",
+    "url": "https://www.skkuw.com",
+    "latest_article_date": "2026-11-29",
+    "election_article_urls": [
+     "https://www.skkuw.com/news/articleView.html?idxno=33878",
+     "https://www.skkuw.com/news/articleView.html?idxno=33875",
+     "https://www.skkuw.com/news/articleView.html?idxno=33874"
+    ]
+   }
+  ],
+  "facts": [
+   {
+    "text": "지난 17일 인사캠 경영관(33B101호)에서 제59대 총학생회 ‘S:KNOW’(이하 스노우) 선거운동본부(이하 선본)의 정책공청회가 열렸다.",
+    "date": "2026-11-29",
+    "source": "https://www.skkuw.com/news/articleView.html?idxno=33878"
+   },
+   {
+    "text": "9년 연속 단선 체제로 선택지가 좁혀진 만큼, 공약을 통해 학우들의 실질적인 권익 증진 방안을 묻는 목소리가 이어졌다.",
+    "date": "2026-11-29",
+    "source": "https://www.skkuw.com/news/articleView.html?idxno=33878"
+   }
+  ],
+  "notes": "자연과학캠퍼스 계정 skku_speak__nsc(S'PEAK, 게시물 2468, 최신 2026-11-29 21:07)는 시트 캠퍼스가 아니라 제외. 투표 기간·결과는 기사에 없음(미확인)."
+ },
+ {
+  "row": 26,
+  "school": "성신여자대학교",
+  "ig": [],
+  "ig_not_found": [
+   "총학생회(비대위 포함)",
+   "중선관위",
+   "신문사",
+   "방송국"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "총학 계정 미발견. 사회과학대학 비대위 @sungshin_apple(게시물 1610, 최신 2026-11-13 00:40)는 단과대 계정이라 제외. 선거 사실 못 찾음."
+ },
+ {
+  "row": 27,
+  "school": "세종대학교",
+  "ig": [
+   {
+    "handle": "sejong_student",
+    "role": "총학생회",
+    "profile_name": "세종대학교 제39대 총학생회 청화",
+    "posts": 1547,
+    "latest_post_kst": "2026-11-29 17:53",
+    "found_via": "WebSearch 결과 instagram.com/sejong_student"
+   }
+  ],
+  "ig_not_found": [
+   "중선관위",
+   "신문사",
+   "방송국",
+   "교지·영자"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "프로필 소개에 제휴·축제 계정 @sejong_partner, @sejong_festa 언급(미확인). 세종포스트 sejongpost.net은 네트워크 제한으로 접속 불가. 선거 사실 못 찾음."
+ },
+ {
+  "row": 28,
+  "school": "숙명여자대학교",
+  "ig": [],
+  "ig_not_found": [
+   "총학생회",
+   "중선관위",
+   "신문사",
+   "방송국",
+   "교지·영자"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "검색에 단과대·학과 계정만 나옴. press.sookmyung.ac.kr는 네트워크 제한으로 접속 불가. 선거 사실 못 찾음."
+ },
+ {
+  "row": 29,
+  "school": "숭실대학교",
+  "ig": [],
+  "ig_not_found": [
+   "총학생회 현 계정",
+   "중선관위",
+   "신문사",
+   "방송국"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "검색에서 @ssure65th('숭실대학교 총학생회', S:SURE, 제65대 시기)와 @ssure_partnership이 나왔으나 ssure65th는 도구 확인에서 삭제·없음 응답. 제66대 총학생회 FOCUSS:U(2026-02 기사 https://www.dhnews.co.kr/news/view/1065580111062615)의 handle은 추측 5개 모두 없음. ssupress.com은 네트워크 제한으로 접속 불가. 선거 사실 못 찾음. ssure_partnership은 도구 미확인."
+ }
+]

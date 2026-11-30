@@ -1,0 +1,188 @@
+[
+ {
+  "row": 30,
+  "school": "연세대학교(신촌캠퍼스)",
+  "ig": [
+   {
+    "handle": "yonsei_election",
+    "role": "중선관위",
+    "profile_name": "연세대학교 총학생회 중앙선거관리위원회",
+    "posts": 370,
+    "latest_post_kst": "2026-11-30 08:26",
+    "found_via": "추측 확인"
+   },
+   {
+    "handle": "yonseichunchu",
+    "role": "신문사",
+    "profile_name": "연세춘추",
+    "posts": 1511,
+    "latest_post_kst": "2026-11-30 12:00",
+    "found_via": "추측 확인"
+   },
+   {
+    "handle": "iybs1959",
+    "role": "방송국",
+    "profile_name": "연세교육방송국 YBS",
+    "posts": 782,
+    "latest_post_kst": "2026-11-30 02:35",
+    "found_via": "yonsei_election 최근 게시물 DgSJT0OEqa6(2026-11-28 20:26)의 작성자 확인"
+   }
+  ],
+  "ig_not_found": [
+   "총학생회(현 비대위 포함) 계정",
+   "Y-not 선본 계정",
+   "연석회의",
+   "영자신문(연세애널스 등)"
+  ],
+  "press_sites": [
+   {
+    "name": "연세춘추",
+    "url": "https://www.chunchu.yonsei.ac.kr",
+    "latest_article_date": null,
+    "election_article_urls": []
+   }
+  ],
+  "facts": [
+   {
+    "text": "경고장 / 대상선본: Y-not / 경고사유: 주의 3회 누적 (허위사실 기재(3), 허위사실 유포(3), 시행세칙협의사항 미준수) / 게시기간: 2026.11.30.-12.2. / 연세대학교 총학생회 중앙선거관리위원회 (이미지 속 글자, 육안 판독)",
+    "date": "2026-11-30",
+    "source": "https://www.instagram.com/p/DgWAdQPSUqu/"
+   },
+   {
+    "text": "연세대 총학생회 중앙선거관리위원회는 15일 입장문을 내고 선거 부정 결정 및 선거운동본부 자격박탈이 확정돼 당선이 무효가 됐다며 제58대 총학생회 선거 무산을 공고 (검색 요약문, 원문 미확인·전년도 선거)",
+    "date": "2025-12-15",
+    "source": "https://mobile.newsis.com/view/NISX20251215_0003441897"
+   }
+  ],
+  "notes": "연춘 사이트는 이 환경에서 호스트 해석 실패(chunchu.yonsei.ac.kr 허용 필요). Y-not 외 선본 존재 여부 미확인. 위 경고 게시 외 결과 정보 없음."
+ },
+ {
+  "row": 31,
+  "school": "이화여자대학교",
+  "ig": [
+   {
+    "handle": "ewhaweekly",
+    "role": "신문사",
+    "profile_name": "ewhaweekly | 이대학보",
+    "posts": 1116,
+    "latest_post_kst": null,
+    "found_via": "https://inews.ewha.ac.kr (사이트 SNS 링크). 도구 recent 날짜가 2164-03-29로 파싱 오류"
+   }
+  ],
+  "ig_not_found": [
+   "총학생회 계정",
+   "중선관위 계정",
+   "이펙트(E-ffect) 선본 계정",
+   "방송국",
+   "영자신문 Ewha Voice 계정"
+  ],
+  "press_sites": [
+   {
+    "name": "이대학보",
+    "url": "https://inews.ewha.ac.kr",
+    "latest_article_date": "2026-11-29",
+    "election_article_urls": [
+     "https://inews.ewha.ac.kr/news/articleView.html?idxno=75977",
+     "https://inews.ewha.ac.kr/news/articleView.html?idxno=75945",
+     "https://inews.ewha.ac.kr/news/articleView.html?idxno=75936",
+     "https://inews.ewha.ac.kr/news/articleView.html?idxno=75938",
+     "https://inews.ewha.ac.kr/news/articleView.html?idxno=75928"
+    ]
+   },
+   {
+    "name": "The Ewha Voice(영자신문)",
+    "url": "https://evoice.ewha.ac.kr",
+    "latest_article_date": null,
+    "election_article_urls": []
+   }
+  ],
+  "facts": [
+   {
+    "text": "‘이펙트’(E-ffect)가 제59대 총학생회로 당선됐다. / 찬성표는 97.2%에 달했다. / 선거는 24일~25일 이틀간 오전9시부터 오후7시까지 단과대학별 기표소에서 진행됐다. / 최종 투표율은 54.6%로 연장 투표 없이 개표 요건을 충족했다. (WebFetch 발췌, 제목 “[속보] 이펙트, 찬성 득표율 97.2%로 제59대 총학생회 당선”)",
+    "date": "2026-11-26 02:31",
+    "source": "https://inews.ewha.ac.kr/news/articleView.html?idxno=75945"
+   },
+   {
+    "text": "단독 출마 이펙트, 고질적 요구안 \"협의 구체화하겠다\" (기사 제목. 단독 출마 근거)",
+    "date": "미확인",
+    "source": "https://inews.ewha.ac.kr/news/articleView.html?idxno=75936"
+   }
+  ],
+  "notes": "WebFetch 요약 경유 인용이라 원문 대조 필요. 단독 출마는 제목 기준."
+ },
+ {
+  "row": 32,
+  "school": "장로회신학대학교",
+  "ig": [],
+  "ig_not_found": [
+   "전 역할 미조사(예산 소진)"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "미완: 조사하지 못함."
+ },
+ {
+  "row": 33,
+  "school": "중앙대학교(서울캠퍼스)",
+  "ig": [],
+  "ig_not_found": [
+   "총학생회(제68대 ca:ble)",
+   "중선관위",
+   "중대신문",
+   "방송국",
+   "선본"
+  ],
+  "press_sites": [
+   {
+    "name": "중앙대 미디어센터(중대신문 소속 추정은 하지 않음, 사이트명만 확인)",
+    "url": "http://mediacenter.cau.ac.kr/",
+    "latest_article_date": null,
+    "election_article_urls": []
+   }
+  ],
+  "facts": [
+   {
+    "text": "중앙대 서울캠퍼스 제68대 총학생회 'ca:ble'이 2026년 5월 2일부터 5일까지 농촌 봉사활동을 진행 (검색 요약문, 원문 미확인)",
+    "date": "2026-05",
+    "source": "https://dhnews.co.kr/news/view/1065602670092265"
+   }
+  ],
+  "notes": "chunganguniv(중앙대학교, 6만 팔로워, 최근 2026-11-30 12:02)는 학교 공식 계정이라 제외. cauon.net은 mediacenter.cau.ac.kr로 301 이동. 선거 사실 미확인."
+ },
+ {
+  "row": 34,
+  "school": "총신대학교",
+  "ig": [],
+  "ig_not_found": [
+   "총학생회",
+   "중선관위",
+   "학보(총신대신문)"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "handle 추측 9건 모두 없음. 검색에서 선거 정보 없음."
+ },
+ {
+  "row": 35,
+  "school": "추계예술대학교",
+  "ig": [],
+  "ig_not_found": [
+   "전 역할 미조사(예산 소진)"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "미완: 조사하지 못함."
+ },
+ {
+  "row": 36,
+  "school": "한국방송통신대학교",
+  "ig": [],
+  "ig_not_found": [
+   "전국 총학생회",
+   "서울지역대학 학생회"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "미완. handle 추측 3건 없음, 검색에서 선거 정보 없음. 학생회 다음카페 cafe.daum.net/knknou2009 존재(검색결과)만 확인."
+ }
+]

@@ -1,0 +1,106 @@
+[
+ {
+  "row": 16,
+  "school": "서경대학교",
+  "ig": [],
+  "ig_not_found": [
+   "총학생회",
+   "중선관위",
+   "신문사",
+   "방송국"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "미완. 웹검색에서 계정·학보 사이트·2027학년도 선거 사실을 찾지 못함. 추측 handle: skuniv_council. 추측 handle 확인 결과 모두 '프로필 없음' 응답(header: 이 프로필의 링크가 잘못되었거나 프로필이 삭제되었습니다)"
+ },
+ {
+  "row": 17,
+  "school": "서울과학기술대학교",
+  "ig": [],
+  "ig_not_found": [
+   "총학생회",
+   "중선관위",
+   "신문사",
+   "방송국"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "미완. 웹검색에서 계정·학보 사이트·2027학년도 선거 사실을 찾지 못함. 추측 handle: seoultech_council, seoultech_sc, seoultech_press. 추측 handle 확인 결과 모두 '프로필 없음' 응답(header: 이 프로필의 링크가 잘못되었거나 프로필이 삭제되었습니다)"
+ },
+ {
+  "row": 18,
+  "school": "서울교육대학교",
+  "ig": [],
+  "ig_not_found": [
+   "총학생회",
+   "중선관위",
+   "신문사",
+   "방송국"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "미완. 웹검색에서 계정·학보 사이트·2027학년도 선거 사실을 찾지 못함. 추측 handle: snue_council, snue_studentcouncil. 추측 handle 확인 결과 모두 '프로필 없음' 응답(header: 이 프로필의 링크가 잘못되었거나 프로필이 삭제되었습니다)"
+ },
+ {
+  "row": 19,
+  "school": "서울기독대학교",
+  "ig": [],
+  "ig_not_found": [
+   "총학생회",
+   "중선관위",
+   "신문사",
+   "방송국"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "미완. 웹검색에서 계정·학보 사이트·2027학년도 선거 사실을 찾지 못함. 추측 handle: scu_council. 추측 handle 확인 결과 모두 '프로필 없음' 응답(header: 이 프로필의 링크가 잘못되었거나 프로필이 삭제되었습니다)"
+ },
+ {
+  "row": 20,
+  "school": "서울대학교",
+  "ig": [],
+  "ig_not_found": [
+   "총학생회",
+   "중선관위",
+   "신문사",
+   "방송국"
+  ],
+  "press_sites": [],
+  "facts": [
+   {
+    "text": "제65대 서울대학교 총학생회 정기선거가 입후보자 부재로 무산됐다. / 지난 19일까지도 등록한 후보가 없어 학내 선거시행세칙에 의해 선거가 최종 무산됐다.",
+    "date": "2025-10-27",
+    "source": "https://www.newsis.com/view/NISX20251027_0003377607"
+   }
+  ],
+  "notes": "미완. 웹검색에서 계정·학보 사이트·2027학년도 선거 사실을 찾지 못함. 추측 handle: snusc, snu_council, snu_sgc, snu.sgc. 추측 handle 확인 결과 모두 '프로필 없음' 응답(header: 이 프로필의 링크가 잘못되었거나 프로필이 삭제되었습니다). 대학원 총학생회(snu_graduate_council, 서울대학교 대학원 총학생회, 게시물 31)는 학부 총학생회가 아니라 ig에서 제외. 출처 https://sgc.snu.ac.kr 위 fact는 2026학년도(전년 가을) 선거 사실이며 2027학년도 선거 사실은 못 찾음."
+ },
+ {
+  "row": 21,
+  "school": "서울시립대학교",
+  "ig": [],
+  "ig_not_found": [
+   "총학생회",
+   "중선관위",
+   "신문사",
+   "방송국"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "미완. 웹검색에서 계정·학보 사이트·2027학년도 선거 사실을 찾지 못함. 추측 handle: uos_council, uos_sc. 추측 handle 확인 결과 모두 '프로필 없음' 응답(header: 이 프로필의 링크가 잘못되었거나 프로필이 삭제되었습니다)(uos_student는 Univ. of Sharjah라 버림). 제62대 총학생회가 2026 대동제 주관(https://dhnews.co.kr/news/view/1065575447171582)."
+ },
+ {
+  "row": 22,
+  "school": "서울여자대학교",
+  "ig": [],
+  "ig_not_found": [
+   "총학생회",
+   "중선관위",
+   "신문사",
+   "방송국"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "미완. 웹검색에서 계정·학보 사이트·2027학년도 선거 사실을 찾지 못함. 추측 handle: suh_council. 추측 handle 확인 결과 모두 '프로필 없음' 응답(header: 이 프로필의 링크가 잘못되었거나 프로필이 삭제되었습니다)"
+ }
+]

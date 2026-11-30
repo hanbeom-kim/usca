@@ -1,0 +1,143 @@
+[
+ {
+  "row": 37,
+  "school": "한국성서대학교",
+  "ig": [],
+  "ig_not_found": [
+   "총학생회",
+   "중선관위",
+   "신문사",
+   "방송국",
+   "교지·영자"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "추측 handle(bible_council, bst_council, bible_vote) 모두 없음. 웹검색 결과 없음. 도구 429 이후 중단."
+ },
+ {
+  "row": 38,
+  "school": "한국예술종합학교",
+  "ig": [],
+  "ig_not_found": [
+   "총학생회",
+   "중선관위",
+   "신문사",
+   "방송국",
+   "교지·영자"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "추측 handle(karts_council, karts_sc) 없음. 웹검색 결과 없음."
+ },
+ {
+  "row": 39,
+  "school": "한국외국어대학교(서울캠퍼스)",
+  "ig": [
+   {
+    "handle": "hufs_vote",
+    "role": "중선관위",
+    "profile_name": "한국외국어대학교 서울캠퍼스 제61대 중앙선거관리위원회",
+    "posts": 761,
+    "latest_post_kst": "2026-11-30 09:21",
+    "found_via": "추측 확인"
+   }
+  ],
+  "ig_not_found": [
+   "총학생회(hufs_council, hufs_studentcouncil, hufs_gov 없음)",
+   "신문사(hufs_press, hufstimes, hufs_times 없음)",
+   "방송국(hufsbroadcast 없음)"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "hufs_vote 최근 게시 2026-11-30 09:21, 11-29 13:05, 11-28 19:07. 게시물 본문(캡션)은 embed에서 비어 있어 선거 사실 미확인. 도구 429로 중단. 학내 언론 사이트 미조사."
+ },
+ {
+  "row": 40,
+  "school": "한국체육대학교",
+  "ig": [
+   {
+    "handle": "knsu_vote",
+    "role": "중선관위",
+    "profile_name": "한국체육대학교 중앙선거관리위원회",
+    "posts": 34,
+    "latest_post_kst": "2022-12-12 12:47",
+    "found_via": "추측 확인"
+   }
+  ],
+  "ig_not_found": [
+   "총학생회(knsu_council, knsu_sc 없음)",
+   "신문사",
+   "방송국",
+   "교지·영자"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "knsu_vote는 2022년 이후 게시 없음(recent 첫 항목 기준)이라 이번 선거 출처로는 낮음."
+ },
+ {
+  "row": 41,
+  "school": "한성대학교",
+  "ig": [
+   {
+    "handle": "hansung_council",
+    "role": "총학생회",
+    "profile_name": "한성대학교 총대의원회 백야",
+    "posts": 66,
+    "latest_post_kst": "2026-11-28 15:08",
+    "found_via": "추측 확인"
+   }
+  ],
+  "ig_not_found": [
+   "중선관위(hansung_vote 없음)",
+   "신문사",
+   "방송국(HBS는 유튜브 언급만 확인, IG 미확인)",
+   "교지·영자"
+  ],
+  "press_sites": [
+   {
+    "name": "한성대신문(hspress 게시판)",
+    "url": "https://hansung.ac.kr/bbs/hspress/2091/29885/artclView.do",
+    "latest_article_date": null,
+    "election_article_urls": []
+   }
+  ],
+  "facts": [
+   {
+    "text": "따라서 우리는 41대 총대의원회 '청월'에 다음과 같이 요구한다:",
+    "date": "2025-05-08",
+    "source": "https://hansung.ac.kr/bbs/hspress/2091/29885/artclView.do"
+   }
+  ],
+  "notes": "한성대는 총대의원회 체제로 보이는 이름(백야)이 프로필에 있음; 선거 사실은 아님. press 페이지의 사이트명은 확인 못 함(K2Web Wizard 표기). 최신 기사일 미확인."
+ },
+ {
+  "row": 42,
+  "school": "한양대학교(서울캠퍼스)",
+  "ig": [],
+  "ig_not_found": [
+   "총학생회",
+   "중선관위",
+   "신문사",
+   "방송국",
+   "교지·영자"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "추측 handle(hanyang_council, hyu_council, hyu_vote, hanyang_vote, hyu_sc, hanyangsc, hyu_chonghak) 없음. hanyang_student, hyusc는 무관 계정. 웹검색에서 2024-04 보궐선거 단독 선본 득표율 32.27 % 미달 기사(myhubs.org)만 보임(2027 선거 아님, 원문 미확인)."
+ },
+ {
+  "row": 43,
+  "school": "홍익대학교(서울캠퍼스)",
+  "ig": [],
+  "ig_not_found": [
+   "총학생회",
+   "중선관위",
+   "신문사",
+   "방송국",
+   "교지·영자"
+  ],
+  "press_sites": [],
+  "facts": [],
+  "notes": "hongik_council(홍대부중 학생회), hongik_studentcouncil(사대부속중 학생회)은 무관해 버림. 그 외 추측 handle 없음."
+ }
+]
