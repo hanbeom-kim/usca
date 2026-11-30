@@ -1,0 +1,254 @@
+[
+ {
+  "row": 4,
+  "school": "건국대학교",
+  "status": "당선",
+  "sheet_note": "단독 청록 제58대 당선 공고(11/27)·투표 11/23~26",
+  "detail": "건대신문(2026-11-12)은 제58대 총학생회 선본 '청록'(정 강석현·부 황수진) 단독 출마, 투표 11/23~25(투표율 50% 미만이면 26일 18시까지 연장)로 보도했다. @student.konkuk은 11/26 개표 연기·개표 잠정 연기 안내, 11/27 '청록' 징계(주의 1회) 공고에 이어 11/27 22:02 '제58대 총학생회 개표 결과 및 당선 공고'를 게시했다. 당선 공고 이미지에는 선본명·득표수·투표율이 없다.",
+  "council_no": "제58대",
+  "slate": "청록(건대신문 기사 기준, 당선 공고 이미지에는 선본명 없음)",
+  "president": "강석현(건대신문 후보 소개 기준)",
+  "vice": "황수진(건대신문 후보 소개 기준)",
+  "candidates": "단독",
+  "vote_period": "2026-11-23~25(연장 시 26일 18시까지)",
+  "result_date": "2026-11-27",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@student.konkuk",
+    "date": "2026-11-27",
+    "url": "https://www.instagram.com/p/DgPva_jvWvA/",
+    "quote": "위 세칙에 의거하여 건국대학교 제58대 총학생회장단의 당선과 개표 결과를 공고합니다."
+   },
+   {
+    "type": "인스타",
+    "where": "@student.konkuk",
+    "date": "2026-11-27",
+    "url": "https://www.instagram.com/p/DgPUomqvLqu/",
+    "quote": "선거운동본부 '청록'에 대한 <주의 1회> 부여의 건"
+   },
+   {
+    "type": "인스타",
+    "where": "@student.konkuk",
+    "date": "2026-11-26",
+    "url": "https://www.instagram.com/p/DgNK8YGthpB/",
+    "quote": "개표 잠정 연기 안내"
+   },
+   {
+    "type": "학내언론",
+    "where": "건대신문",
+    "date": "2026-11-12",
+    "url": "http://popkon.konkuk.ac.kr/news/articleView.html?idxno=23047",
+    "quote": "제58대 총학생회 후보에 선거운동본부(이하 선본) ‘청록’이 단일 출마했다."
+   }
+  ],
+  "confidence": "1차(중선관위·총학 공식 게시물)",
+  "conflict": "@student.konkuk 프로필명은 '제57대 총학생회 모멘텀'(현 총학), 이번 선거는 제58대. 당선 공고에 선본명이 없어 '청록' 당선은 단독 출마 기사와 징계 공고로부터의 연결이며 공고 원문 확인은 아님.",
+  "checked": "@student.konkuk, @konkuk_studentcouncil(글로컬캠퍼스, 대상 아님), 건대신문, ABS"
+ },
+ {
+  "row": 12,
+  "school": "명지대학교(인문캠퍼스)",
+  "status": "당선",
+  "sheet_note": "단독 동행 제54대 당선(35.51 %·찬성 94.91 %)",
+  "detail": "명대신문(2026-11-22)은 인문캠 제54대 총학생회 선거에서 '동행' 선본이 단선 출마해 유권자 7,032명 중 35.51 %(2,497명) 투표, 찬성 94.91 %로 당선됐다고 보도했다. 투표는 11/16~18 예정이었으나 33.33 % 미달로 20일까지 연장됐다. @mju_doyak은 11/21 제53대 중앙선관위 해산 공고를 올렸다.",
+  "council_no": "제54대",
+  "slate": "동행",
+  "president": "박주향",
+  "vice": "허은호",
+  "candidates": "단독",
+  "vote_period": "2026-11-16~20(18일까지 예정, 20일까지 연장)",
+  "result_date": "2026-11-20",
+  "turnout": "35.51 %(2,497명/7,032명)",
+  "approval": "찬성 94.91 %(2,370명), 반대 5.09 %(127명)",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "학내언론",
+    "where": "명대신문",
+    "date": "2026-11-22",
+    "url": "http://news.mju.ac.kr/news/articleView.html?idxno=14317",
+    "quote": "인문캠 제54대 총학생회 선거는 '동행' 선거운동본부(정후보 박주향·국통 23, 부후보 허은호·행정 22, 이하 박 후보)가 단선으로 출마했으며"
+   },
+   {
+    "type": "인스타",
+    "where": "@mju_doyak",
+    "date": "2026-11-21",
+    "url": "https://www.instagram.com/p/DgAfypZPUSH/",
+    "quote": "제14조(해산)"
+   }
+  ],
+  "confidence": "2차(언론)",
+  "conflict": "",
+  "checked": "@mju_doyak(11/21 해산 공고 포함, 나머지 게시물은 선거 무관), 명대신문"
+ },
+ {
+  "row": 20,
+  "school": "서울대학교",
+  "status": "무산",
+  "sheet_note": "3차 무산(10월)·단과대회장 연석회의 체제",
+  "detail": "한경매거진(2026-11-29)은 제65대 총학생회장단 선거를 지난해 10월 정기선거, 올해 2월 재선거, 지난달(10월) 세 번째 선거까지 공고했으나 모두 출마자가 없었고, 등록 기한을 10/11에서 10/18로 늘려도 결과가 같았다고 보도했다. 대학신문(2026-11-29)도 선거가 세 차례 무산돼 연석회의가 학생사회를 이끌었다고 적었다. 11월 선거 정보는 찾지 못했다.",
+  "council_no": "제65대",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "2026-10-18경(등록 마감)",
+  "turnout": "",
+  "approval": "",
+  "next_step": "2026 총학 단과대학생회장연석회의 체제 지속, 이후 일정 미확인",
+  "sources": [
+   {
+    "type": "뉴스",
+    "where": "한경 잡앤조이",
+    "date": "2026-11-29",
+    "url": "https://magazine.hankyung.com/job-joy/article/202611297483d",
+    "quote": "지난달 세 번째 선거에서도 예비후보 등록 마감일까지 출마자가 없었다."
+   },
+   {
+    "type": "학내언론",
+    "where": "대학신문",
+    "date": "2026-11-29",
+    "url": "https://www.snunews.com/news/articleView.html?idxno=35853",
+    "quote": "총학생회(총학) 선거가 세 차례 무산돼 2026 총학 단과대학생회장연석회의가 학생사회를 이끌었고"
+   }
+  ],
+  "confidence": "2차(언론)",
+  "conflict": "3차 선거가 2027년 활동분인지 기수 표기는 제65대로만 확인(65대는 2025-10 정기선거부터 이어진 같은 기수). 인스타 계정 확인 못 함.",
+  "checked": "네이버 검색 2회, 한경 잡앤조이, 대학신문(snunews.com)"
+ },
+ {
+  "row": 28,
+  "school": "숙명여자대학교",
+  "status": "확인 불가",
+  "sheet_note": "총학 선거 정보 없음(단과대 4곳 당선·10곳 무산)",
+  "detail": "숙대신보(2026-11-30)는 2027학년도 단과대 학생회장단 선거에서 4곳 당선, 10개 단위 무산을 보도했으나 총학생회 선거 기사는 아니다. 총학 선거 기사·인스타 계정은 찾지 못했다. 한경 잡앤조이(2026-11-29)는 10/2 조사 기준 숙명여대 총학생회장이 공석이라고 적었다.",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "단과대 무산 단위는 2027년 1학기 보궐선거, 무산 시 비대위(숙대신보)",
+  "sources": [
+   {
+    "type": "학내언론",
+    "where": "숙대신보",
+    "date": "2026-11-30",
+    "url": "https://m.news.sookmyung.ac.kr/news/articleView.html?idxno=13262",
+    "quote": "2027학년도 본교 단과대 학생회장단 선거에서 ▶법대 ▶약대 ▶음대 ▶이과대 4곳의 단일 선거본부"
+   },
+   {
+    "type": "뉴스",
+    "where": "한경 잡앤조이",
+    "date": "2026-11-29",
+    "url": "https://magazine.hankyung.com/job-joy/article/202611297483d",
+    "quote": "서울대·연세대·고려대·한양대·동국대·국민대·숙명여대 등 7곳에서 총학생회장이 공석이었다."
+   }
+  ],
+  "confidence": "없음",
+  "conflict": "",
+  "checked": "네이버 검색 3회, 숙대신보 기사 1건"
+ },
+ {
+  "row": 36,
+  "school": "한국방송통신대학교",
+  "status": "확인 불가",
+  "sheet_note": "전체 총학 정보 없음·지역 총학만(충북 12/18~21 투표)",
+  "detail": "학교 지역대학 공지 게시판에서 2027년도 지역 총학 선거 공고만 확인됐다(강원 제45대 당선확정공고 2026-11-11, 충북 제47대 선거 공고 11-19·재공고 11-27, 경기·제주 제45대 선거 공고). 학교 전체 단위 총학 선거 정보는 찾지 못했다. 충북 재공고 기준 입후보 등록 12/4까지, 투표 12/18~21.",
+  "council_no": "(지역) 충북 제47대·강원 제45대·경기 제45대·제주 제45대",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "충북 2026-12-18~21",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "충북 재공고(후보 미확정)",
+  "sources": [
+   {
+    "type": "학교공지",
+    "where": "방송대 충북총학생회",
+    "date": "2026-11-27",
+    "url": "https://www.knou.ac.kr/bbs/regional/2359/823581/artclView.do",
+    "quote": "제 47 대 충북총학생회장 선거일정을 다음과 같이 재공고 합니다 ."
+   },
+   {
+    "type": "학교공지",
+    "where": "방송대 강원총학생회",
+    "date": "2026-11-11",
+    "url": "https://ece.knou.ac.kr/bbs/regional/2359/821986/artclView.do",
+    "quote": "2027년도 제45대 총학생회장의 당선결과를 다음과 같이 공고합니다."
+   }
+  ],
+  "confidence": "없음",
+  "conflict": "",
+  "checked": "방송대 지역대학 공지 게시판(충북·강원), 네이버 검색 1회"
+ },
+ {
+  "row": 44,
+  "school": "동양미래대학교(전문대)",
+  "status": "당선",
+  "sheet_note": "단독 기호1 박수호·박세은 당선(92.47 %)",
+  "detail": "동양미래대 선관위 공고(2026-11-16 작성, 11-17 수정)에 따르면 2027년 학생임원 선거를 11/11~13에 치러 투표율 45.10 %(1,156/2,563), 총학생회장 박수호(컴퓨터소프트웨어공학과)·부회장 박세은(빅데이터경영과) 기호 1번이 찬성 1,069명(92.47 %)으로 당선됐다.",
+  "council_no": "",
+  "slate": "기호 1번",
+  "president": "박수호",
+  "vice": "박세은",
+  "candidates": "단독",
+  "vote_period": "2026-11-11~13",
+  "result_date": "2026-11-16",
+  "turnout": "45.10 %(1,156명/2,563명)",
+  "approval": "92.47 %(1,069명)",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "학교공지",
+    "where": "동양미래대 선관위",
+    "date": "2026-11-16",
+    "url": "https://www.dongyang.ac.kr/dmu/4904/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGZG11JTJGNjc3JTJGMjUyMTM1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+    "quote": "2027 년 학생임원 ( 총학생회장 , 총학생부회장 , 학과대표 ) 선거 결과 공고"
+   }
+  ],
+  "confidence": "1차(중선관위·총학 공식 게시물)",
+  "conflict": "",
+  "checked": "학교 공지, @dmu_hanultari(선거 게시물 없음)"
+ },
+ {
+  "row": 52,
+  "school": "한양여자대학교(전문대)",
+  "status": "당선",
+  "sheet_note": "제51대 '여울' 당선(찬성 50.33 %, 11/19 개표)",
+  "detail": "@hywu_ieum(제50대 이음 총학)은 2026-11-20 '차기 제51대 총학생회장단 선거 개표 결과 안내'를 올렸다. 11/19 개표 결과 총 투표 604표, 찬성 304표(50.33 %), 반대 299표(49.5 %)로 '여울' 총학생회가 최종 당선됐다.",
+  "council_no": "제51대",
+  "slate": "여울",
+  "president": "박예슬",
+  "vice": "이루신",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "2026-11-19",
+  "turnout": "",
+  "approval": "찬성 304표(50.33 %), 반대 299표(49.5 %), 총 604표",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@hywu_ieum",
+    "date": "2026-11-20",
+    "url": "https://www.instagram.com/p/Df8jJO_MPTW/",
+    "quote": "투표자의 과반수 이상 찬성으로 ‘여울’ 총학생회가 최종 당선 되었습니다."
+   }
+  ],
+  "confidence": "1차(중선관위·총학 공식 게시물)",
+  "conflict": "이미지의 찬성 304+반대 299=603표로 총 604표와 1표 차이.",
+  "checked": "@hywu_ieum"
+ }
+]

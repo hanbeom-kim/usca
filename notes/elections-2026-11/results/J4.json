@@ -1,0 +1,196 @@
+[
+ {
+  "row": 5,
+  "school": "경희대학교(서울캠퍼스)",
+  "status": "확인 불가",
+  "sheet_note": "2026-11 선거 정보 확인 불가",
+  "detail": "자료집에 확인된 총학 계정이 없고 네이버 뉴스·웹문서에도 경희대 서울캠퍼스 2027학년도 총학 선거 기사가 없다. 대학주보(khugnews.co.kr)는 403·404로 본문을 열지 못했고, naver_q·웹검색 추가 조회에서도 해당 선거 기사를 찾지 못했다.",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [],
+  "confidence": "없음",
+  "conflict": "",
+  "checked": "자료집, naver_q(경희대 총학생회 선거 2027·후보 선본), 웹검색, khugnews.co.kr(403)"
+ },
+ {
+  "row": 13,
+  "school": "삼육대학교",
+  "status": "확인 불가",
+  "sheet_note": "제66대 비대위 체제·67대 선거 정보 없음",
+  "detail": "@syu_66th('제66대 총학생회 비상대책위원회 청명')의 2026-11 게시물 6개 중 선거 낱말이 있는 것은 2026-11-29 '기말고사 24시간 개방' 안내뿐이고 이번 선거 공지는 없다. 네이버·웹검색에서도 삼육대 2027년도 총학 선거 기사·공고를 찾지 못했다. 현 총학은 비대위 체제다.",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@syu_66th",
+    "date": "2026-11-29",
+    "url": "https://www.instagram.com/p/DgUSbGdx-cZ/",
+    "quote": "삼육대학교 제66대 비상대책위원회 청명"
+   }
+  ],
+  "confidence": "없음",
+  "conflict": "",
+  "checked": "@syu_66th, @syu.doldan, naver_q 2회, 웹검색, syu.ac.kr 검색결과"
+ },
+ {
+  "row": 21,
+  "school": "서울시립대학교",
+  "status": "당선",
+  "sheet_note": "경선 찬란 당선(66.4 %)·투표 11/9~12",
+  "detail": "서울시립대신문(2026-11-16)은 2027학년도 정기선거가 11월 9~12일 진행됐고 2파전 경선(기호 1 연화, 기호 2 찬란)으로 치른 제63대 총학 선거에서 '찬란'이 유효투표 약 66.4 %로 당선됐다고 보도했다. 최종 투표율 24.56 %(유권자 8,220명 중 2,019명). @uos_vote는 11-10 '2027 학생자치기구선거 투표율 2일차 17:00 총학생회 17.78 %'를 게시했다.",
+  "council_no": "제63대",
+  "slate": "찬란",
+  "president": "오승민(국관 24)",
+  "vice": "송우진(철학 24)",
+  "candidates": "기호 1 연화(김은우·최호정), 기호 2 찬란(오승민·송우진)",
+  "vote_period": "2026-11-09~12",
+  "result_date": "2026-11-12",
+  "turnout": "24.56 %(2,019/8,220)",
+  "approval": "찬란 1,341표(66.4 %), 연화 562표(27.8 %), 기권 116표(5.7 %)",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "학내언론",
+    "where": "서울시립대신문",
+    "date": "2026-11-16",
+    "url": "http://press.uos.ac.kr/news/articleView.html?idxno=14835",
+    "quote": "기호 2번 ‘찬란’이 유효투표의 약 66.4%를 얻어 승리를 거뒀으며"
+   },
+   {
+    "type": "학내언론",
+    "where": "서울시립대신문",
+    "date": "2026-11-03",
+    "url": "http://press.uos.ac.kr/news/articleView.html?idxno=14821",
+    "quote": "기호 1번 ‘연화’와 기호 2번 ‘찬란’ 두 선본이 출마해 정면 대결을 펼친다."
+   },
+   {
+    "type": "인스타",
+    "where": "@uos_vote",
+    "date": "2026-11-10",
+    "url": "https://www.instagram.com/p/Dfjb_aChqFX/",
+    "quote": "2027학년도 학생자치기구선거 투표율 2일차 17:00 총학생회 17.78 %"
+   }
+  ],
+  "confidence": "2차(언론)",
+  "conflict": "",
+  "checked": "@uos_vote, @uos_dawn_62, 서울시립대신문 기사 2건 원문"
+ },
+ {
+  "row": 29,
+  "school": "숭실대학교",
+  "status": "당선",
+  "sheet_note": "단선 SSUTAY 당선(84.17 %)·제67대",
+  "detail": "숭대시보(ssunews.net, 2026-11-23)는 11월 19일 개표가 완료됐고 단선으로 치른 총학 선거에서 'SSUTAY'가 제67대 총학에 당선됐다고 보도했다. 당선 선본은 12월 22일부터 임기를 시작한다. 숭실대 총동문회 게시판(2026-11-13)에도 단독 출마 인터뷰가 있다.",
+  "council_no": "제67대",
+  "slate": "SSUTAY(함께 이어갈 숭실의 곁에, SSUTAY)",
+  "president": "안초희(법학·24)",
+  "vice": "강대욱(정치외교·23), 박서연(글로벌미디어·25)",
+  "candidates": "단독",
+  "vote_period": "~2026-11-19 개표 완료(투표 기간 미확인)",
+  "result_date": "2026-11-19",
+  "turnout": "",
+  "approval": "6,450표 중 찬성 5,429표, 득표율 84.17 %",
+  "next_step": "2026-12-22 임기 시작(제66대 박충만 회장 후임)",
+  "sources": [
+   {
+    "type": "학내언론",
+    "where": "숭대시보",
+    "date": "2026-11-23",
+    "url": "http://www.ssunews.net/news/articleView.html?idxno=12297",
+    "quote": "‘SSUTAY’가 당선됐다. 안초희(법학·24) 정후보와 강대욱(정치외교·23), 박서연(글로벌미디어·25) 부후보는"
+   },
+   {
+    "type": "학교공지",
+    "where": "숭실대 총동문회 게시판",
+    "date": "2026-11-13",
+    "url": "https://alumnus.ssu.ac.kr/cmnt/45472/boardInfo.do?bidx=1027865",
+    "quote": "이번 선거에는 ‘함께 이어갈 숭실의 곁에, SSUTAY’ 선거운동본부(이하 선본)가 단독 출마했다."
+   }
+  ],
+  "confidence": "2차(언론)",
+  "conflict": "",
+  "checked": "숭대시보 기사 원문, 총동문회 게시 원문, naver_q"
+ },
+ {
+  "row": 37,
+  "school": "한국성서대학교",
+  "status": "당선",
+  "sheet_note": "단독 황다애·안은서 당선(96.60 %)·제43대",
+  "detail": "@wish42_가 2026-11-26 '제43대 선거관리위원회 안내문'(개표 결과)을 게시했다. 단일 후보 총학생회 회장 황다애(성서학과 3)·부회장 안은서(영유아보육학과 2)가 득표율 96.60 %로 당선, 유권자 861명 중 501명 투표(58.18 %), 찬성 484·반대 8·무효 9. 11-17 게시물은 후보자 공청회 2026-11-24 공고.",
+  "council_no": "제43대",
+  "slate": "",
+  "president": "황다애",
+  "vice": "안은서",
+  "candidates": "단독",
+  "vote_period": "",
+  "result_date": "2026-11-26",
+  "turnout": "58.18 %(501/861)",
+  "approval": "찬성 484명(96.60 %), 반대 8명, 무효 9명",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@wish42_",
+    "date": "2026-11-26",
+    "url": "https://www.instagram.com/p/DgL-s8SybXh/",
+    "quote": "총학생회 회 장 황다애 성서학과 3 / 96.60% 당선"
+   },
+   {
+    "type": "인스타",
+    "where": "@wish42_",
+    "date": "2026-11-17",
+    "url": "https://www.instagram.com/p/Df1o6zfSMOm/",
+    "quote": "제43대 한국성서대학교 선거관리위원회 총학생회 후보자 공정회"
+   }
+  ],
+  "confidence": "1차(중선관위·총학 공식 게시물)",
+  "conflict": "OCR은 유권자 '8619'였으나 이미지 원본은 861명(501/861=58.18 %)이다. 투표 기간은 이미지에 없음.",
+  "checked": "@wish42_ 게시물 이미지 직접 확인"
+ },
+ {
+  "row": 45,
+  "school": "명지전문대학",
+  "status": "확인 불가",
+  "sheet_note": "2026-11 선거 정보 확인 불가·명지대 통합 추진",
+  "detail": "확인된 총학 계정이 없고 네이버 뉴스·웹문서에서 명지전문대 2027년도 총학 선거 기사를 찾지 못했다. 통합: 명지대 통합 홈페이지에 '통합추진위원회 현황(2025.04.01.일자)'(위원에 명지전문대 총학생회장·부회장 포함)과 '통합 학사구조, 행정조직 최종(안)' 공지가 있고, 통합 완료 여부는 확인하지 못했다.",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "학교공지",
+    "where": "명지대 통합추진위원회 현황",
+    "date": "2025-04-01",
+    "url": "https://www.mju.ac.kr/mj/8610/subview.do",
+    "quote": "명지대학교 및 명지전문대학 통합추진위원회 현황(2025.04.01.일자)"
+   }
+  ],
+  "confidence": "없음",
+  "conflict": "",
+  "checked": "naver_q 3회, 웹검색, mju.ac.kr 통합 페이지"
+ }
+]

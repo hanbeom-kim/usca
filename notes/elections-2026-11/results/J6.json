@@ -1,0 +1,195 @@
+[
+ {
+  "row": 7,
+  "school": "광운대학교",
+  "status": "무산",
+  "sheet_note": "단독 ECHO 무산(투표율 36.1 %)·3월 재선거",
+  "detail": "중앙선거관리위원회가 2026-11-20 '2027학년도 제54대 총학생회 선거 선거 무산 공고'를 @kwu_studentcouncil에 게시했다. 단독 선본 ECHO(선예진·엄태성)가 투표율 미달(2,782/7,693, 36.1 %)로 무산됐다. 11-24 선거 종료·중선관위 해산 공고가 게시됐다.",
+  "council_no": "제54대",
+  "slate": "ECHO",
+  "president": "",
+  "vice": "",
+  "candidates": "ECHO 단독(총학생회장 후보 선예진 국제통상학부 24, 부총학생회장 후보 엄태성 전자통신공학과 22; 당선자 아님)",
+  "vote_period": "",
+  "result_date": "2026-11-20",
+  "turnout": "36.1 % (2,782/7,693)",
+  "approval": "",
+  "next_step": "중앙선거시행세칙 제90조②: 이듬해 3월 재선거 실시",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@kwu_studentcouncil",
+    "date": "2026-11-20",
+    "url": "https://www.instagram.com/p/Df9S_dwhLhl/",
+    "quote": "2027학년도 제54대 총학생회 선거가 투표율 미달로 인해서 무산되었음을 공고합니다."
+   },
+   {
+    "type": "인스타",
+    "where": "@kwu_studentcouncil",
+    "date": "2026-11-24",
+    "url": "https://www.instagram.com/p/DgFtP7OBcBx/",
+    "quote": "2027학년도 제54대 총학생회 선거 종료와 중앙선거관리위원회의 해산을 공고합니다."
+   }
+  ],
+  "confidence": "1차(중선관위·총학 공식 게시물)",
+  "conflict": "",
+  "checked": "@kwu_studentcouncil, @kw_vote(2022년 이후 게시 없음), @kw_club_union, 이미지 직접 확인"
+ },
+ {
+  "row": 15,
+  "school": "서강대학교",
+  "status": "당선",
+  "sheet_note": "단독 '새벽' 당선(진효준·강은비)",
+  "detail": "서강학보 2026-11-30 기사 '새벽, 무사히 아침 열 수 있을까'가 제54대 총학생회 '새벽'의 진효준(사회 24) 정후보·강은비(경제 25) 부후보 인터뷰를 싣고 '당선 소감'을 묻는다. 선거 기간 중 '선본 새벽 단독 출마' 기사(idxno=1410) 제목이 있으나 본문은 403으로 열리지 않았다. 득표율·투표 기간은 확인하지 못했다.",
+  "council_no": "제54대",
+  "slate": "새벽",
+  "president": "진효준",
+  "vice": "강은비",
+  "candidates": "단독(기사 제목 기준)",
+  "vote_period": "",
+  "result_date": "2026-11-30 이전",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "학내언론",
+    "where": "서강학보",
+    "date": "2026-11-30",
+    "url": "https://sghakbo.sogang.ac.kr/news/articleView.html?idxno=1459",
+    "quote": "당선 소감은? 진 : 소중한 한 표를 행사해 준 학우분들에게 감사하다."
+   },
+   {
+    "type": "학내언론",
+    "where": "서강학보(제목만, 본문 403)",
+    "date": "",
+    "url": "https://sghakbo.sogang.ac.kr/news/articleView.html?idxno=1410",
+    "quote": "선본 ‘새벽’ 단독 출마 … 2027 청년서강 이끌 대표 될까"
+   }
+  ],
+  "confidence": "2차(언론)",
+  "conflict": "",
+  "checked": "@sogang_sail(11월 게시물에 선거 글 없음), @sogang_press, 서강학보, naver_q"
+ },
+ {
+  "row": 23,
+  "school": "서울한영대학교",
+  "status": "확인 불가",
+  "sheet_note": "2026-11 선거 정보 없음",
+  "detail": "자료집에 총학 계정이 확인되지 않았고 네이버 11월 기사·웹문서가 없다. naver_q 추가 검색에서도 결과가 없었다.",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [],
+  "confidence": "없음",
+  "conflict": "",
+  "checked": "자료집, naver_q '서울한영대 총학생회 선거'"
+ },
+ {
+  "row": 31,
+  "school": "이화여자대학교",
+  "status": "당선",
+  "sheet_note": "단독 E-ffect 당선(찬성 97.2 %)",
+  "detail": "이대학보가 2026-11-26 '[속보] 이펙트, 찬성 득표율 97.2%로 제59대 총학생회 당선'을 게시했고 11-29 정리 기사에서 투표율 54.7 %로 수정 표기했다. 투표는 11-24~25 이틀간이며 연장 투표 없이 개표 요건을 충족했다. 선본 등록 기사(11-15)는 정수연 정후보·황지수 부후보 단독 출마로 적었다.",
+  "council_no": "제59대",
+  "slate": "E-ffect(이펙트)",
+  "president": "정수연",
+  "vice": "황지수",
+  "candidates": "단독",
+  "vote_period": "2026-11-24~25",
+  "result_date": "2026-11-26",
+  "turnout": "54.7 % (8,153/14,893; 11-26 속보는 54.6 %)",
+  "approval": "97.2 % (찬성 7,921·반대 120·무효 112)",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "학내언론",
+    "where": "이대학보",
+    "date": "2026-11-29",
+    "url": "https://inews.ewha.ac.kr/news/articleView.html?idxno=75977",
+    "quote": "‘이펙트’(E-ffect)가 제59대 총학생회로 당선됐다. 찬성표는 97.2%에 달했다."
+   },
+   {
+    "type": "학내언론",
+    "where": "이대학보",
+    "date": "2026-11-26",
+    "url": "https://inews.ewha.ac.kr/news/articleView.html?idxno=75945",
+    "quote": "선거는 24일~25일 이틀간 오전9시부터 오후7시까지 단과대학별 기표소에서 진행됐다."
+   },
+   {
+    "type": "학내언론",
+    "where": "이대학보",
+    "date": "2026-11-15",
+    "url": "https://inews.ewha.ac.kr/news/articleView.html?idxno=75878",
+    "quote": "제59대 총학생회 선거운동본부로 ‘이펙트’가 단독 출마했다."
+   }
+  ],
+  "confidence": "2차(언론)",
+  "conflict": "투표율 54.6 %(11-26 속보) vs 54.7 %(11-29 기사). 같은 매체, 후자가 나중 판.",
+  "checked": "이대학보 기사 3건 원문, 자료집(@ewhaweekly 11-30 게시물 OCR)"
+ },
+ {
+  "row": 39,
+  "school": "한국외국어대학교",
+  "status": "확인 불가",
+  "sheet_note": "서울캠 총학 선거 정보 없음(단대 선거만)",
+  "detail": "서울캠퍼스 중선관위 @hufs_vote(제61대)의 11-26~11-30 게시물은 사범대·서양어대학·동아리연합회 선관위 결정문과 회의록이고 총학생회 선거 일정·후보·결과는 없다. @hufsstudent(제60대 '선명') 11월 게시물에도 선거 공지가 없다. 서양어대학 투표율 오기재 결정문(11-28) 등으로 단과대 선거는 진행·종료된 것으로 확인되나 총학 선거는 못 찾았다.",
+  "council_no": "제61대(중선관위 기수; 총학은 현 제60대 '선명')",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@hufs_vote",
+    "date": "2026-11-28",
+    "url": "https://www.instagram.com/p/DgRilfBu_Ii/",
+    "quote": "[261128-01] 서양어대학 선거관리위원회 투표율 오기재에 따른 사과문 작성 권고의 건"
+   },
+   {
+    "type": "인스타",
+    "where": "@hufs_vote",
+    "date": "2026-11-30",
+    "url": "https://www.instagram.com/p/DgWGx9yzG2d/",
+    "quote": "[261130-01] 동아리연합회 선거관리위원회에 대한 중앙선거관리위원회 권고사항 이행 요구의 건"
+   }
+  ],
+  "confidence": "없음",
+  "conflict": "",
+  "checked": "@hufs_vote 6개 게시물, @hufsstudent, naver_q 3회"
+ },
+ {
+  "row": 47,
+  "school": "삼육보건대학교(전문대)",
+  "status": "확인 불가",
+  "sheet_note": "2026-11 선거 정보 없음",
+  "detail": "자료집에 확인된 계정이 없고 네이버 11월 결과는 국회의원 인터뷰의 지역구 언급뿐이다. naver_q 추가 검색에서도 선거 기사가 없었다.",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [],
+  "confidence": "없음",
+  "conflict": "",
+  "checked": "자료집, naver_q '삼육보건대 총학생회 선거'"
+ }
+]

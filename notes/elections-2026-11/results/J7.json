@@ -1,0 +1,210 @@
+[
+ {
+  "row": 8,
+  "school": "국민대학교",
+  "status": "무산",
+  "sheet_note": "제59대 무산(투표율 49.479 %)·비대위 유지",
+  "detail": "제59대 중선관위가 2026-11-19 '선거 무산 공고'를 게시함. 투표 기간 연장(11-18 17:00~11-19 16:00)에도 최종 투표율 49.479 %로 50 %에 미달해 개표 미실시, 중선관위 해산, 총학 비대위 체제 유지.",
+  "council_no": "제59대",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "2026-11-17~19(연장 포함)",
+  "result_date": "2026-11-19",
+  "turnout": "49.479 %",
+  "approval": "",
+  "next_step": "총학생회 비상대책위원회 체제 유지(재선거 일정 미확인)",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@kmu_vote",
+    "date": "2026-11-19",
+    "url": "https://www.instagram.com/p/Df6pPJChYrV/",
+    "quote": "최종 투표율이 50%에 미달하였습니다"
+   },
+   {
+    "type": "인스타",
+    "where": "@kmu_vote",
+    "date": "2026-11-18",
+    "url": "https://www.instagram.com/p/Df4FciXh6cE/",
+    "quote": "본투표 기간 최종 투표율은 43.216% (OCR)"
+   }
+  ],
+  "confidence": "1차(중선관위·총학 공식 게시물)",
+  "conflict": "",
+  "checked": "@kmu_vote, @student.kookmin"
+ },
+ {
+  "row": 16,
+  "school": "서경대학교",
+  "status": "개표 대기",
+  "sheet_note": "제55대 3차 연장 후 개표 11/30 18:15 공고·결과 미확인",
+  "detail": "@sku_54th_core에 제55대 중선관위 '2027 서경대학교 학생회 선거' 게시물이 있음. 11-27 '개표 미성사 단위', 11-28 '3차 연장 투표 실시'·'2차 연장 개표 미성사 단위', 11-29 '최종 투표율'과 '개표 공고(2026-11-30 18:15, 청운관 701호)'가 게시됨. 개표 결과·당선 공고는 자료집에 없음.",
+  "council_no": "제55대",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "3차 연장 포함, 종료일 미확인",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "개표 공고 2026-11-30 18:15",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@sku_54th_core",
+    "date": "2026-11-29",
+    "url": "https://www.instagram.com/p/DgUiR9OPzZb/",
+    "quote": "제55대 서경대학교 총학생회 선거 개표 공고 2026년 11월 30일 (월) 18시 15분"
+   },
+   {
+    "type": "인스타",
+    "where": "@sku_54th_core",
+    "date": "2026-11-28",
+    "url": "https://www.instagram.com/p/DgRq7c3vDmT/",
+    "quote": "3차연장투표 실시 (OCR)"
+   },
+   {
+    "type": "인스타",
+    "where": "@sku_54th_core",
+    "date": "2026-11-28",
+    "url": "https://www.instagram.com/p/DgR10IJPhBc/",
+    "quote": "2차 연장 개표 미성사 단위"
+   }
+  ],
+  "confidence": "1차(중선관위·총학 공식 게시물)",
+  "conflict": "게시 계정이 총학 계정(표시명 서경대학교 총학생회, 핸들 54th)이며 선본·후보 정보는 없음. 캐러셀 2번째 이후 장은 보지 못함.",
+  "checked": "@sku_54th_core, 네이버 1회"
+ },
+ {
+  "row": 24,
+  "school": "성공회대학교",
+  "status": "무산",
+  "sheet_note": "제42대 무산 공고(11/27)·비대위 전환 예상",
+  "detail": "@skhu_41이 2026-11-27 19:53 제42대 중선관위 '무산 공고'를 게시함(이미지에 사유 문구 없음). 같은 날 18:00 4일차 중간집계 44 %, 개표까지 133표 부족, 11-26 연장 투표 합의 게시. 11-26 게시문에 50 % 미달 시 무산·총학이 비대위로 전환된다고 적힘.",
+  "council_no": "제42대",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "2026-11-23~27 추정(4일차 11-27 확인, 시작일 미확인)",
+  "result_date": "2026-11-27",
+  "turnout": "4일차 18:00 중간집계 44 %",
+  "approval": "",
+  "next_step": "총학생회 비상대책위원회 전환(11-26 게시문 기준, 무산 공고 후 공식 안내는 미확인)",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@skhu_41",
+    "date": "2026-11-27",
+    "url": "https://www.instagram.com/p/DgPgrMzSmGR/",
+    "quote": "성공회대학교 제42대 총학생회 정·부학생회장 선거 무산 공고"
+   },
+   {
+    "type": "인스타",
+    "where": "@skhu_41",
+    "date": "2026-11-27",
+    "url": "https://www.instagram.com/p/DgPT4qXyuB-/",
+    "quote": "개표까지 133표! 4일차 중간집계 18:00 44%"
+   },
+   {
+    "type": "인스타",
+    "where": "@skhu_41",
+    "date": "2026-11-26",
+    "url": "https://www.instagram.com/p/DgL16mJy0Nq/",
+    "quote": "50% 넘지 못한다면, 개표조차 하지 못한채로 선거는 무산되고 (OCR)"
+   }
+  ],
+  "confidence": "1차(중선관위·총학 공식 게시물)",
+  "conflict": "",
+  "checked": "@skhu_41, 네이버 1회"
+ },
+ {
+  "row": 32,
+  "school": "장로회신학대학교",
+  "status": "확인 불가",
+  "sheet_note": "2026-11 선거 게시물·기사 없음(제44대 온정 사업보고만)",
+  "detail": "@puts_onjeong(제44대 총학 온정)의 11월 게시물은 사업보고뿐이며 선거 낱말이 없음. 네이버 기사에도 이번 선거 정보 없음.",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@puts_onjeong",
+    "date": "2026-11-29",
+    "url": "https://www.instagram.com/p/DgU4qiAz7PV/",
+    "quote": "제44대 총학생회 온정 사업보고 (OCR)"
+   }
+  ],
+  "confidence": "없음",
+  "conflict": "",
+  "checked": "@puts_onjeong, 네이버 1회"
+ },
+ {
+  "row": 40,
+  "school": "한국체육대학교",
+  "status": "당선",
+  "sheet_note": "단독 이룸 당선(찬성 93.19 %)·제49대",
+  "detail": "KNSU 미디어가 2026-11-24 제6대 중선관위 당선 공고를 인용해 제49대 총학생회장단 '이룸' 당선을 보도함. 11-17~18 온라인 단독 출마, 투표율 53.45 %(1,248/2,335), 찬성 1,163표(93.19 %). 임기 2027-01-01~12-31.",
+  "council_no": "제49대",
+  "slate": "이룸",
+  "president": "김상민(스포츠산업 22)",
+  "vice": "김민석(체육 24)",
+  "candidates": "단독",
+  "vote_period": "2026-11-17~18",
+  "result_date": "2026-11-24 이전(당선 공고)",
+  "turnout": "53.45 %",
+  "approval": "93.19 %",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "학내언론",
+    "where": "KNSU 미디어",
+    "date": "2026-11-24",
+    "url": "https://news.knsu.ac.kr/news/articleView.html?idxno=2479",
+    "quote": "단독 출마해 찬성률 93.19%로 당선됐다"
+   },
+   {
+    "type": "인스타",
+    "where": "@knsu_stu",
+    "date": "2026-11-23",
+    "url": "https://www.instagram.com/p/DgE9I8EyjTV/",
+    "quote": "제49대 총학생회 집행부 단원 모집공고 (OCR)"
+   }
+  ],
+  "confidence": "2차(언론)",
+  "conflict": "",
+  "checked": "KNSU 미디어 기사 2479, @knsu_vote(2022 이후 게시 없음), @knsu_stu"
+ },
+ {
+  "row": 48,
+  "school": "서울여자간호대학교(전문대)",
+  "status": "확인 불가",
+  "sheet_note": "2026-11 선거 정보 확인 불가",
+  "detail": "자료집에 확인된 학생회 계정·학내 언론이 없고 네이버 결과에도 해당 학교 기사가 없음.",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [],
+  "confidence": "없음",
+  "conflict": "",
+  "checked": "자료집만"
+ }
+]

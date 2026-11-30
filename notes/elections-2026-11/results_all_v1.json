@@ -1,0 +1,1701 @@
+{
+ "2": {
+  "row": 2,
+  "school": "감리교신학대학교",
+  "status": "확인 불가",
+  "sheet_note": "2026-11 선거 정보 없음(확인 불가)",
+  "detail": "2026-11 네이버 뉴스·웹문서에서 감신대 총학 선거 공고·결과를 찾지 못함. 인스타 계정 미확인. 10-29 채플 기사에 현 총학생회장 이주형 학우 언급만 있음(현 총학 맥락).",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "학교공지",
+    "where": "mtu.ac.kr",
+    "date": "2026-10-29",
+    "url": "https://www.mtu.ac.kr/mtu/board/view.do?mexpand=1&mId=147&brdIdx=717",
+    "quote": "총학생회 회장 이주형 학우의 기도가 이어졌다"
+   }
+  ],
+  "confidence": "없음",
+  "conflict": "",
+  "checked": "네이버 검색 3회, mtu.ac.kr 채플 기사 요약, 인스타 계정 없음"
+ },
+ "3": {
+  "row": 3,
+  "school": "강서대학교",
+  "status": "확인 불가",
+  "sheet_note": "이번 선거 정보 없음(현 37대 담온)",
+  "detail": "@gangseodamon 2026-11 게시물(11-02 일정표, 11-24 기말고사 응원물품 등)에 선거 공고·후보 게시물이 없다. 네이버 추가 검색 결과도 없다.",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [],
+  "confidence": "없음",
+  "conflict": "",
+  "checked": "@gangseodamon(11-02~11-24 게시물, 11-24 이미지 직접 확인), 네이버 '강서대 총학생회 선거 2027'"
+ },
+ "4": {
+  "row": 4,
+  "school": "건국대학교",
+  "status": "당선",
+  "sheet_note": "단독 청록 제58대 당선 공고(11/27)·투표 11/23~26",
+  "detail": "건대신문(2026-11-12)은 제58대 총학생회 선본 '청록'(정 강석현·부 황수진) 단독 출마, 투표 11/23~25(투표율 50% 미만이면 26일 18시까지 연장)로 보도했다. @student.konkuk은 11/26 개표 연기·개표 잠정 연기 안내, 11/27 '청록' 징계(주의 1회) 공고에 이어 11/27 22:02 '제58대 총학생회 개표 결과 및 당선 공고'를 게시했다. 당선 공고 이미지에는 선본명·득표수·투표율이 없다.",
+  "council_no": "제58대",
+  "slate": "청록(건대신문 기사 기준, 당선 공고 이미지에는 선본명 없음)",
+  "president": "강석현(건대신문 후보 소개 기준)",
+  "vice": "황수진(건대신문 후보 소개 기준)",
+  "candidates": "단독",
+  "vote_period": "2026-11-23~25(연장 시 26일 18시까지)",
+  "result_date": "2026-11-27",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@student.konkuk",
+    "date": "2026-11-27",
+    "url": "https://www.instagram.com/p/DgPva_jvWvA/",
+    "quote": "위 세칙에 의거하여 건국대학교 제58대 총학생회장단의 당선과 개표 결과를 공고합니다."
+   },
+   {
+    "type": "인스타",
+    "where": "@student.konkuk",
+    "date": "2026-11-27",
+    "url": "https://www.instagram.com/p/DgPUomqvLqu/",
+    "quote": "선거운동본부 '청록'에 대한 <주의 1회> 부여의 건"
+   },
+   {
+    "type": "인스타",
+    "where": "@student.konkuk",
+    "date": "2026-11-26",
+    "url": "https://www.instagram.com/p/DgNK8YGthpB/",
+    "quote": "개표 잠정 연기 안내"
+   },
+   {
+    "type": "학내언론",
+    "where": "건대신문",
+    "date": "2026-11-12",
+    "url": "http://popkon.konkuk.ac.kr/news/articleView.html?idxno=23047",
+    "quote": "제58대 총학생회 후보에 선거운동본부(이하 선본) ‘청록’이 단일 출마했다."
+   }
+  ],
+  "confidence": "1차(중선관위·총학 공식 게시물)",
+  "conflict": "@student.konkuk 프로필명은 '제57대 총학생회 모멘텀'(현 총학), 이번 선거는 제58대. 당선 공고에 선본명이 없어 '청록' 당선은 단독 출마 기사와 징계 공고로부터의 연결이며 공고 원문 확인은 아님.",
+  "checked": "@student.konkuk, @konkuk_studentcouncil(글로컬캠퍼스, 대상 아님), 건대신문, ABS"
+ },
+ "5": {
+  "row": 5,
+  "school": "경희대학교(서울캠퍼스)",
+  "status": "확인 불가",
+  "sheet_note": "2026-11 선거 정보 확인 불가",
+  "detail": "자료집에 확인된 총학 계정이 없고 네이버 뉴스·웹문서에도 경희대 서울캠퍼스 2027학년도 총학 선거 기사가 없다. 대학주보(khugnews.co.kr)는 403·404로 본문을 열지 못했고, naver_q·웹검색 추가 조회에서도 해당 선거 기사를 찾지 못했다.",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [],
+  "confidence": "없음",
+  "conflict": "",
+  "checked": "자료집, naver_q(경희대 총학생회 선거 2027·후보 선본), 웹검색, khugnews.co.kr(403)"
+ },
+ "6": {
+  "row": 6,
+  "school": "고려대학교",
+  "status": "무산",
+  "sheet_note": "제56대 2차 재선거 무산(고대답게 자격 박탈)·3차 3월",
+  "detail": "고대신문 2026-11-27 기사: 제56대 서울총학생회장단 2차 재선거가 단독 선본 '고대답게(정후보=노민영)'의 후보 자격 박탈로 무산. 중선관위가 선전물 수량 미허가를 이유로 경고 5회를 부과했고 2026-11-24 제29차 회의에서 재심의 기각(찬성 11·반대 1)으로 확정. 중비대위장단 임기는 12-18 종료, 3차 재선거는 2027년 3월 예정, 비대위 체제는 내년까지 지속.",
+  "council_no": "제56대(2차 재선거)",
+  "slate": "고대답게",
+  "president": "노민영",
+  "vice": "",
+  "candidates": "고대답게 단독",
+  "vote_period": "",
+  "result_date": "2026-11-24(무산 확정)",
+  "turnout": "",
+  "approval": "",
+  "next_step": "3차 재선거 2027년 3월 예정. 중비대위장단 임기 12-18 종료 후 차기 중비대위장 선출·재구성",
+  "sources": [
+   {
+    "type": "학내언론",
+    "where": "고대신문",
+    "date": "2026-11-27",
+    "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51917",
+    "quote": "제56대 서울총학생회장단 2차 재선거가 선거운동본부(이하 ‘선본’) ‘고대답게(정후보=노민영)’의 후보 자격 박탈로 무산됐다."
+   },
+   {
+    "type": "학내언론",
+    "where": "고대신문",
+    "date": "2026-11-27",
+    "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51917",
+    "quote": "3차 재선거는 내년 3월에 치러질 예정이다."
+   },
+   {
+    "type": "학내언론",
+    "where": "고대신문 석탑춘추",
+    "date": "2026-11-28",
+    "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51946",
+    "quote": "서울총학생회장단 선거가 또다시 무산됐소."
+   }
+  ],
+  "confidence": "2차(언론)",
+  "conflict": "",
+  "checked": "고대신문 51917·51946 원문, 자료집(@ku_studentunion·@kubs_ku·@kunews_ 최근 게시물 중 서울총학 선거 공지 없음; 단과대·독립학부 동시선거 11-30~12-02는 대상 아님)"
+ },
+ "7": {
+  "row": 7,
+  "school": "광운대학교",
+  "status": "무산",
+  "sheet_note": "단독 ECHO 무산(투표율 36.1 %)·3월 재선거",
+  "detail": "중앙선거관리위원회가 2026-11-20 '2027학년도 제54대 총학생회 선거 선거 무산 공고'를 @kwu_studentcouncil에 게시했다. 단독 선본 ECHO(선예진·엄태성)가 투표율 미달(2,782/7,693, 36.1 %)로 무산됐다. 11-24 선거 종료·중선관위 해산 공고가 게시됐다.",
+  "council_no": "제54대",
+  "slate": "ECHO",
+  "president": "",
+  "vice": "",
+  "candidates": "ECHO 단독(총학생회장 후보 선예진 국제통상학부 24, 부총학생회장 후보 엄태성 전자통신공학과 22; 당선자 아님)",
+  "vote_period": "",
+  "result_date": "2026-11-20",
+  "turnout": "36.1 % (2,782/7,693)",
+  "approval": "",
+  "next_step": "중앙선거시행세칙 제90조②: 이듬해 3월 재선거 실시",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@kwu_studentcouncil",
+    "date": "2026-11-20",
+    "url": "https://www.instagram.com/p/Df9S_dwhLhl/",
+    "quote": "2027학년도 제54대 총학생회 선거가 투표율 미달로 인해서 무산되었음을 공고합니다."
+   },
+   {
+    "type": "인스타",
+    "where": "@kwu_studentcouncil",
+    "date": "2026-11-24",
+    "url": "https://www.instagram.com/p/DgFtP7OBcBx/",
+    "quote": "2027학년도 제54대 총학생회 선거 종료와 중앙선거관리위원회의 해산을 공고합니다."
+   }
+  ],
+  "confidence": "1차(중선관위·총학 공식 게시물)",
+  "conflict": "",
+  "checked": "@kwu_studentcouncil, @kw_vote(2022년 이후 게시 없음), @kw_club_union, 이미지 직접 확인"
+ },
+ "8": {
+  "row": 8,
+  "school": "국민대학교",
+  "status": "무산",
+  "sheet_note": "제59대 무산(투표율 49.479 %)·비대위 유지",
+  "detail": "제59대 중선관위가 2026-11-19 '선거 무산 공고'를 게시함. 투표 기간 연장(11-18 17:00~11-19 16:00)에도 최종 투표율 49.479 %로 50 %에 미달해 개표 미실시, 중선관위 해산, 총학 비대위 체제 유지.",
+  "council_no": "제59대",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "2026-11-17~19(연장 포함)",
+  "result_date": "2026-11-19",
+  "turnout": "49.479 %",
+  "approval": "",
+  "next_step": "총학생회 비상대책위원회 체제 유지(재선거 일정 미확인)",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@kmu_vote",
+    "date": "2026-11-19",
+    "url": "https://www.instagram.com/p/Df6pPJChYrV/",
+    "quote": "최종 투표율이 50%에 미달하였습니다"
+   },
+   {
+    "type": "인스타",
+    "where": "@kmu_vote",
+    "date": "2026-11-18",
+    "url": "https://www.instagram.com/p/Df4FciXh6cE/",
+    "quote": "본투표 기간 최종 투표율은 43.216% (OCR)"
+   }
+  ],
+  "confidence": "1차(중선관위·총학 공식 게시물)",
+  "conflict": "",
+  "checked": "@kmu_vote, @student.kookmin"
+ },
+ "9": {
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "conflict": "",
+  "row": 9,
+  "school": "덕성여자대학교",
+  "status": "확인 불가",
+  "sheet_note": "확인 불가(2026-11 자료 없음)",
+  "detail": "자료집과 추가 네이버 검색(2026-11)에서 덕성여대 총학 선거 게시물·기사를 찾지 못했다. 덕성여대가 언급된 기사는 학점포기제 관련 기사뿐이다.",
+  "sources": [],
+  "confidence": "없음",
+  "checked": "자료집, naver_q '덕성여대 총학생회 선거'"
+ },
+ "10": {
+  "row": 10,
+  "school": "동국대학교(서울)",
+  "status": "당선",
+  "sheet_note": "동력 단독 당선(찬성 97.53 %)·제59대",
+  "detail": "동국대 서울 제59대 총학 선거: 동대신문 아닌 동국미디어 11-28 보도에 따르면 11-24~26 투표, 11-26 개표에서 총학 선본 '동력'이 찬성 97.53 %로 당선. 11-19 동국미디어는 정후보 전호빈, 11-28 기사는 부회장 당선인 전채희를 적음. 현 총학은 제58대 비상대책위 체제.",
+  "council_no": "제59대",
+  "slate": "동력",
+  "president": "전호빈(불교학부 24)",
+  "vice": "전채희(광고홍보 25)",
+  "candidates": "",
+  "vote_period": "2026-11-24~26(연장: 26일 20:30까지)",
+  "result_date": "2026-11-26",
+  "turnout": "",
+  "approval": "97.53 %",
+  "next_step": "당선 확정(당선인 임기 개시 전)",
+  "sources": [
+   {
+    "type": "학내언론",
+    "where": "동국미디어",
+    "date": "2026-11-28",
+    "url": "https://www.donggukmedia.com/news/articleView.html?idxno=86069",
+    "quote": "총학생회 선본 ‘동력’은 찬성 득표율 97.53%로 당선됐다."
+   },
+   {
+    "type": "학내언론",
+    "where": "동국미디어",
+    "date": "2026-11-19",
+    "url": "https://www.donggukmedia.com/news/articleView.html?idxno=86000",
+    "quote": "정 후보자 전호빈(불교학부 24) 학우"
+   },
+   {
+    "type": "인스타",
+    "where": "@donggukstuco",
+    "date": "2026-11-16",
+    "url": "https://www.instagram.com/p/DfymSvESLOn/",
+    "quote": "동국대학교 제59대 총학생회 선거운동본부 동력"
+   }
+  ],
+  "confidence": "2차(학내언론)",
+  "conflict": "동대신문(donggukin.or.kr) 21595·21596의 '총학 무효·제43대 도약'은 '원효관·한의과대학' 등으로 보아 경주(WISE)캠퍼스 기사이며 서울 대상 아님.",
+  "checked": "@donggukstuco, 동국미디어 3건 원문, 동대신문 2건 원문"
+ },
+ "11": {
+  "row": 11,
+  "school": "동덕여자대학교",
+  "status": "당선",
+  "sheet_note": "단독 도약 당선·11/17~19 투표(연장)",
+  "detail": "동덕여대학보 2026-11-30 기사에 11-17부터 3일간 2027 정선거가 치러졌고 단일 후보 선본 '도약'이 찬반 투표로 20일 당선 확정됐다고 적혀 있다. 총학 투표율은 50.4%로 개표 성사 기준(50%)을 간신히 넘겼다(마감 10분 전 49.5%).",
+  "council_no": "제60대",
+  "slate": "도약",
+  "president": "최민경(국사 24)",
+  "vice": "정지수(커뮤니케이션콘텐츠 25)",
+  "candidates": "단독(찬반 투표)",
+  "vote_period": "2026-11-17~19(하루 연장)",
+  "result_date": "2026-11-20",
+  "turnout": "50.4%",
+  "approval": "과반 찬성(수치 미기재)",
+  "next_step": "2027-01-01 출범",
+  "sources": [
+   {
+    "type": "학내언론",
+    "where": "동덕여대학보",
+    "date": "2026-11-30",
+    "url": "https://ddpress.dongduk.ac.kr/news/articleView.html?idxno=13041",
+    "quote": "개표 결과, 후보가 출마한 모든 단위가 투표 인원 과반의 찬성을 얻어 20일 당선이 최종 확정됐다."
+   },
+   {
+    "type": "학내언론",
+    "where": "동덕여대학보",
+    "date": "2026-11-09",
+    "url": "https://ddpress.dongduk.ac.kr/news/articleView.html?idxno=13002",
+    "quote": "현재는 2027 정선거 중앙선거관리위원회 위원장직을 맡아 선거 준비에 집중하고 있어요."
+   }
+  ],
+  "confidence": "2차(언론)",
+  "conflict": "자료집 1단계 메모는 총학을 '제58대 중앙운영위원회'(newsis 2026-01)로 적었으나, 학보 2026-11-09 기사는 현 총학을 제59대 '위드'로, 다음을 제60대로 적었다(중운위 대수와 총학 대수 차이로 추정되나 확인 안 함). 득표율 수치는 기사에 없음.",
+  "checked": "동덕여대학보(idxno 13002·13003·13040·13041), 네이버 3회, 인스타 후보 계정 없음"
+ },
+ "12": {
+  "row": 12,
+  "school": "명지대학교(인문캠퍼스)",
+  "status": "당선",
+  "sheet_note": "단독 동행 제54대 당선(35.51 %·찬성 94.91 %)",
+  "detail": "명대신문(2026-11-22)은 인문캠 제54대 총학생회 선거에서 '동행' 선본이 단선 출마해 유권자 7,032명 중 35.51 %(2,497명) 투표, 찬성 94.91 %로 당선됐다고 보도했다. 투표는 11/16~18 예정이었으나 33.33 % 미달로 20일까지 연장됐다. @mju_doyak은 11/21 제53대 중앙선관위 해산 공고를 올렸다.",
+  "council_no": "제54대",
+  "slate": "동행",
+  "president": "박주향",
+  "vice": "허은호",
+  "candidates": "단독",
+  "vote_period": "2026-11-16~20(18일까지 예정, 20일까지 연장)",
+  "result_date": "2026-11-20",
+  "turnout": "35.51 %(2,497명/7,032명)",
+  "approval": "찬성 94.91 %(2,370명), 반대 5.09 %(127명)",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "학내언론",
+    "where": "명대신문",
+    "date": "2026-11-22",
+    "url": "http://news.mju.ac.kr/news/articleView.html?idxno=14317",
+    "quote": "인문캠 제54대 총학생회 선거는 '동행' 선거운동본부(정후보 박주향·국통 23, 부후보 허은호·행정 22, 이하 박 후보)가 단선으로 출마했으며"
+   },
+   {
+    "type": "인스타",
+    "where": "@mju_doyak",
+    "date": "2026-11-21",
+    "url": "https://www.instagram.com/p/DgAfypZPUSH/",
+    "quote": "제14조(해산)"
+   }
+  ],
+  "confidence": "2차(언론)",
+  "conflict": "",
+  "checked": "@mju_doyak(11/21 해산 공고 포함, 나머지 게시물은 선거 무관), 명대신문"
+ },
+ "13": {
+  "row": 13,
+  "school": "삼육대학교",
+  "status": "확인 불가",
+  "sheet_note": "제66대 비대위 체제·67대 선거 정보 없음",
+  "detail": "@syu_66th('제66대 총학생회 비상대책위원회 청명')의 2026-11 게시물 6개 중 선거 낱말이 있는 것은 2026-11-29 '기말고사 24시간 개방' 안내뿐이고 이번 선거 공지는 없다. 네이버·웹검색에서도 삼육대 2027년도 총학 선거 기사·공고를 찾지 못했다. 현 총학은 비대위 체제다.",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@syu_66th",
+    "date": "2026-11-29",
+    "url": "https://www.instagram.com/p/DgUSbGdx-cZ/",
+    "quote": "삼육대학교 제66대 비상대책위원회 청명"
+   }
+  ],
+  "confidence": "없음",
+  "conflict": "",
+  "checked": "@syu_66th, @syu.doldan, naver_q 2회, 웹검색, syu.ac.kr 검색결과"
+ },
+ "14": {
+  "row": 14,
+  "school": "상명대학교",
+  "status": "확인 불가",
+  "sheet_note": "서울캠 총학 선거 정보 없음(단과대 본선거만)",
+  "detail": "서울캠퍼스 학생회 소식 게시판(s_student.do)에는 2027학년도 단과대학 학생회 본선거 개표 결과 공고(11-27)·당선자 확정 공고(11-30)·선본 주의 및 경고(11-30) 제목만 있고 총학생회 선거 게시물은 찾지 못함(본문은 가져오지 못해 제목만 확인). @smu_wave는 '서울캠퍼스 제47대 총학생회[공명]'으로 최근 게시물이 2025-12-31이며, @smu_hanul_41st(제41대 '한울')의 2026-11 게시물에는 선거 낱말이 없음. 2027학년도 당선 확정 공고(articleNo=770743)는 '학생회 소식(천안캠퍼스)' 게시판 글이라 대상 아님.",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "학교공지",
+    "where": "상명대 학생회 소식(서울캠퍼스) 게시판",
+    "date": "2026-11-30",
+    "url": "https://www.smu.ac.kr/lounge/campus/s_student.do?mode=view&articleNo=770748",
+    "quote": "[중앙선거관리위원회] 2027학년도 단과대학 학생회 본선거 당선자 확정 공고"
+   },
+   {
+    "type": "학교공지",
+    "where": "상명대 학생회 소식(천안캠퍼스) 게시판",
+    "date": "",
+    "url": "https://www.smu.ac.kr/kor/life/autonomousOrganization2.do?mode=view&articleNo=770743",
+    "quote": "2027년도 학생자치기구 당선 확정 공고"
+   }
+  ],
+  "confidence": "없음",
+  "conflict": "@smu_hanul_41st와 @smu_wave 중 서울캠퍼스 계정: 계정명 표시상 @smu_wave가 '서울캠퍼스 제47대'로 명시, @smu_hanul_41st는 캠퍼스 표시 없음(제41대). 천안캠퍼스 게시판에 '2027년도 학생자치기구 당선 확정 공고'가 있어 한울이 천안 쪽일 가능성은 있으나 근거 문서는 못 찾음.",
+  "checked": "서울캠 학생회 소식 게시판 제목 3건, 천안캠 게시판 770743(본문 없음), @smu_hanul_41st·@smu_wave 자료집, naver_q '상명대 총학생회 선거'"
+ },
+ "15": {
+  "row": 15,
+  "school": "서강대학교",
+  "status": "당선",
+  "sheet_note": "단독 '새벽' 당선(진효준·강은비)",
+  "detail": "서강학보 2026-11-30 기사 '새벽, 무사히 아침 열 수 있을까'가 제54대 총학생회 '새벽'의 진효준(사회 24) 정후보·강은비(경제 25) 부후보 인터뷰를 싣고 '당선 소감'을 묻는다. 선거 기간 중 '선본 새벽 단독 출마' 기사(idxno=1410) 제목이 있으나 본문은 403으로 열리지 않았다. 득표율·투표 기간은 확인하지 못했다.",
+  "council_no": "제54대",
+  "slate": "새벽",
+  "president": "진효준",
+  "vice": "강은비",
+  "candidates": "단독(기사 제목 기준)",
+  "vote_period": "",
+  "result_date": "2026-11-30 이전",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "학내언론",
+    "where": "서강학보",
+    "date": "2026-11-30",
+    "url": "https://sghakbo.sogang.ac.kr/news/articleView.html?idxno=1459",
+    "quote": "당선 소감은? 진 : 소중한 한 표를 행사해 준 학우분들에게 감사하다."
+   },
+   {
+    "type": "학내언론",
+    "where": "서강학보(제목만, 본문 403)",
+    "date": "",
+    "url": "https://sghakbo.sogang.ac.kr/news/articleView.html?idxno=1410",
+    "quote": "선본 ‘새벽’ 단독 출마 … 2027 청년서강 이끌 대표 될까"
+   }
+  ],
+  "confidence": "2차(언론)",
+  "conflict": "",
+  "checked": "@sogang_sail(11월 게시물에 선거 글 없음), @sogang_press, 서강학보, naver_q"
+ },
+ "16": {
+  "row": 16,
+  "school": "서경대학교",
+  "status": "개표 대기",
+  "sheet_note": "제55대 3차 연장 후 개표 11/30 18:15 공고·결과 미확인",
+  "detail": "@sku_54th_core에 제55대 중선관위 '2027 서경대학교 학생회 선거' 게시물이 있음. 11-27 '개표 미성사 단위', 11-28 '3차 연장 투표 실시'·'2차 연장 개표 미성사 단위', 11-29 '최종 투표율'과 '개표 공고(2026-11-30 18:15, 청운관 701호)'가 게시됨. 개표 결과·당선 공고는 자료집에 없음.",
+  "council_no": "제55대",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "3차 연장 포함, 종료일 미확인",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "개표 공고 2026-11-30 18:15",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@sku_54th_core",
+    "date": "2026-11-29",
+    "url": "https://www.instagram.com/p/DgUiR9OPzZb/",
+    "quote": "제55대 서경대학교 총학생회 선거 개표 공고 2026년 11월 30일 (월) 18시 15분"
+   },
+   {
+    "type": "인스타",
+    "where": "@sku_54th_core",
+    "date": "2026-11-28",
+    "url": "https://www.instagram.com/p/DgRq7c3vDmT/",
+    "quote": "3차연장투표 실시 (OCR)"
+   },
+   {
+    "type": "인스타",
+    "where": "@sku_54th_core",
+    "date": "2026-11-28",
+    "url": "https://www.instagram.com/p/DgR10IJPhBc/",
+    "quote": "2차 연장 개표 미성사 단위"
+   }
+  ],
+  "confidence": "1차(중선관위·총학 공식 게시물)",
+  "conflict": "게시 계정이 총학 계정(표시명 서경대학교 총학생회, 핸들 54th)이며 선본·후보 정보는 없음. 캐러셀 2번째 이후 장은 보지 못함.",
+  "checked": "@sku_54th_core, 네이버 1회"
+ },
+ "17": {
+  "council_no": "제43대",
+  "slate": "LISTEN",
+  "president": "김유선",
+  "vice": "김다솔",
+  "candidates": "",
+  "vote_period": "2026-11-17~19(연장 11-20 20:00까지)",
+  "result_date": "2026-11-20",
+  "turnout": "42.69 %(3,610명/정족수 3,382명 기준 공고)",
+  "approval": "찬성 3,000표(83.10 %), 반대 385표(10.66 %), 기권 225표(6.23 %)",
+  "next_step": "",
+  "conflict": "경선 여부 미확인(경쟁 선본 정보 없음).",
+  "row": 17,
+  "school": "서울과학기술대학교",
+  "status": "당선",
+  "sheet_note": "제43대 LISTEN 당선(투표율 42.69 %)",
+  "detail": "중선관위가 2026-11-20 제43대 총학생회 당선 공고를 게시했다. 투표는 11/17~19, 투표율 35~40 %로 11/20 20:00까지 연장, 최종 투표율 42.69 %, 찬성 83.10 %. 이의제기 24시간 내 없으면 확정한다고 공고했다(확정 공고는 미확인).",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@seoultech_42",
+    "date": "2026-11-20",
+    "url": "https://www.instagram.com/p/Df9qPS6Jzl7/",
+    "quote": "제43대 LISTEN 총학생회 총학생회장 당선자 김 유 선"
+   },
+   {
+    "type": "학교공지",
+    "where": "서울과기대 학생지원과",
+    "date": "2026-11-17",
+    "url": "https://www.seoultech.ac.kr/service/info/notice?do=commonview&bnum=4691&bidx=897851",
+    "quote": "2026.11.17.(화) 10:00 ~ 11.19.(목) 19:00"
+   },
+   {
+    "type": "학교공지",
+    "where": "총학 공지(gwack2)",
+    "date": "2026-11-19",
+    "url": "https://gwack2.seoultech.ac.kr/news/notice?do=view&bnum=57103&bidx=897987",
+    "quote": "연장 투표 기간: ~ 11.20(금) 20:00"
+   }
+  ],
+  "confidence": "1차(중선관위·총학 공식 게시물)",
+  "checked": "@seoultech_42, 학교·총학 공지, 네이버 검색"
+ },
+ "18": {
+  "row": 18,
+  "school": "서울교육대학교",
+  "status": "확인 불가",
+  "sheet_note": "시트 '당선' 근거 못 찾음·11월 선거 정보 없음",
+  "detail": "2026-11 뉴스·웹문서에서 2027학년도 서울교대 총학 선거 공고·결과를 찾지 못함. 계정·학보 사이트도 찾지 못함(추측 handle 프로필 없음). 시트 '당선'의 근거는 확인되지 않았고, 11월 기사에는 현 총학생회장(이문의)이 교대련 의장으로 등장할 뿐임(현 총학 맥락).",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "뉴스",
+    "where": "newsstore",
+    "date": "",
+    "url": "https://www.newsstore.co.kr/detail.php?number=106174",
+    "quote": "이문의 전교련 의장"
+   }
+  ],
+  "confidence": "없음",
+  "conflict": "시트 '당선' vs 이번 선거 근거 없음.",
+  "checked": "네이버 검색 4회, 1단계 추측 handle(프로필 없음), newsstore 기사"
+ },
+ "19": {
+  "row": 19,
+  "school": "서울기독대학교",
+  "status": "확인 불가",
+  "sheet_note": "계정·기사 없음",
+  "detail": "자료집에 확인된 인스타 계정과 이번 선거 기사가 없다. 추측 handle(scu_stu·scu_studentcouncil·seoulchristian_council 등)은 모두 프로필 없음이고 네이버 추가 검색도 결과가 없다.",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [],
+  "confidence": "없음",
+  "conflict": "",
+  "checked": "자료집, igdata 추측 handle 프로필, 네이버 '서울기독대 총학생회 선거'"
+ },
+ "20": {
+  "row": 20,
+  "school": "서울대학교",
+  "status": "무산",
+  "sheet_note": "3차 무산(10월)·단과대회장 연석회의 체제",
+  "detail": "한경매거진(2026-11-29)은 제65대 총학생회장단 선거를 지난해 10월 정기선거, 올해 2월 재선거, 지난달(10월) 세 번째 선거까지 공고했으나 모두 출마자가 없었고, 등록 기한을 10/11에서 10/18로 늘려도 결과가 같았다고 보도했다. 대학신문(2026-11-29)도 선거가 세 차례 무산돼 연석회의가 학생사회를 이끌었다고 적었다. 11월 선거 정보는 찾지 못했다.",
+  "council_no": "제65대",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "2026-10-18경(등록 마감)",
+  "turnout": "",
+  "approval": "",
+  "next_step": "2026 총학 단과대학생회장연석회의 체제 지속, 이후 일정 미확인",
+  "sources": [
+   {
+    "type": "뉴스",
+    "where": "한경 잡앤조이",
+    "date": "2026-11-29",
+    "url": "https://magazine.hankyung.com/job-joy/article/202611297483d",
+    "quote": "지난달 세 번째 선거에서도 예비후보 등록 마감일까지 출마자가 없었다."
+   },
+   {
+    "type": "학내언론",
+    "where": "대학신문",
+    "date": "2026-11-29",
+    "url": "https://www.snunews.com/news/articleView.html?idxno=35853",
+    "quote": "총학생회(총학) 선거가 세 차례 무산돼 2026 총학 단과대학생회장연석회의가 학생사회를 이끌었고"
+   }
+  ],
+  "confidence": "2차(언론)",
+  "conflict": "3차 선거가 2027년 활동분인지 기수 표기는 제65대로만 확인(65대는 2025-10 정기선거부터 이어진 같은 기수). 인스타 계정 확인 못 함.",
+  "checked": "네이버 검색 2회, 한경 잡앤조이, 대학신문(snunews.com)"
+ },
+ "21": {
+  "row": 21,
+  "school": "서울시립대학교",
+  "status": "당선",
+  "sheet_note": "경선 찬란 당선(66.4 %)·투표 11/9~12",
+  "detail": "서울시립대신문(2026-11-16)은 2027학년도 정기선거가 11월 9~12일 진행됐고 2파전 경선(기호 1 연화, 기호 2 찬란)으로 치른 제63대 총학 선거에서 '찬란'이 유효투표 약 66.4 %로 당선됐다고 보도했다. 최종 투표율 24.56 %(유권자 8,220명 중 2,019명). @uos_vote는 11-10 '2027 학생자치기구선거 투표율 2일차 17:00 총학생회 17.78 %'를 게시했다.",
+  "council_no": "제63대",
+  "slate": "찬란",
+  "president": "오승민(국관 24)",
+  "vice": "송우진(철학 24)",
+  "candidates": "기호 1 연화(김은우·최호정), 기호 2 찬란(오승민·송우진)",
+  "vote_period": "2026-11-09~12",
+  "result_date": "2026-11-12",
+  "turnout": "24.56 %(2,019/8,220)",
+  "approval": "찬란 1,341표(66.4 %), 연화 562표(27.8 %), 기권 116표(5.7 %)",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "학내언론",
+    "where": "서울시립대신문",
+    "date": "2026-11-16",
+    "url": "http://press.uos.ac.kr/news/articleView.html?idxno=14835",
+    "quote": "기호 2번 ‘찬란’이 유효투표의 약 66.4%를 얻어 승리를 거뒀으며"
+   },
+   {
+    "type": "학내언론",
+    "where": "서울시립대신문",
+    "date": "2026-11-03",
+    "url": "http://press.uos.ac.kr/news/articleView.html?idxno=14821",
+    "quote": "기호 1번 ‘연화’와 기호 2번 ‘찬란’ 두 선본이 출마해 정면 대결을 펼친다."
+   },
+   {
+    "type": "인스타",
+    "where": "@uos_vote",
+    "date": "2026-11-10",
+    "url": "https://www.instagram.com/p/Dfjb_aChqFX/",
+    "quote": "2027학년도 학생자치기구선거 투표율 2일차 17:00 총학생회 17.78 %"
+   }
+  ],
+  "confidence": "2차(언론)",
+  "conflict": "",
+  "checked": "@uos_vote, @uos_dawn_62, 서울시립대신문 기사 2건 원문"
+ },
+ "22": {
+  "row": 22,
+  "school": "서울여자대학교",
+  "status": "당선",
+  "sheet_note": "제57대 '포커스' 단독 당선(찬성 87.9 %·투표율 52.4 %)",
+  "detail": "서울여대학보 731호(2026-11-30): 2027 학생자치기구 선거가 11-17~20 치러졌고 제57대 총학생회 학생회장단 선본 '포커스'가 누적 3,993표 가운데 87.9% 찬성률로 당선. 총학생회 투표율 52.4%. 2년 만의 총학생회 선본 출마(제56대는 비대위). 11-16 인터뷰에 정후보 서희진(디지털미디어23)·부후보 정빛나(사회복지25).",
+  "council_no": "제57대",
+  "slate": "포커스",
+  "president": "서희진",
+  "vice": "정빛나",
+  "candidates": "포커스 단독",
+  "vote_period": "2026-11-17~2026-11-20",
+  "result_date": "2026-11-20 전후(기사 2026-11-30)",
+  "turnout": "52.4%",
+  "approval": "87.9%",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "학내언론",
+    "where": "서울여대학보",
+    "date": "2026-11-30",
+    "url": "http://swupress.swu.ac.kr/news/articleView.html?idxno=13536",
+    "quote": "제57대 총학생회 학생회장단 선본 ‘포커스’(이하 포커스)는 누적 3,993표 가운데 87.9%의 찬성률을 기록하며 당선됐다."
+   },
+   {
+    "type": "학내언론",
+    "where": "서울여대학보",
+    "date": "2026-11-16",
+    "url": "http://swupress.swu.ac.kr/news/articleView.html?idxno=13520",
+    "quote": "서희진 정후보(디지털미디어23)와 정빛나 부후보(사회복지25)"
+   }
+  ],
+  "confidence": "2차(언론)",
+  "conflict": "기사에 '단독'이라는 낱말은 없음(출마 총학 선본이 포커스 하나로 서술됨). 총학 인스타 계정은 못 찾음.",
+  "checked": "서울여대학보 13536·13520 원문, 자료집(인스타 계정 없음)"
+ },
+ "23": {
+  "row": 23,
+  "school": "서울한영대학교",
+  "status": "확인 불가",
+  "sheet_note": "2026-11 선거 정보 없음",
+  "detail": "자료집에 총학 계정이 확인되지 않았고 네이버 11월 기사·웹문서가 없다. naver_q 추가 검색에서도 결과가 없었다.",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [],
+  "confidence": "없음",
+  "conflict": "",
+  "checked": "자료집, naver_q '서울한영대 총학생회 선거'"
+ },
+ "24": {
+  "row": 24,
+  "school": "성공회대학교",
+  "status": "무산",
+  "sheet_note": "제42대 무산 공고(11/27)·비대위 전환 예상",
+  "detail": "@skhu_41이 2026-11-27 19:53 제42대 중선관위 '무산 공고'를 게시함(이미지에 사유 문구 없음). 같은 날 18:00 4일차 중간집계 44 %, 개표까지 133표 부족, 11-26 연장 투표 합의 게시. 11-26 게시문에 50 % 미달 시 무산·총학이 비대위로 전환된다고 적힘.",
+  "council_no": "제42대",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "2026-11-23~27 추정(4일차 11-27 확인, 시작일 미확인)",
+  "result_date": "2026-11-27",
+  "turnout": "4일차 18:00 중간집계 44 %",
+  "approval": "",
+  "next_step": "총학생회 비상대책위원회 전환(11-26 게시문 기준, 무산 공고 후 공식 안내는 미확인)",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@skhu_41",
+    "date": "2026-11-27",
+    "url": "https://www.instagram.com/p/DgPgrMzSmGR/",
+    "quote": "성공회대학교 제42대 총학생회 정·부학생회장 선거 무산 공고"
+   },
+   {
+    "type": "인스타",
+    "where": "@skhu_41",
+    "date": "2026-11-27",
+    "url": "https://www.instagram.com/p/DgPT4qXyuB-/",
+    "quote": "개표까지 133표! 4일차 중간집계 18:00 44%"
+   },
+   {
+    "type": "인스타",
+    "where": "@skhu_41",
+    "date": "2026-11-26",
+    "url": "https://www.instagram.com/p/DgL16mJy0Nq/",
+    "quote": "50% 넘지 못한다면, 개표조차 하지 못한채로 선거는 무산되고 (OCR)"
+   }
+  ],
+  "confidence": "1차(중선관위·총학 공식 게시물)",
+  "conflict": "",
+  "checked": "@skhu_41, 네이버 1회"
+ },
+ "25": {
+  "council_no": "제59대",
+  "slate": "S:KNOW",
+  "president": "박소원",
+  "vice": "박영웅",
+  "candidates": "",
+  "vote_period": "2026-11-24~26(11-26 '투표 3일차')",
+  "result_date": "2026-11-26(확정 11-29)",
+  "turnout": "52.36 %(9,738명/18,598명)",
+  "approval": "찬성 84.09 %(8,189명), 반대 15.91 %(1,549명), 기권 8,860표",
+  "next_step": "",
+  "conflict": "투표 시작일은 '투표 3일차 26일'로부터 추정한 11-24이며 공고문에 직접 적힌 것은 아님.",
+  "row": 25,
+  "school": "성균관대학교",
+  "status": "당선",
+  "sheet_note": "단독 S:KNOW 당선(찬성 84.09 %)·11/29 확정",
+  "detail": "인사캠 중선관위가 2026-11-26 제59대 총학생회장단 선거 기호 1번 S:KNOW 당선을 공고했고(투표율 52.36 %, 찬성 84.09 %), 11-29 21:05 당선확정을 공고했다. 성대신문은 9년 연속 단선이라고 보도했다.",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@skku_speak__hssc",
+    "date": "2026-11-26",
+    "url": "https://www.instagram.com/p/DgNFpGSSsfE/",
+    "quote": "기호 1번 선거운동본부 S:KNOW의 당선을 공고합니다."
+   },
+   {
+    "type": "인스타",
+    "where": "@skku_speak__hssc",
+    "date": "2026-11-29",
+    "url": "https://www.instagram.com/p/DgUyvUcTGaL/",
+    "quote": "기호 1번 선거운동본부 S:KNOW의 당선확정을 공고합니다."
+   },
+   {
+    "type": "학내언론",
+    "where": "성대신문",
+    "date": "2026-11-29",
+    "url": "https://www.skkuw.com/news/articleView.html?idxno=33878",
+    "quote": "박소원(미디어 23) 인사캠 정후보 △박영웅(교육 23) 인사캠 부후보"
+   }
+  ],
+  "confidence": "1차(중선관위·총학 공식 게시물)",
+  "checked": "@skku_speak__hssc, 성대신문 기사, 자료집"
+ },
+ "26": {
+  "row": 26,
+  "school": "성신여자대학교",
+  "status": "무산",
+  "sheet_note": "제38대 2차 재선거 무산·3월 3차 재선거",
+  "detail": "성신여대 학보 11-16 보도: 제38대 총학 제2차 재선거(11-23 예정)가 최종 후보 등록 없이 무산(중앙선관위 11-11 공지). 총학 선거 3회 연속 무산. 제3차 재선거는 2027-03 학과(부) 보궐선거와 함께 예정, 그때까지 비대위 체제.",
+  "council_no": "제38대",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "(무산) 2026-11-23 예정이었음",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "제3차 재선거 2027-03 예정, 그전까지 중앙비상대책위원회가 총학 역할",
+  "sources": [
+   {
+    "type": "학내언론",
+    "where": "성신학보",
+    "date": "2026-11-16",
+    "url": "http://hakbo.sungshin.ac.kr/news/articleView.html?idxno=1655",
+    "quote": "총학생회 선거가 세 차례 연속 무산되며 총학생회 공백이 1년 이상 이어질 전망"
+   },
+   {
+    "type": "인스타",
+    "where": "@sungshinchonghak",
+    "date": "2026-11-29",
+    "url": "https://www.instagram.com/p/DgUDewOz0MB/",
+    "quote": "2027 학생회 선거 연장투표 개표 불가 단위"
+   }
+  ],
+  "confidence": "2차(학내언론)",
+  "conflict": "",
+  "checked": "성신학보 원문, @sungshinchonghak(11-29 학과 투표 연장 게시물 확인), 네이버 검색"
+ },
+ "27": {
+  "row": 27,
+  "school": "세종대학교",
+  "status": "개표 대기",
+  "sheet_note": "2027 학생자치기구 선거 종료·중선관위 해산 공고(11/27), 결과 미확인",
+  "detail": "@sejong_student(제39대 총학 '청화')이 2026-11-27 20:03 '2026 세종대학교 중앙선거관리위원회 해산 공고' 이미지(상자에 '세종의 선택 2027 학생자치기구 선거')를 올렸다. 당선자·득표 공고는 자료집과 추가 검색(네이버 4회)에서 찾지 못했다. 11-29 게시 '11월 소식' 달력에 '선거 후보자 및 선거운동원 등록'(11-02~)과 '학생자치기구 선거 투표 기간'(11-2x, 일부 가려짐) 칸이 있으나 날짜를 읽지 못했다.",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@sejong_student",
+    "date": "2026-11-27",
+    "url": "https://www.instagram.com/p/DgPh0Ctzn4W/",
+    "quote": "2026 세종대학교 중앙선거관리위원회 해산 공고"
+   },
+   {
+    "type": "인스타",
+    "where": "@sejong_student",
+    "date": "2026-11-29",
+    "url": "https://www.instagram.com/p/DgUcjaIE5gr/",
+    "quote": "2026 11월 소식"
+   }
+  ],
+  "confidence": "정황(간접)",
+  "conflict": "'해산 공고'가 선거 종료를 뜻한다는 점은 이미지 문구만으로 직접 확정되지 않는다. 총학 사이트 sejongstudent1940.com은 403, 세종포스트는 접속 불가.",
+  "checked": "@sejong_student(11-27~29 게시물 이미지 직접 확인), sejongstudent1940.com(403), 네이버 4회, 추측 handle sejong_election·sejong_vote 프로필 없음"
+ },
+ "28": {
+  "row": 28,
+  "school": "숙명여자대학교",
+  "status": "확인 불가",
+  "sheet_note": "총학 선거 정보 없음(단과대 4곳 당선·10곳 무산)",
+  "detail": "숙대신보(2026-11-30)는 2027학년도 단과대 학생회장단 선거에서 4곳 당선, 10개 단위 무산을 보도했으나 총학생회 선거 기사는 아니다. 총학 선거 기사·인스타 계정은 찾지 못했다. 한경 잡앤조이(2026-11-29)는 10/2 조사 기준 숙명여대 총학생회장이 공석이라고 적었다.",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "단과대 무산 단위는 2027년 1학기 보궐선거, 무산 시 비대위(숙대신보)",
+  "sources": [
+   {
+    "type": "학내언론",
+    "where": "숙대신보",
+    "date": "2026-11-30",
+    "url": "https://m.news.sookmyung.ac.kr/news/articleView.html?idxno=13262",
+    "quote": "2027학년도 본교 단과대 학생회장단 선거에서 ▶법대 ▶약대 ▶음대 ▶이과대 4곳의 단일 선거본부"
+   },
+   {
+    "type": "뉴스",
+    "where": "한경 잡앤조이",
+    "date": "2026-11-29",
+    "url": "https://magazine.hankyung.com/job-joy/article/202611297483d",
+    "quote": "서울대·연세대·고려대·한양대·동국대·국민대·숙명여대 등 7곳에서 총학생회장이 공석이었다."
+   }
+  ],
+  "confidence": "없음",
+  "conflict": "",
+  "checked": "네이버 검색 3회, 숙대신보 기사 1건"
+ },
+ "29": {
+  "row": 29,
+  "school": "숭실대학교",
+  "status": "당선",
+  "sheet_note": "단선 SSUTAY 당선(84.17 %)·제67대",
+  "detail": "숭대시보(ssunews.net, 2026-11-23)는 11월 19일 개표가 완료됐고 단선으로 치른 총학 선거에서 'SSUTAY'가 제67대 총학에 당선됐다고 보도했다. 당선 선본은 12월 22일부터 임기를 시작한다. 숭실대 총동문회 게시판(2026-11-13)에도 단독 출마 인터뷰가 있다.",
+  "council_no": "제67대",
+  "slate": "SSUTAY(함께 이어갈 숭실의 곁에, SSUTAY)",
+  "president": "안초희(법학·24)",
+  "vice": "강대욱(정치외교·23), 박서연(글로벌미디어·25)",
+  "candidates": "단독",
+  "vote_period": "~2026-11-19 개표 완료(투표 기간 미확인)",
+  "result_date": "2026-11-19",
+  "turnout": "",
+  "approval": "6,450표 중 찬성 5,429표, 득표율 84.17 %",
+  "next_step": "2026-12-22 임기 시작(제66대 박충만 회장 후임)",
+  "sources": [
+   {
+    "type": "학내언론",
+    "where": "숭대시보",
+    "date": "2026-11-23",
+    "url": "http://www.ssunews.net/news/articleView.html?idxno=12297",
+    "quote": "‘SSUTAY’가 당선됐다. 안초희(법학·24) 정후보와 강대욱(정치외교·23), 박서연(글로벌미디어·25) 부후보는"
+   },
+   {
+    "type": "학교공지",
+    "where": "숭실대 총동문회 게시판",
+    "date": "2026-11-13",
+    "url": "https://alumnus.ssu.ac.kr/cmnt/45472/boardInfo.do?bidx=1027865",
+    "quote": "이번 선거에는 ‘함께 이어갈 숭실의 곁에, SSUTAY’ 선거운동본부(이하 선본)가 단독 출마했다."
+   }
+  ],
+  "confidence": "2차(언론)",
+  "conflict": "",
+  "checked": "숭대시보 기사 원문, 총동문회 게시 원문, naver_q"
+ },
+ "30": {
+  "row": 30,
+  "school": "연세대학교",
+  "status": "투표 예정",
+  "sheet_note": "제58대 3자 경선(파란·Y-not·WAVE)·투표 12/1~3",
+  "detail": "연세춘추 2026-11-22: 신촌·국제캠 제58대 총학생회 선거가 12월 1~3일 진행되며 선본 파란·Y-not·WAVE 세 곳이 11-18 입후보 등록 마감. 2026-11-29 기사도 '오는 12월 1일(화)부터 시작되는 제58대 총학생회 선거'로 서술. 중선관위(@yonsei_election)는 11-30 Y-not·WAVE에 주의 3회 누적 경고장을 게시(게시기간 11.30~12.2). 2025-12 제58대 선거는 당선 무효·무산, 올해 4월 보궐선거도 무산돼 같은 기수를 다시 뽑는 선거. 11-30 현재 투표 시작 전.",
+  "council_no": "제58대(재선거)",
+  "slate": "파란 / Y-not / WAVE",
+  "president": "",
+  "vice": "",
+  "candidates": "파란(정 김민수·부 김도현), Y-not(정 배현주·부 이승종), WAVE(정 차민형·부 김현식)",
+  "vote_period": "2026-12-01~2026-12-03",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "투표율 50% 미달 시 최대 이틀 연장(연세춘추 11-22)",
+  "sources": [
+   {
+    "type": "학내언론",
+    "where": "연세춘추",
+    "date": "2026-11-22",
+    "url": "http://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33757",
+    "quote": "오는 12월 1~3일 신촌·국제캠 제58대 총학생회(아래 총학) 선거가 진행된다."
+   },
+   {
+    "type": "학내언론",
+    "where": "연세춘추",
+    "date": "2026-11-29",
+    "url": "https://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33795",
+    "quote": "오는 12월 1일(화)부터 시작되는 제58대 총학생회(아래 총학) 선거에 출마한 세 선거운동본부(아래 선본)(<파란>·<Y-not>·<WAVE>)"
+   },
+   {
+    "type": "인스타",
+    "where": "@yonsei_election",
+    "date": "2026-11-30",
+    "url": "https://www.instagram.com/p/DgWAdQPSUqu/",
+    "quote": "대상선본: Y-not 경고사유: 주의 3회 누적 게시기간: 2026.11.30.-12.2."
+   },
+   {
+    "type": "인스타",
+    "where": "@yonsei_election",
+    "date": "2026-11-30",
+    "url": "https://www.instagram.com/p/DgWAan2Suel/",
+    "quote": "대상선본: WAVE 경고사유: 주의 3회 누적 게시기간: 2026.11.30.-12.2."
+   }
+  ],
+  "confidence": "2차(언론)",
+  "conflict": "",
+  "checked": "연세춘추 33757·33795·33791·33809 원문, @yonsei_election 경고장 2건 직접 열람, @iybs1959(정책토론회 11-24)·@yonseichunchu·@yonsei_studentcouncil 자료집. 중선관위 투표 일정 공고 이미지는 직접 확인 못 함."
+ },
+ "31": {
+  "row": 31,
+  "school": "이화여자대학교",
+  "status": "당선",
+  "sheet_note": "단독 E-ffect 당선(찬성 97.2 %)",
+  "detail": "이대학보가 2026-11-26 '[속보] 이펙트, 찬성 득표율 97.2%로 제59대 총학생회 당선'을 게시했고 11-29 정리 기사에서 투표율 54.7 %로 수정 표기했다. 투표는 11-24~25 이틀간이며 연장 투표 없이 개표 요건을 충족했다. 선본 등록 기사(11-15)는 정수연 정후보·황지수 부후보 단독 출마로 적었다.",
+  "council_no": "제59대",
+  "slate": "E-ffect(이펙트)",
+  "president": "정수연",
+  "vice": "황지수",
+  "candidates": "단독",
+  "vote_period": "2026-11-24~25",
+  "result_date": "2026-11-26",
+  "turnout": "54.7 % (8,153/14,893; 11-26 속보는 54.6 %)",
+  "approval": "97.2 % (찬성 7,921·반대 120·무효 112)",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "학내언론",
+    "where": "이대학보",
+    "date": "2026-11-29",
+    "url": "https://inews.ewha.ac.kr/news/articleView.html?idxno=75977",
+    "quote": "‘이펙트’(E-ffect)가 제59대 총학생회로 당선됐다. 찬성표는 97.2%에 달했다."
+   },
+   {
+    "type": "학내언론",
+    "where": "이대학보",
+    "date": "2026-11-26",
+    "url": "https://inews.ewha.ac.kr/news/articleView.html?idxno=75945",
+    "quote": "선거는 24일~25일 이틀간 오전9시부터 오후7시까지 단과대학별 기표소에서 진행됐다."
+   },
+   {
+    "type": "학내언론",
+    "where": "이대학보",
+    "date": "2026-11-15",
+    "url": "https://inews.ewha.ac.kr/news/articleView.html?idxno=75878",
+    "quote": "제59대 총학생회 선거운동본부로 ‘이펙트’가 단독 출마했다."
+   }
+  ],
+  "confidence": "2차(언론)",
+  "conflict": "투표율 54.6 %(11-26 속보) vs 54.7 %(11-29 기사). 같은 매체, 후자가 나중 판.",
+  "checked": "이대학보 기사 3건 원문, 자료집(@ewhaweekly 11-30 게시물 OCR)"
+ },
+ "32": {
+  "row": 32,
+  "school": "장로회신학대학교",
+  "status": "확인 불가",
+  "sheet_note": "2026-11 선거 게시물·기사 없음(제44대 온정 사업보고만)",
+  "detail": "@puts_onjeong(제44대 총학 온정)의 11월 게시물은 사업보고뿐이며 선거 낱말이 없음. 네이버 기사에도 이번 선거 정보 없음.",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@puts_onjeong",
+    "date": "2026-11-29",
+    "url": "https://www.instagram.com/p/DgU4qiAz7PV/",
+    "quote": "제44대 총학생회 온정 사업보고 (OCR)"
+   }
+  ],
+  "confidence": "없음",
+  "conflict": "",
+  "checked": "@puts_onjeong, 네이버 1회"
+ },
+ "33": {
+  "council_no": "제69대",
+  "slate": "ON:DO",
+  "president": "김태양",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "2026-11-17~18",
+  "result_date": "2026-11-18(확정 11-20)",
+  "turnout": "58.48 %(7,403명/12,659명)",
+  "approval": "찬성 약 91.64 %(6,784명)",
+  "next_step": "",
+  "conflict": "다빈치캠 제69대 'WAVE' 기사(idxno=44122)는 다른 캠퍼스라 제외. 부후보 이름은 기사에 없음.",
+  "row": 33,
+  "school": "중앙대학교",
+  "status": "당선",
+  "sheet_note": "서울캠 단독 ON:DO 당선(찬성 91.64 %)",
+  "detail": "중대신문은 2026-11-23 기사에서 11/18 합동 개표식 결과 제69대 서울캠 총학 단일 후보 ON:DO가 당선됐고 11/20 이의신청 없이 확정됐다고 보도했다. 투표는 11/17~18.",
+  "sources": [
+   {
+    "type": "학내언론",
+    "where": "중대신문",
+    "date": "2026-11-23",
+    "url": "https://news.cauon.net/news/articleView.html?idxno=44151",
+    "quote": "제69대 서울캠 총학생회 선거에 단일 후보로 출마한 ‘ON:DO’ 선거운동본부가 찬성 약 91.64%(6784명)로 당선됐다."
+   }
+  ],
+  "confidence": "2차(언론)",
+  "checked": "중대신문 기사 원문"
+ },
+ "34": {
+  "row": 34,
+  "school": "총신대학교",
+  "status": "확인 불가",
+  "sheet_note": "2026-11 선거 정보 없음(확인 불가)",
+  "detail": "2026-11 뉴스·웹문서와 인스타(@csu_eli, 총신대 ELI 총학생회 비상특별위원회, 선거 낱말 없음)에서 이번 총학 선거 공고·결과를 찾지 못함. 11-20 게시물은 문화예술패스 안내. 비상특별위원회 체제로 보이는 계정만 확인(현 총학 맥락).",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@csu_eli",
+    "date": "2026-11-20",
+    "url": "https://www.instagram.com/p/Df88Eg6vHGc/",
+    "quote": "총신대학교 ELI 총학생회 비상특별위원회"
+   }
+  ],
+  "confidence": "없음",
+  "conflict": "",
+  "checked": "@csu_eli 최신 6건(1건 직접 확인), 네이버 검색 2회"
+ },
+ "35": {
+  "row": 35,
+  "school": "추계예술대학교",
+  "status": "확인 불가",
+  "sheet_note": "이번 선거 정보 없음(현 43대 청파)",
+  "detail": "@cheongpa.cufa(제43대 총학 '청파') 2026-11 게시물 2건(11-02, 11-11)에 선거 낱말이 없다. 네이버 추가 검색에서도 이번 선거 기사가 없다.",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [],
+  "confidence": "없음",
+  "conflict": "",
+  "checked": "@cheongpa.cufa 게시물 목록(OCR), 네이버 '추계예대 총학생회 선거'"
+ },
+ "36": {
+  "row": 36,
+  "school": "한국방송통신대학교",
+  "status": "확인 불가",
+  "sheet_note": "전체 총학 정보 없음·지역 총학만(충북 12/18~21 투표)",
+  "detail": "학교 지역대학 공지 게시판에서 2027년도 지역 총학 선거 공고만 확인됐다(강원 제45대 당선확정공고 2026-11-11, 충북 제47대 선거 공고 11-19·재공고 11-27, 경기·제주 제45대 선거 공고). 학교 전체 단위 총학 선거 정보는 찾지 못했다. 충북 재공고 기준 입후보 등록 12/4까지, 투표 12/18~21.",
+  "council_no": "(지역) 충북 제47대·강원 제45대·경기 제45대·제주 제45대",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "충북 2026-12-18~21",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "충북 재공고(후보 미확정)",
+  "sources": [
+   {
+    "type": "학교공지",
+    "where": "방송대 충북총학생회",
+    "date": "2026-11-27",
+    "url": "https://www.knou.ac.kr/bbs/regional/2359/823581/artclView.do",
+    "quote": "제 47 대 충북총학생회장 선거일정을 다음과 같이 재공고 합니다 ."
+   },
+   {
+    "type": "학교공지",
+    "where": "방송대 강원총학생회",
+    "date": "2026-11-11",
+    "url": "https://ece.knou.ac.kr/bbs/regional/2359/821986/artclView.do",
+    "quote": "2027년도 제45대 총학생회장의 당선결과를 다음과 같이 공고합니다."
+   }
+  ],
+  "confidence": "없음",
+  "conflict": "",
+  "checked": "방송대 지역대학 공지 게시판(충북·강원), 네이버 검색 1회"
+ },
+ "37": {
+  "row": 37,
+  "school": "한국성서대학교",
+  "status": "당선",
+  "sheet_note": "단독 황다애·안은서 당선(96.60 %)·제43대",
+  "detail": "@wish42_가 2026-11-26 '제43대 선거관리위원회 안내문'(개표 결과)을 게시했다. 단일 후보 총학생회 회장 황다애(성서학과 3)·부회장 안은서(영유아보육학과 2)가 득표율 96.60 %로 당선, 유권자 861명 중 501명 투표(58.18 %), 찬성 484·반대 8·무효 9. 11-17 게시물은 후보자 공청회 2026-11-24 공고.",
+  "council_no": "제43대",
+  "slate": "",
+  "president": "황다애",
+  "vice": "안은서",
+  "candidates": "단독",
+  "vote_period": "",
+  "result_date": "2026-11-26",
+  "turnout": "58.18 %(501/861)",
+  "approval": "찬성 484명(96.60 %), 반대 8명, 무효 9명",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@wish42_",
+    "date": "2026-11-26",
+    "url": "https://www.instagram.com/p/DgL-s8SybXh/",
+    "quote": "총학생회 회 장 황다애 성서학과 3 / 96.60% 당선"
+   },
+   {
+    "type": "인스타",
+    "where": "@wish42_",
+    "date": "2026-11-17",
+    "url": "https://www.instagram.com/p/Df1o6zfSMOm/",
+    "quote": "제43대 한국성서대학교 선거관리위원회 총학생회 후보자 공정회"
+   }
+  ],
+  "confidence": "1차(중선관위·총학 공식 게시물)",
+  "conflict": "OCR은 유권자 '8619'였으나 이미지 원본은 861명(501/861=58.18 %)이다. 투표 기간은 이미지에 없음.",
+  "checked": "@wish42_ 게시물 이미지 직접 확인"
+ },
+ "38": {
+  "row": 38,
+  "school": "한국예술종합학교",
+  "status": "투표 중",
+  "sheet_note": "제31대 단선·전자투표 11/30~12/2 18:30",
+  "detail": "@karts_studentunion이 2026-11-24 게시한 제31대 중앙선거관리위원회 안내 이미지: 투표일 11.30(월) 10:00~12.2(수) 18:30, 전자투표(문자로 개별 링크 전송), 투표권자는 총학생회 회원(재학생), 성립 기준은 학내 구성원 45% 이상 투표. 11-21 공청회 안내 게시물에 '단선인 관계로, 합동유세 없이 개별유세로 진행'. 11-30이 투표 기간 첫날이고 결과 공고는 아직 없음.",
+  "council_no": "제31대",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "단독(선본명 미확인)",
+  "vote_period": "2026-11-30 10:00~2026-12-02 18:30",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "투표율 45% 이상이어야 선거 성립",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@karts_studentunion",
+    "date": "2026-11-24",
+    "url": "https://www.instagram.com/p/DgHDQ71xxSq/",
+    "quote": "투표일 11.30(월)10:00 12.2(수)18:30 전자투표(*문자로 개별 링크 전송)"
+   },
+   {
+    "type": "인스타",
+    "where": "@karts_studentunion",
+    "date": "2026-11-21",
+    "url": "https://www.instagram.com/p/Df_fCOVkb_A/",
+    "quote": "*단선인 관계로, 합동유세 없이 개별유세로 진행됩니다."
+   }
+  ],
+  "confidence": "1차(중선관위·총학 공식 게시물)",
+  "conflict": "",
+  "checked": "@karts_studentunion 자료집·이미지 2건 직접 열람, 네이버 후보(관련 기사 없음)"
+ },
+ "39": {
+  "row": 39,
+  "school": "한국외국어대학교",
+  "status": "확인 불가",
+  "sheet_note": "서울캠 총학 선거 정보 없음(단대 선거만)",
+  "detail": "서울캠퍼스 중선관위 @hufs_vote(제61대)의 11-26~11-30 게시물은 사범대·서양어대학·동아리연합회 선관위 결정문과 회의록이고 총학생회 선거 일정·후보·결과는 없다. @hufsstudent(제60대 '선명') 11월 게시물에도 선거 공지가 없다. 서양어대학 투표율 오기재 결정문(11-28) 등으로 단과대 선거는 진행·종료된 것으로 확인되나 총학 선거는 못 찾았다.",
+  "council_no": "제61대(중선관위 기수; 총학은 현 제60대 '선명')",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@hufs_vote",
+    "date": "2026-11-28",
+    "url": "https://www.instagram.com/p/DgRilfBu_Ii/",
+    "quote": "[261128-01] 서양어대학 선거관리위원회 투표율 오기재에 따른 사과문 작성 권고의 건"
+   },
+   {
+    "type": "인스타",
+    "where": "@hufs_vote",
+    "date": "2026-11-30",
+    "url": "https://www.instagram.com/p/DgWGx9yzG2d/",
+    "quote": "[261130-01] 동아리연합회 선거관리위원회에 대한 중앙선거관리위원회 권고사항 이행 요구의 건"
+   }
+  ],
+  "confidence": "없음",
+  "conflict": "",
+  "checked": "@hufs_vote 6개 게시물, @hufsstudent, naver_q 3회"
+ },
+ "40": {
+  "row": 40,
+  "school": "한국체육대학교",
+  "status": "당선",
+  "sheet_note": "단독 이룸 당선(찬성 93.19 %)·제49대",
+  "detail": "KNSU 미디어가 2026-11-24 제6대 중선관위 당선 공고를 인용해 제49대 총학생회장단 '이룸' 당선을 보도함. 11-17~18 온라인 단독 출마, 투표율 53.45 %(1,248/2,335), 찬성 1,163표(93.19 %). 임기 2027-01-01~12-31.",
+  "council_no": "제49대",
+  "slate": "이룸",
+  "president": "김상민(스포츠산업 22)",
+  "vice": "김민석(체육 24)",
+  "candidates": "단독",
+  "vote_period": "2026-11-17~18",
+  "result_date": "2026-11-24 이전(당선 공고)",
+  "turnout": "53.45 %",
+  "approval": "93.19 %",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "학내언론",
+    "where": "KNSU 미디어",
+    "date": "2026-11-24",
+    "url": "https://news.knsu.ac.kr/news/articleView.html?idxno=2479",
+    "quote": "단독 출마해 찬성률 93.19%로 당선됐다"
+   },
+   {
+    "type": "인스타",
+    "where": "@knsu_stu",
+    "date": "2026-11-23",
+    "url": "https://www.instagram.com/p/DgE9I8EyjTV/",
+    "quote": "제49대 총학생회 집행부 단원 모집공고 (OCR)"
+   }
+  ],
+  "confidence": "2차(언론)",
+  "conflict": "",
+  "checked": "KNSU 미디어 기사 2479, @knsu_vote(2022 이후 게시 없음), @knsu_stu"
+ },
+ "41": {
+  "council_no": "제42대(추정, 출처에 없음)",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "2026-11-25~26",
+  "result_date": "2026-11-28",
+  "turnout": "전체 58.76 %(11/26 23:00 기준)",
+  "approval": "",
+  "next_step": "",
+  "conflict": "총학 단독/경선·선본명·당선자 미확인. 중앙기구 당선 공고가 총학 포함인지는 이미지만으로 확정 불가.",
+  "row": 41,
+  "school": "한성대학교",
+  "status": "당선",
+  "sheet_note": "총선거 11/25~26·중앙기구 당선 공고(총학 명단 미확인)",
+  "detail": "총대의원회 계정(@hansung_council)이 2026-11-28 '2026 11월 총선거 당선 공고 [중앙기구]' 이미지를 게시했다. 총선거 투표는 11/25~26이고 최종 투표율 58.76 %다. 중앙기구에 총학생회가 포함되나 해당 이미지에 총학 선본명·후보 이름이 없어 총학 당선자는 확인하지 못했다.",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@hansung_council",
+    "date": "2026-11-28",
+    "url": "https://www.instagram.com/p/DgRkaP4BUuE/",
+    "quote": "2026 11월 총선거 당선 공고 [ 중앙기구 ]"
+   },
+   {
+    "type": "인스타",
+    "where": "@hansung_council",
+    "date": "2026-11-27",
+    "url": "https://www.instagram.com/p/DgNYWKUhCXh/",
+    "quote": "최종 투표율 11/25(수) - 11/26(목) 전체 투표율 58.76"
+   },
+   {
+    "type": "학교공지",
+    "where": "한성대 학생복지팀",
+    "date": "2026-11-25",
+    "url": "https://www.hansung.ac.kr/hansung/6172/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaGFuc3VuZyUyRjIxMjclMkYyMjYyNjclMkZhcnRjbFZpZXcuZG8lM0Y%3D",
+    "quote": "투표기간 및 방법 : 온/오프라인으로 진행 11/25(수) ~ 11/26(목), 2일간"
+   }
+  ],
+  "confidence": "정황(간접)",
+  "checked": "@hansung_council, @hansung_student(11월 게시물에 선거 없음), 학교 공지"
+ },
+ "42": {
+  "row": 42,
+  "school": "한양대학교(서울)",
+  "status": "개표 대기",
+  "sheet_note": "제54대 비대위·정기선거 11/25 투표·결과 미확인",
+  "detail": "@hy_stu(제54대 총학 비대위) 11-25 게시물 3건: '2027년 한양대학교 학생자치기구 정기선거 투표율 현황'(11:00·13:16·17:00 기준)을 중앙선거관리위원회가 게시. 투표가 11-25에 진행 중이었으나 총학 후보·투표 마감·결과는 게시물·기사에서 찾지 못함. 11-29 게시물은 비대위 중앙운영위 결과 보고·기말고사 간식행사로 비대위 체제 지속.",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "2026-11-25 투표 진행 중(마감 미확인)",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "결과 미확인. 총학 후보 출마 여부도 미확인",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@hy_stu",
+    "date": "2026-11-25",
+    "url": "https://www.instagram.com/p/DgKEGH7TREC/",
+    "quote": "2027년 한양대학교 학생자치기구 정기선거 학생자치기구 선거 투표율 현황 2026-11-25 17:00 기준"
+   },
+   {
+    "type": "인스타",
+    "where": "@hy_stu",
+    "date": "2026-11-29",
+    "url": "https://www.instagram.com/p/DgUVR0zTle9/",
+    "quote": "한양대학교 제54대 총학생회 비상대책위원회 중앙운영위원회 결과 보고"
+   }
+  ],
+  "confidence": "정황(간접)",
+  "conflict": "시트 기존 '선거 무산'은 올해 현 총학 체제(제54대 비대위) 근거일 수 있고, 이번 정기선거 총학 후보 여부는 확인 못함.",
+  "checked": "@hy_stu 최근 6건(이미지 3건 직접 확인), 네이버 검색 4회, 한경 매거진 기사"
+ },
+ "43": {
+  "row": 43,
+  "school": "홍익대학교",
+  "status": "당선",
+  "sheet_note": "단독 N:TRY 당선(찬성 92.56 %)·투표 11/25~26",
+  "detail": "홍익대 중앙선거관리위원회(@hiu_vote)가 2026-11-27 22:26 '2027학년도 단결홍익 총선거 당선인 확정 공고'를 올렸다. 총학생회 단선 선본 N:TRY 김 빈·박주현이 찬성 3,668표(92.56%), 투표율 46.20%로 당선이다. 투표는 11-25~26이다(서울캠퍼스 대상).",
+  "council_no": "제61대(현 제60대 태양, 번호는 출처에 없음)",
+  "slate": "N:TRY",
+  "president": "김 빈(경영24, 3학년)",
+  "vice": "박주현(회화23, 4학년)",
+  "candidates": "단독(찬반 투표)",
+  "vote_period": "2026-11-25~26",
+  "result_date": "2026-11-26 당선 공고, 11-27 확정 공고",
+  "turnout": "46.20%(선거인 8,577명·투표 3,963명)",
+  "approval": "찬성 3,668표(92.56%)·반대 136표(3.43%)·기권 159표(4.01%)",
+  "next_step": "2027 임기 시작",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@hiu_vote",
+    "date": "2026-11-27",
+    "url": "https://www.instagram.com/p/DgPyO2oxEpi/",
+    "quote": "2027학년도 단결홍익 총선거 당선인 확정 공고"
+   },
+   {
+    "type": "학내언론",
+    "where": "홍대신문",
+    "date": "2026-11-25",
+    "url": "http://hiupress.hongik.ac.kr/news/articleView.html?idxno=12140",
+    "quote": "오는 25일(수)부터 26일(목)까지 2027 단결홍익 총선거가 치러질 예정이다."
+   },
+   {
+    "type": "학내언론",
+    "where": "홍대신문",
+    "date": "2026-11",
+    "url": "http://hiupress.hongik.ac.kr/news/articleView.html?idxno=12126",
+    "quote": "'2027 단결홍익 총선거 정책토론회'가 개최됐다"
+   }
+  ],
+  "confidence": "1차(중선관위·총학 공식 게시물)",
+  "conflict": "대수 '제61대'는 현 총학이 제60대 태양이라는 계정 표시명에서 계산한 값이고 공고 이미지에는 대수가 없다.",
+  "checked": "@hiu_vote(11-26·11-27 이미지 직접 확인), @hiu_student_council, 홍대신문 기사 2건"
+ },
+ "44": {
+  "row": 44,
+  "school": "동양미래대학교(전문대)",
+  "status": "당선",
+  "sheet_note": "단독 기호1 박수호·박세은 당선(92.47 %)",
+  "detail": "동양미래대 선관위 공고(2026-11-16 작성, 11-17 수정)에 따르면 2027년 학생임원 선거를 11/11~13에 치러 투표율 45.10 %(1,156/2,563), 총학생회장 박수호(컴퓨터소프트웨어공학과)·부회장 박세은(빅데이터경영과) 기호 1번이 찬성 1,069명(92.47 %)으로 당선됐다.",
+  "council_no": "",
+  "slate": "기호 1번",
+  "president": "박수호",
+  "vice": "박세은",
+  "candidates": "단독",
+  "vote_period": "2026-11-11~13",
+  "result_date": "2026-11-16",
+  "turnout": "45.10 %(1,156명/2,563명)",
+  "approval": "92.47 %(1,069명)",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "학교공지",
+    "where": "동양미래대 선관위",
+    "date": "2026-11-16",
+    "url": "https://www.dongyang.ac.kr/dmu/4904/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGZG11JTJGNjc3JTJGMjUyMTM1JTJGYXJ0Y2xWaWV3LmRvJTNG",
+    "quote": "2027 년 학생임원 ( 총학생회장 , 총학생부회장 , 학과대표 ) 선거 결과 공고"
+   }
+  ],
+  "confidence": "1차(중선관위·총학 공식 게시물)",
+  "conflict": "",
+  "checked": "학교 공지, @dmu_hanultari(선거 게시물 없음)"
+ },
+ "45": {
+  "row": 45,
+  "school": "명지전문대학",
+  "status": "확인 불가",
+  "sheet_note": "2026-11 선거 정보 확인 불가·명지대 통합 추진",
+  "detail": "확인된 총학 계정이 없고 네이버 뉴스·웹문서에서 명지전문대 2027년도 총학 선거 기사를 찾지 못했다. 통합: 명지대 통합 홈페이지에 '통합추진위원회 현황(2025.04.01.일자)'(위원에 명지전문대 총학생회장·부회장 포함)과 '통합 학사구조, 행정조직 최종(안)' 공지가 있고, 통합 완료 여부는 확인하지 못했다.",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "학교공지",
+    "where": "명지대 통합추진위원회 현황",
+    "date": "2025-04-01",
+    "url": "https://www.mju.ac.kr/mj/8610/subview.do",
+    "quote": "명지대학교 및 명지전문대학 통합추진위원회 현황(2025.04.01.일자)"
+   }
+  ],
+  "confidence": "없음",
+  "conflict": "",
+  "checked": "naver_q 3회, 웹검색, mju.ac.kr 통합 페이지"
+ },
+ "46": {
+  "row": 46,
+  "school": "배화여자대학교(전문대)",
+  "status": "선거운동 중",
+  "sheet_note": "제42대 후보자 확정 공고(11/16)·투표 일정 미확인",
+  "detail": "배화여대 공지사항에 '2027학년도 제42대 총학생회장 후보자 확정 공고'가 등록일 2026-11-16로 게시됨(제목과 등록일만 확인, 본문·첨부는 가져오지 못함). 이에 앞서 '후보자 모집 공고' 게시글이 있음(bIdx=1493910, 등록일 미확인). 후보자 이름·투표 일정·결과는 확인하지 못함. 총학 인스타 계정 못 찾음.",
+  "council_no": "제42대",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "학교공지",
+    "where": "배화여자대학교 공지사항",
+    "date": "2026-11-16",
+    "url": "https://www.baewha.ac.kr/bbs/boardView.do?bsIdx=707&bIdx=1493945&menuId=2804",
+    "quote": "배화여자대학교 2027학년도 제42대 총학생회장 후보자 확정 공고"
+   }
+  ],
+  "confidence": "1차(중선관위·총학 공식 게시물)",
+  "conflict": "후보가 단독인지 복수인지, 투표가 이미 끝났는지 본문을 못 봐 확인 못 함. 라벨은 '후보 확정, 투표 일정 미확인' 기준.",
+  "checked": "배화여대 공지 확정 공고(제목·등록일만), naver_q '배화여대 총학생회 선거'"
+ },
+ "47": {
+  "row": 47,
+  "school": "삼육보건대학교(전문대)",
+  "status": "확인 불가",
+  "sheet_note": "2026-11 선거 정보 없음",
+  "detail": "자료집에 확인된 계정이 없고 네이버 11월 결과는 국회의원 인터뷰의 지역구 언급뿐이다. naver_q 추가 검색에서도 선거 기사가 없었다.",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [],
+  "confidence": "없음",
+  "conflict": "",
+  "checked": "자료집, naver_q '삼육보건대 총학생회 선거'"
+ },
+ "48": {
+  "row": 48,
+  "school": "서울여자간호대학교(전문대)",
+  "status": "확인 불가",
+  "sheet_note": "2026-11 선거 정보 확인 불가",
+  "detail": "자료집에 확인된 학생회 계정·학내 언론이 없고 네이버 결과에도 해당 학교 기사가 없음.",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [],
+  "confidence": "없음",
+  "conflict": "",
+  "checked": "자료집만"
+ },
+ "49": {
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "conflict": "",
+  "row": 49,
+  "school": "서일대학교(전문대)",
+  "status": "확인 불가",
+  "sheet_note": "확인 불가(2026-11 자료 없음)",
+  "detail": "@seoil_42(총학)의 2026-11 게시물 2건과 @seoil_press에 선거 관련 내용이 없고, 네이버 검색 결과도 없었다.",
+  "sources": [],
+  "confidence": "없음",
+  "checked": "@seoil_42, @seoil_press, naver_q '서일대 총학생회 선거'"
+ },
+ "50": {
+  "row": 50,
+  "school": "숭의여자대학교(전문대)",
+  "status": "확인 불가",
+  "sheet_note": "학생회 계정·기사 못 찾음(확인 불가)",
+  "detail": "학교 공식 계정 외 학생회·학내 언론 계정을 찾지 못했고, 2026-11 뉴스·웹문서에도 숭의여대 총학 선거 정보가 없음.",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [],
+  "confidence": "없음",
+  "conflict": "",
+  "checked": "네이버 검색 2회, 자료집 계정 목록(학생회 계정 없음)"
+ },
+ "51": {
+  "row": 51,
+  "school": "인덕대학교(전문대)",
+  "status": "확인 불가",
+  "sheet_note": "이번 선거 정보 없음",
+  "detail": "@induk_38(총학생회) 2026-11 게시물은 11-01 '11月 학사일정' 이미지 1건이고 선거 낱말이 없다. 네이버 추가 검색에서도 이번 선거 기사가 없다(자료집 기사 후보는 인하대 관련).",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [],
+  "confidence": "없음",
+  "conflict": "",
+  "checked": "@induk_38(11-01 이미지 직접 확인), 네이버 '인덕대 총학생회 선거'"
+ },
+ "52": {
+  "row": 52,
+  "school": "한양여자대학교(전문대)",
+  "status": "당선",
+  "sheet_note": "제51대 '여울' 당선(찬성 50.33 %, 11/19 개표)",
+  "detail": "@hywu_ieum(제50대 이음 총학)은 2026-11-20 '차기 제51대 총학생회장단 선거 개표 결과 안내'를 올렸다. 11/19 개표 결과 총 투표 604표, 찬성 304표(50.33 %), 반대 299표(49.5 %)로 '여울' 총학생회가 최종 당선됐다.",
+  "council_no": "제51대",
+  "slate": "여울",
+  "president": "박예슬",
+  "vice": "이루신",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "2026-11-19",
+  "turnout": "",
+  "approval": "찬성 304표(50.33 %), 반대 299표(49.5 %), 총 604표",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@hywu_ieum",
+    "date": "2026-11-20",
+    "url": "https://www.instagram.com/p/Df8jJO_MPTW/",
+    "quote": "투표자의 과반수 이상 찬성으로 ‘여울’ 총학생회가 최종 당선 되었습니다."
+   }
+  ],
+  "confidence": "1차(중선관위·총학 공식 게시물)",
+  "conflict": "이미지의 찬성 304+반대 299=603표로 총 604표와 1표 차이.",
+  "checked": "@hywu_ieum"
+ }
+}

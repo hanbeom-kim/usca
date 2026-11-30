@@ -1,0 +1,225 @@
+[
+ {
+  "row": 2,
+  "school": "감리교신학대학교",
+  "status": "확인 불가",
+  "sheet_note": "2026-11 선거 정보 없음(확인 불가)",
+  "detail": "2026-11 네이버 뉴스·웹문서에서 감신대 총학 선거 공고·결과를 찾지 못함. 인스타 계정 미확인. 10-29 채플 기사에 현 총학생회장 이주형 학우 언급만 있음(현 총학 맥락).",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "학교공지",
+    "where": "mtu.ac.kr",
+    "date": "2026-10-29",
+    "url": "https://www.mtu.ac.kr/mtu/board/view.do?mexpand=1&mId=147&brdIdx=717",
+    "quote": "총학생회 회장 이주형 학우의 기도가 이어졌다"
+   }
+  ],
+  "confidence": "없음",
+  "conflict": "",
+  "checked": "네이버 검색 3회, mtu.ac.kr 채플 기사 요약, 인스타 계정 없음"
+ },
+ {
+  "row": 10,
+  "school": "동국대학교(서울)",
+  "status": "당선",
+  "sheet_note": "동력 단독 당선(찬성 97.53 %)·제59대",
+  "detail": "동국대 서울 제59대 총학 선거: 동대신문 아닌 동국미디어 11-28 보도에 따르면 11-24~26 투표, 11-26 개표에서 총학 선본 '동력'이 찬성 97.53 %로 당선. 11-19 동국미디어는 정후보 전호빈, 11-28 기사는 부회장 당선인 전채희를 적음. 현 총학은 제58대 비상대책위 체제.",
+  "council_no": "제59대",
+  "slate": "동력",
+  "president": "전호빈(불교학부 24)",
+  "vice": "전채희(광고홍보 25)",
+  "candidates": "",
+  "vote_period": "2026-11-24~26(연장: 26일 20:30까지)",
+  "result_date": "2026-11-26",
+  "turnout": "",
+  "approval": "97.53 %",
+  "next_step": "당선 확정(당선인 임기 개시 전)",
+  "sources": [
+   {
+    "type": "학내언론",
+    "where": "동국미디어",
+    "date": "2026-11-28",
+    "url": "https://www.donggukmedia.com/news/articleView.html?idxno=86069",
+    "quote": "총학생회 선본 ‘동력’은 찬성 득표율 97.53%로 당선됐다."
+   },
+   {
+    "type": "학내언론",
+    "where": "동국미디어",
+    "date": "2026-11-19",
+    "url": "https://www.donggukmedia.com/news/articleView.html?idxno=86000",
+    "quote": "정 후보자 전호빈(불교학부 24) 학우"
+   },
+   {
+    "type": "인스타",
+    "where": "@donggukstuco",
+    "date": "2026-11-16",
+    "url": "https://www.instagram.com/p/DfymSvESLOn/",
+    "quote": "동국대학교 제59대 총학생회 선거운동본부 동력"
+   }
+  ],
+  "confidence": "2차(학내언론)",
+  "conflict": "동대신문(donggukin.or.kr) 21595·21596의 '총학 무효·제43대 도약'은 '원효관·한의과대학' 등으로 보아 경주(WISE)캠퍼스 기사이며 서울 대상 아님.",
+  "checked": "@donggukstuco, 동국미디어 3건 원문, 동대신문 2건 원문"
+ },
+ {
+  "row": 18,
+  "school": "서울교육대학교",
+  "status": "확인 불가",
+  "sheet_note": "시트 '당선' 근거 못 찾음·11월 선거 정보 없음",
+  "detail": "2026-11 뉴스·웹문서에서 2027학년도 서울교대 총학 선거 공고·결과를 찾지 못함. 계정·학보 사이트도 찾지 못함(추측 handle 프로필 없음). 시트 '당선'의 근거는 확인되지 않았고, 11월 기사에는 현 총학생회장(이문의)이 교대련 의장으로 등장할 뿐임(현 총학 맥락).",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "뉴스",
+    "where": "newsstore",
+    "date": "",
+    "url": "https://www.newsstore.co.kr/detail.php?number=106174",
+    "quote": "이문의 전교련 의장"
+   }
+  ],
+  "confidence": "없음",
+  "conflict": "시트 '당선' vs 이번 선거 근거 없음.",
+  "checked": "네이버 검색 4회, 1단계 추측 handle(프로필 없음), newsstore 기사"
+ },
+ {
+  "row": 26,
+  "school": "성신여자대학교",
+  "status": "무산",
+  "sheet_note": "제38대 2차 재선거 무산·3월 3차 재선거",
+  "detail": "성신여대 학보 11-16 보도: 제38대 총학 제2차 재선거(11-23 예정)가 최종 후보 등록 없이 무산(중앙선관위 11-11 공지). 총학 선거 3회 연속 무산. 제3차 재선거는 2027-03 학과(부) 보궐선거와 함께 예정, 그때까지 비대위 체제.",
+  "council_no": "제38대",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "(무산) 2026-11-23 예정이었음",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "제3차 재선거 2027-03 예정, 그전까지 중앙비상대책위원회가 총학 역할",
+  "sources": [
+   {
+    "type": "학내언론",
+    "where": "성신학보",
+    "date": "2026-11-16",
+    "url": "http://hakbo.sungshin.ac.kr/news/articleView.html?idxno=1655",
+    "quote": "총학생회 선거가 세 차례 연속 무산되며 총학생회 공백이 1년 이상 이어질 전망"
+   },
+   {
+    "type": "인스타",
+    "where": "@sungshinchonghak",
+    "date": "2026-11-29",
+    "url": "https://www.instagram.com/p/DgUDewOz0MB/",
+    "quote": "2027 학생회 선거 연장투표 개표 불가 단위"
+   }
+  ],
+  "confidence": "2차(학내언론)",
+  "conflict": "",
+  "checked": "성신학보 원문, @sungshinchonghak(11-29 학과 투표 연장 게시물 확인), 네이버 검색"
+ },
+ {
+  "row": 34,
+  "school": "총신대학교",
+  "status": "확인 불가",
+  "sheet_note": "2026-11 선거 정보 없음(확인 불가)",
+  "detail": "2026-11 뉴스·웹문서와 인스타(@csu_eli, 총신대 ELI 총학생회 비상특별위원회, 선거 낱말 없음)에서 이번 총학 선거 공고·결과를 찾지 못함. 11-20 게시물은 문화예술패스 안내. 비상특별위원회 체제로 보이는 계정만 확인(현 총학 맥락).",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@csu_eli",
+    "date": "2026-11-20",
+    "url": "https://www.instagram.com/p/Df88Eg6vHGc/",
+    "quote": "총신대학교 ELI 총학생회 비상특별위원회"
+   }
+  ],
+  "confidence": "없음",
+  "conflict": "",
+  "checked": "@csu_eli 최신 6건(1건 직접 확인), 네이버 검색 2회"
+ },
+ {
+  "row": 42,
+  "school": "한양대학교(서울)",
+  "status": "개표 대기",
+  "sheet_note": "제54대 비대위·정기선거 11/25 투표·결과 미확인",
+  "detail": "@hy_stu(제54대 총학 비대위) 11-25 게시물 3건: '2027년 한양대학교 학생자치기구 정기선거 투표율 현황'(11:00·13:16·17:00 기준)을 중앙선거관리위원회가 게시. 투표가 11-25에 진행 중이었으나 총학 후보·투표 마감·결과는 게시물·기사에서 찾지 못함. 11-29 게시물은 비대위 중앙운영위 결과 보고·기말고사 간식행사로 비대위 체제 지속.",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "2026-11-25 투표 진행 중(마감 미확인)",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "결과 미확인. 총학 후보 출마 여부도 미확인",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@hy_stu",
+    "date": "2026-11-25",
+    "url": "https://www.instagram.com/p/DgKEGH7TREC/",
+    "quote": "2027년 한양대학교 학생자치기구 정기선거 학생자치기구 선거 투표율 현황 2026-11-25 17:00 기준"
+   },
+   {
+    "type": "인스타",
+    "where": "@hy_stu",
+    "date": "2026-11-29",
+    "url": "https://www.instagram.com/p/DgUVR0zTle9/",
+    "quote": "한양대학교 제54대 총학생회 비상대책위원회 중앙운영위원회 결과 보고"
+   }
+  ],
+  "confidence": "정황(간접)",
+  "conflict": "시트 기존 '선거 무산'은 올해 현 총학 체제(제54대 비대위) 근거일 수 있고, 이번 정기선거 총학 후보 여부는 확인 못함.",
+  "checked": "@hy_stu 최근 6건(이미지 3건 직접 확인), 네이버 검색 4회, 한경 매거진 기사"
+ },
+ {
+  "row": 50,
+  "school": "숭의여자대학교(전문대)",
+  "status": "확인 불가",
+  "sheet_note": "학생회 계정·기사 못 찾음(확인 불가)",
+  "detail": "학교 공식 계정 외 학생회·학내 언론 계정을 찾지 못했고, 2026-11 뉴스·웹문서에도 숭의여대 총학 선거 정보가 없음.",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [],
+  "confidence": "없음",
+  "conflict": "",
+  "checked": "네이버 검색 2회, 자료집 계정 목록(학생회 계정 없음)"
+ }
+]

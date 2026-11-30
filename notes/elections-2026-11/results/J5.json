@@ -1,0 +1,232 @@
+[
+ {
+  "row": 6,
+  "school": "고려대학교",
+  "status": "무산",
+  "sheet_note": "제56대 2차 재선거 무산(고대답게 자격 박탈)·3차 3월",
+  "detail": "고대신문 2026-11-27 기사: 제56대 서울총학생회장단 2차 재선거가 단독 선본 '고대답게(정후보=노민영)'의 후보 자격 박탈로 무산. 중선관위가 선전물 수량 미허가를 이유로 경고 5회를 부과했고 2026-11-24 제29차 회의에서 재심의 기각(찬성 11·반대 1)으로 확정. 중비대위장단 임기는 12-18 종료, 3차 재선거는 2027년 3월 예정, 비대위 체제는 내년까지 지속.",
+  "council_no": "제56대(2차 재선거)",
+  "slate": "고대답게",
+  "president": "노민영",
+  "vice": "",
+  "candidates": "고대답게 단독",
+  "vote_period": "",
+  "result_date": "2026-11-24(무산 확정)",
+  "turnout": "",
+  "approval": "",
+  "next_step": "3차 재선거 2027년 3월 예정. 중비대위장단 임기 12-18 종료 후 차기 중비대위장 선출·재구성",
+  "sources": [
+   {
+    "type": "학내언론",
+    "where": "고대신문",
+    "date": "2026-11-27",
+    "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51917",
+    "quote": "제56대 서울총학생회장단 2차 재선거가 선거운동본부(이하 ‘선본’) ‘고대답게(정후보=노민영)’의 후보 자격 박탈로 무산됐다."
+   },
+   {
+    "type": "학내언론",
+    "where": "고대신문",
+    "date": "2026-11-27",
+    "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51917",
+    "quote": "3차 재선거는 내년 3월에 치러질 예정이다."
+   },
+   {
+    "type": "학내언론",
+    "where": "고대신문 석탑춘추",
+    "date": "2026-11-28",
+    "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=51946",
+    "quote": "서울총학생회장단 선거가 또다시 무산됐소."
+   }
+  ],
+  "confidence": "2차(언론)",
+  "conflict": "",
+  "checked": "고대신문 51917·51946 원문, 자료집(@ku_studentunion·@kubs_ku·@kunews_ 최근 게시물 중 서울총학 선거 공지 없음; 단과대·독립학부 동시선거 11-30~12-02는 대상 아님)"
+ },
+ {
+  "row": 14,
+  "school": "상명대학교",
+  "status": "확인 불가",
+  "sheet_note": "서울캠 총학 선거 정보 없음(단과대 본선거만)",
+  "detail": "서울캠퍼스 학생회 소식 게시판(s_student.do)에는 2027학년도 단과대학 학생회 본선거 개표 결과 공고(11-27)·당선자 확정 공고(11-30)·선본 주의 및 경고(11-30) 제목만 있고 총학생회 선거 게시물은 찾지 못함(본문은 가져오지 못해 제목만 확인). @smu_wave는 '서울캠퍼스 제47대 총학생회[공명]'으로 최근 게시물이 2025-12-31이며, @smu_hanul_41st(제41대 '한울')의 2026-11 게시물에는 선거 낱말이 없음. 2027학년도 당선 확정 공고(articleNo=770743)는 '학생회 소식(천안캠퍼스)' 게시판 글이라 대상 아님.",
+  "council_no": "",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "학교공지",
+    "where": "상명대 학생회 소식(서울캠퍼스) 게시판",
+    "date": "2026-11-30",
+    "url": "https://www.smu.ac.kr/lounge/campus/s_student.do?mode=view&articleNo=770748",
+    "quote": "[중앙선거관리위원회] 2027학년도 단과대학 학생회 본선거 당선자 확정 공고"
+   },
+   {
+    "type": "학교공지",
+    "where": "상명대 학생회 소식(천안캠퍼스) 게시판",
+    "date": "",
+    "url": "https://www.smu.ac.kr/kor/life/autonomousOrganization2.do?mode=view&articleNo=770743",
+    "quote": "2027년도 학생자치기구 당선 확정 공고"
+   }
+  ],
+  "confidence": "없음",
+  "conflict": "@smu_hanul_41st와 @smu_wave 중 서울캠퍼스 계정: 계정명 표시상 @smu_wave가 '서울캠퍼스 제47대'로 명시, @smu_hanul_41st는 캠퍼스 표시 없음(제41대). 천안캠퍼스 게시판에 '2027년도 학생자치기구 당선 확정 공고'가 있어 한울이 천안 쪽일 가능성은 있으나 근거 문서는 못 찾음.",
+  "checked": "서울캠 학생회 소식 게시판 제목 3건, 천안캠 게시판 770743(본문 없음), @smu_hanul_41st·@smu_wave 자료집, naver_q '상명대 총학생회 선거'"
+ },
+ {
+  "row": 22,
+  "school": "서울여자대학교",
+  "status": "당선",
+  "sheet_note": "제57대 '포커스' 단독 당선(찬성 87.9 %·투표율 52.4 %)",
+  "detail": "서울여대학보 731호(2026-11-30): 2027 학생자치기구 선거가 11-17~20 치러졌고 제57대 총학생회 학생회장단 선본 '포커스'가 누적 3,993표 가운데 87.9% 찬성률로 당선. 총학생회 투표율 52.4%. 2년 만의 총학생회 선본 출마(제56대는 비대위). 11-16 인터뷰에 정후보 서희진(디지털미디어23)·부후보 정빛나(사회복지25).",
+  "council_no": "제57대",
+  "slate": "포커스",
+  "president": "서희진",
+  "vice": "정빛나",
+  "candidates": "포커스 단독",
+  "vote_period": "2026-11-17~2026-11-20",
+  "result_date": "2026-11-20 전후(기사 2026-11-30)",
+  "turnout": "52.4%",
+  "approval": "87.9%",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "학내언론",
+    "where": "서울여대학보",
+    "date": "2026-11-30",
+    "url": "http://swupress.swu.ac.kr/news/articleView.html?idxno=13536",
+    "quote": "제57대 총학생회 학생회장단 선본 ‘포커스’(이하 포커스)는 누적 3,993표 가운데 87.9%의 찬성률을 기록하며 당선됐다."
+   },
+   {
+    "type": "학내언론",
+    "where": "서울여대학보",
+    "date": "2026-11-16",
+    "url": "http://swupress.swu.ac.kr/news/articleView.html?idxno=13520",
+    "quote": "서희진 정후보(디지털미디어23)와 정빛나 부후보(사회복지25)"
+   }
+  ],
+  "confidence": "2차(언론)",
+  "conflict": "기사에 '단독'이라는 낱말은 없음(출마 총학 선본이 포커스 하나로 서술됨). 총학 인스타 계정은 못 찾음.",
+  "checked": "서울여대학보 13536·13520 원문, 자료집(인스타 계정 없음)"
+ },
+ {
+  "row": 30,
+  "school": "연세대학교",
+  "status": "투표 예정",
+  "sheet_note": "제58대 3자 경선(파란·Y-not·WAVE)·투표 12/1~3",
+  "detail": "연세춘추 2026-11-22: 신촌·국제캠 제58대 총학생회 선거가 12월 1~3일 진행되며 선본 파란·Y-not·WAVE 세 곳이 11-18 입후보 등록 마감. 2026-11-29 기사도 '오는 12월 1일(화)부터 시작되는 제58대 총학생회 선거'로 서술. 중선관위(@yonsei_election)는 11-30 Y-not·WAVE에 주의 3회 누적 경고장을 게시(게시기간 11.30~12.2). 2025-12 제58대 선거는 당선 무효·무산, 올해 4월 보궐선거도 무산돼 같은 기수를 다시 뽑는 선거. 11-30 현재 투표 시작 전.",
+  "council_no": "제58대(재선거)",
+  "slate": "파란 / Y-not / WAVE",
+  "president": "",
+  "vice": "",
+  "candidates": "파란(정 김민수·부 김도현), Y-not(정 배현주·부 이승종), WAVE(정 차민형·부 김현식)",
+  "vote_period": "2026-12-01~2026-12-03",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "투표율 50% 미달 시 최대 이틀 연장(연세춘추 11-22)",
+  "sources": [
+   {
+    "type": "학내언론",
+    "where": "연세춘추",
+    "date": "2026-11-22",
+    "url": "http://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33757",
+    "quote": "오는 12월 1~3일 신촌·국제캠 제58대 총학생회(아래 총학) 선거가 진행된다."
+   },
+   {
+    "type": "학내언론",
+    "where": "연세춘추",
+    "date": "2026-11-29",
+    "url": "https://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33795",
+    "quote": "오는 12월 1일(화)부터 시작되는 제58대 총학생회(아래 총학) 선거에 출마한 세 선거운동본부(아래 선본)(<파란>·<Y-not>·<WAVE>)"
+   },
+   {
+    "type": "인스타",
+    "where": "@yonsei_election",
+    "date": "2026-11-30",
+    "url": "https://www.instagram.com/p/DgWAdQPSUqu/",
+    "quote": "대상선본: Y-not 경고사유: 주의 3회 누적 게시기간: 2026.11.30.-12.2."
+   },
+   {
+    "type": "인스타",
+    "where": "@yonsei_election",
+    "date": "2026-11-30",
+    "url": "https://www.instagram.com/p/DgWAan2Suel/",
+    "quote": "대상선본: WAVE 경고사유: 주의 3회 누적 게시기간: 2026.11.30.-12.2."
+   }
+  ],
+  "confidence": "2차(언론)",
+  "conflict": "",
+  "checked": "연세춘추 33757·33795·33791·33809 원문, @yonsei_election 경고장 2건 직접 열람, @iybs1959(정책토론회 11-24)·@yonseichunchu·@yonsei_studentcouncil 자료집. 중선관위 투표 일정 공고 이미지는 직접 확인 못 함."
+ },
+ {
+  "row": 38,
+  "school": "한국예술종합학교",
+  "status": "투표 중",
+  "sheet_note": "제31대 단선·전자투표 11/30~12/2 18:30",
+  "detail": "@karts_studentunion이 2026-11-24 게시한 제31대 중앙선거관리위원회 안내 이미지: 투표일 11.30(월) 10:00~12.2(수) 18:30, 전자투표(문자로 개별 링크 전송), 투표권자는 총학생회 회원(재학생), 성립 기준은 학내 구성원 45% 이상 투표. 11-21 공청회 안내 게시물에 '단선인 관계로, 합동유세 없이 개별유세로 진행'. 11-30이 투표 기간 첫날이고 결과 공고는 아직 없음.",
+  "council_no": "제31대",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "단독(선본명 미확인)",
+  "vote_period": "2026-11-30 10:00~2026-12-02 18:30",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "투표율 45% 이상이어야 선거 성립",
+  "sources": [
+   {
+    "type": "인스타",
+    "where": "@karts_studentunion",
+    "date": "2026-11-24",
+    "url": "https://www.instagram.com/p/DgHDQ71xxSq/",
+    "quote": "투표일 11.30(월)10:00 12.2(수)18:30 전자투표(*문자로 개별 링크 전송)"
+   },
+   {
+    "type": "인스타",
+    "where": "@karts_studentunion",
+    "date": "2026-11-21",
+    "url": "https://www.instagram.com/p/Df_fCOVkb_A/",
+    "quote": "*단선인 관계로, 합동유세 없이 개별유세로 진행됩니다."
+   }
+  ],
+  "confidence": "1차(중선관위·총학 공식 게시물)",
+  "conflict": "",
+  "checked": "@karts_studentunion 자료집·이미지 2건 직접 열람, 네이버 후보(관련 기사 없음)"
+ },
+ {
+  "row": 46,
+  "school": "배화여자대학교(전문대)",
+  "status": "선거운동 중",
+  "sheet_note": "제42대 후보자 확정 공고(11/16)·투표 일정 미확인",
+  "detail": "배화여대 공지사항에 '2027학년도 제42대 총학생회장 후보자 확정 공고'가 등록일 2026-11-16로 게시됨(제목과 등록일만 확인, 본문·첨부는 가져오지 못함). 이에 앞서 '후보자 모집 공고' 게시글이 있음(bIdx=1493910, 등록일 미확인). 후보자 이름·투표 일정·결과는 확인하지 못함. 총학 인스타 계정 못 찾음.",
+  "council_no": "제42대",
+  "slate": "",
+  "president": "",
+  "vice": "",
+  "candidates": "",
+  "vote_period": "",
+  "result_date": "",
+  "turnout": "",
+  "approval": "",
+  "next_step": "",
+  "sources": [
+   {
+    "type": "학교공지",
+    "where": "배화여자대학교 공지사항",
+    "date": "2026-11-16",
+    "url": "https://www.baewha.ac.kr/bbs/boardView.do?bsIdx=707&bIdx=1493945&menuId=2804",
+    "quote": "배화여자대학교 2027학년도 제42대 총학생회장 후보자 확정 공고"
+   }
+  ],
+  "confidence": "1차(중선관위·총학 공식 게시물)",
+  "conflict": "후보가 단독인지 복수인지, 투표가 이미 끝났는지 본문을 못 봐 확인 못 함. 라벨은 '후보 확정, 투표 일정 미확인' 기준.",
+  "checked": "배화여대 공지 확정 공고(제목·등록일만), naver_q '배화여대 총학생회 선거'"
+ }
+]
