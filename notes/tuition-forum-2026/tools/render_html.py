@@ -81,6 +81,9 @@ def render(md, prefix):
         if s.startswith('-- '): want_list('dot', 'ul', 'dot'); o.append('<li class="sub">%s</li>' % inline(s[3:])); continue
         if s.startswith('- '): want_list('dot', 'ul', 'dot'); o.append('<li>%s</li>' % inline(s[2:])); continue
         if s.startswith('[] '): want_list('chk', 'ul', 'chk'); o.append('<li>%s</li>' % inline(s[3:])); continue
+        mk = re.match(r'^([가나다라마바사아자차카타파하]\.)\s+(.*)$', s)
+        if mk:
+            want_list('num', 'ul', 'numl'); o.append('<li class="sub"><span class="n">%s</span><span>%s</span></li>' % (mk.group(1), inline(mk.group(2)))); continue
         mm = re.match(r'^(\d+\.)\s+(.*)$', s)
         if mm:
             want_list('num', 'ul', 'numl'); o.append('<li><span class="n">%s</span><span>%s</span></li>' % (mm.group(1), inline(mm.group(2)))); continue
@@ -137,7 +140,7 @@ ul.dot li.sub{padding-left:32px;font-size:15.5px;color:var(--fg-2)}
 ul.dot li.sub::before{left:18px;width:7px;height:1.5px;border-radius:0;top:.85em;background:var(--muted)}
 ul.chk li{position:relative;padding-left:24px;margin:0 0 6px;font-size:15.5px}
 ul.chk li::before{content:"";position:absolute;left:2px;top:.38em;width:12px;height:12px;border:1.5px solid var(--muted);border-radius:2px}
-ul.numl li{display:flex;gap:8px;margin:0 0 6px} ul.numl .n{color:var(--accent);font-weight:700;min-width:1.4em;font-variant-numeric:tabular-nums}
+ul.numl li{display:flex;gap:8px;margin:0 0 6px} ul.numl li.sub{padding-left:22px} ul.numl .n{color:var(--accent);font-weight:700;min-width:1.4em;font-variant-numeric:tabular-nums}
 .tbl{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0 16px;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
 table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.55}
 th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
@@ -145,6 +148,7 @@ tr:last-child th,tr:last-child td{border-bottom:0}
 thead th{background:var(--head);font-weight:700;white-space:nowrap}
 tbody th[scope=row],table.kv th{font-weight:700;color:var(--fg);width:28%;background:transparent}
 table.kv th{width:30%}
+table.grid tbody th[scope=row]{width:auto;min-width:4.5em}
 table.wide{min-width:38rem}
 td,th{font-variant-numeric:tabular-nums}
 a{color:var(--accent);text-underline-offset:2px}
@@ -155,12 +159,11 @@ footer{margin-top:48px;font-size:13px;color:var(--muted);border-top:1px solid va
 @media (prefers-reduced-motion: reduce){*{scroll-behavior:auto!important}}
 """
 page = ('<title>2026 등록금포럼 기획안 v2</title>\n<meta name="claude:viewport-fit-sides" content="cover">\n'
-        '<style>\n' + fonts + '\n' + CSS + '</style>\n' + toc + '\n'
-        '<div class="page">\n<header class="doc"><p class="eyebrow">전국총학생회협의회 · 보완본 검토용</p>'
-        '<h1>%s</h1><p class="sub">%s</p><dl class="meta">%s</dl></header>\n'
-        '<p class="part" data-toc="off">보완 요지</p>\n%s\n'
-        '<p class="part" data-toc="off">기획안 v2 전문</p>\n%s\n'
-        '<footer>원본 서식 docx는 Drive claude/usca/out에 있다. 이 페이지는 같은 원고에서 만든 읽기용 사본이다.</footer>\n</div>\n'
-        ) % (inline(vh['title']), inline(vh['sub']), cover, mbody, vbody)
+        + '<style>\n' + fonts + '\n' + CSS + '</style>\n' + toc + '\n'
+        + '<div class="page">\n<header class="doc"><p class="eyebrow">전국총학생회협의회 · 보완본 검토용</p>'
+        + '<h1>' + inline(vh['title']) + '</h1><p class="sub">' + inline(vh['sub']) + '</p><dl class="meta">' + cover + '</dl></header>\n'
+        + '<p class="part" data-toc="off">보완 요지</p>\n' + mbody + '\n'
+        + '<p class="part" data-toc="off">기획안 v2 전문</p>\n' + vbody + '\n'
+        + '<footer>원본 서식 docx는 Drive claude/usca/out에 있다. 이 페이지는 같은 원고에서 만든 읽기용 사본이다.</footer>\n</div>\n')
 open(out, 'w', encoding='utf-8').write(page)
 print('ok', out, len(page))

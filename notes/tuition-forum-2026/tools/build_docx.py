@@ -282,6 +282,8 @@ while i < len(lines):
         out_els.append(marker_para('bullet', '•', s[2:]))
     elif s.startswith('[] '):
         out_els.append(marker_para('check', '□', s[3:]))
+    elif re.match(r'^[가나다라마바사아자차카타파하]\.\s', s):
+        out_els.append(marker_para('num', s[:2], s[3:].strip(), level=1))
     elif re.match(r'^\d+\.\s', s):
         m = re.match(r'^(\d+\.)\s+(.*)$', s)
         out_els.append(marker_para('num', m.group(1), m.group(2)))
