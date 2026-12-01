@@ -107,8 +107,18 @@ def text_rpr(p):
     rs = [r for r in p.iter(q('r')) if r.find('w:t', NS) is not None]
     return copy.deepcopy(rs[-1].find('w:rPr', NS)) if rs else None
 
+def keep_next(p):
+    ppr = p.find('w:pPr', NS)
+    kn = ppr.find('w:keepNext', NS)
+    if kn is None:
+        kn = etree.Element(q('keepNext')); ppr.insert(0, kn)
+    kn.set(q('val'), '1')
+    return p
+
 def fill_para(key, text, force_bold=False):
     p = clone(key)
+    if key in ('h1', 'h2', 'case', 'note'):
+        keep_next(p)
     base = text_rpr(p)
     for r in list(p):
         if r.tag in (q('r'), q('hyperlink')):

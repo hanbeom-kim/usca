@@ -1,9 +1,10 @@
 # STATUS — usca
 
-마지막 갱신: 2026-11-30 19:10 KST — 서울권역 학생회장 연락처 후보 v1 전달(휴대폰 15개교 17 건·대체 창구 11 건, Drive out `2026-11-30_서울권역_연락처후보_v1.xlsx`).
-현재 단계: 연락처 v1 완료. 남은 확인: 서경대 개표 결과(11-30 19:08 기준 미게시)·본문 미확인 4 건(`notes/contacts-2026-11/RESULT_summary.md`). 정관 쪽은 그대로(집행부 게시·결정 회의 12/14(안) 뒤 통합안 v3).
+마지막 갱신: 2026-12-01 12:52 KST — 「2026 등록금포럼 기획안」 v2(재건 2026-11-24 초안을 결 유지하며 디벨롭) 완료. docx(원본 서식) Drive out `2026-12-01_등록금포럼_기획안_v2.docx`(1FR9_sy3CH9-2PJEQ7rAzTyNrNO1MN7-S), 폰 읽기 페이지 https://claude.ai/artifact/Q77rNhmRTydTkUwDgjoA7v (원본 `docs/tuition-forum-2026/`, 재빌드 `notes/tuition-forum-2026/tools/build_all.sh`·`render_html.py`).
+현재 단계: 기획안 v2 전달. 다음: 집행부 결정(12. 4. 무산교 비대위원장 초청·대리 참석·사전 모임 방식·광역시 배정·입법예고 의견서 제출), 재건 공유(메시지 초안 `docs/tuition-forum-2026/2026-12-01_재건_공유메시지_초안.txt`), 팀 피드백 오면 같은 빌더로 v3. 연락처·정관 쪽은 아래 목록 그대로.
 
 ## 진행 중
+- [ ] 등록금포럼 기획안: 팀 피드백 반영 v3, 입법예고 의견서 초안(골자는 붙임 8 가, 12. 4. 결정 시), 초청 공문 초안(붙임 4 골자 → official-letter, 12. 3.~4.), 고등교육법 제11조 원문(2026. 11. 20. 시행판)·개정령 시행일 확인, 학교별 진단 카드 데이터(대학알리미 지표 정의·메뉴) — `docs/tuition-forum-2026/`
 - [ ] 연락처 보강: 서경대 개표 결과·연세대(12/3)·한예종(12/3) 당선자 확정 뒤 재검색, 본문 미확인 4 건 재확인(`notes/contacts-2026-11/RESULT_summary.md`, 도구 `tools/run.py`)
 
 ## 다음
@@ -32,6 +33,7 @@
 - [ ] Drive `claude/usca/in`에 첫 재료 올리기
 
 ## 완료
+- [x] 2026-12-01 등록금포럼 기획안 v2: 조사 sonnet 4 → 뼈대(메인) → 본문·붙임 opus 2 → 반박 검토 opus(꼭 11·권장 29) → 수정 opus → docx(원본 XML 복제, 45쪽: 본문 18·붙임 21) + 폰 페이지. 원본 docx는 Drive in `2026-11-24_등록금포럼_기획안_원본_재건.docx`
 - [x] 2026-11-30 서울권역 학생회장 연락처 후보 v1: 검색 148 건 → 판정(opus)·인스타 본문 확인 → 엑셀(Drive out 1PZQ6nGkuZ2PGU0nTVjGcdmEc3-auWNhB). 번호는 저장소 밖
 - [x] 2026-11-30 서울권역 2027년도 총학생회장단 선거 현황 조사: 인스타 계정 92개(로그인 없이 공개 임베드로 최근 게시물 이미지·작성일), 네이버 11월 기사, 학내 언론 원문 → 판정(sonnet 8) → 반박 검토(opus 2)·보충 조사(sonnet 2) → 엑셀 v1(원본 탭 유지, 서울권역 G열·상세 탭·기준 탭 추가)
 - [x] 2026-11-23 ~ 11-25 정관·세부 규정 개정 문서 정비: 원문 14종·작업 지침 반입, 통합안 v2(정리 사항 30건), 하위 규범 12종 v2(정관 인용 번호 변환), 신구조문 대비표 v1(아티팩트 8KT1WQ8V6FwFko4EC3bi73, Drive docx `18iEh5j86Y6WHms5VHlpYv0y-uEUohljm`), 집행부 결정 요청서·사실 확인 요청서·카톡 v2(Drive `1BDswLgCXrii0YufZmzlLgWXwFLJatRdt`·`1_QGDPaMNv9tqUi1PF7vmv2gaXrxBkG6H`), 법률 검토 의뢰서 v2(Drive `14dHQUIiduoCqHxNLpcvpEs12iBxx5pHB`), 전체 현황(아티팩트 SVGWcfNZ6QryMpUtyJFArM). CONTEXT.md 대체 안내
