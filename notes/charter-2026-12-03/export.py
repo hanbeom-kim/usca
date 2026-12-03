@@ -4,6 +4,7 @@
 # pdf: html(Pretendard 서브셋 내장) → Playwright 인쇄(A4, 쪽 번호)
 import html, io, json, os, re, subprocess, sys
 md_p, rows_p, font_p, out, day, ver = sys.argv[1:7]
+dver = sys.argv[7] if len(sys.argv) > 7 else ver   # 대비표 판 번호
 os.makedirs(out, exist_ok=True)
 WORK = os.path.join(out, '_work'); os.makedirs(WORK, exist_ok=True)
 
@@ -108,7 +109,7 @@ D = json.load(io.open(rows_p, encoding='utf-8'))
 rows = D['rows']
 t2 = '신구조문 대비표: 현행 강령·규약 → 정관 전부개정안(최종 작업본)'
 intro = ('<p>%s 초안 %s. 개정안 문언은 정관 최종 작업본 %s 기준입니다. 집행부 결정·사실 확인·법률 검토 전이라 문언이 바뀔 수 있고, 확정된 조문은 없습니다. '
-         '개정안 조 순서로 놓았고, 현행에 없던 조는 &lt;신설&gt;로 적었습니다. 현행 조의 일부만 옮겨 온 조에는 "일부"라고 적고 전문은 그 현행 조가 실린 행에 있습니다.</p>' % (day, ver, ver))
+         '개정안 조 순서로 놓았고, 현행에 없던 조는 &lt;신설&gt;로 적었습니다. 현행 조의 일부만 옮겨 온 조에는 "일부"라고 적고 전문은 그 현행 조가 실린 행에 있습니다.</p>' % (day, dver, ver))
 cols = '<colgroup><col style="width:38%"><col style="width:40%"><col style="width:22%"></colgroup>'
 body = []; last = None
 for r in rows:
@@ -130,9 +131,33 @@ p.new{color:#1f6b45;font-weight:700} p.refp{color:#555} .flag{background:#f6ead0
 '''
 page2 = '<!doctype html><html><head><meta charset="utf-8"><title>%s</title><style>%s</style></head><body><h1>%s</h1>%s%s</body></html>' % (t2, PRINT2, t2, intro, ''.join(body))
 hp2 = os.path.join(WORK, 'daebi_print.html'); io.open(hp2, 'w', encoding='utf-8').write(page2)
-base2 = '%s_정관개정_신구조문대비표_%s' % (day, ver)
+base2 = '%s_정관개정_신구조문대비표_%s' % (day, dver)
 to_pdf(hp2, os.path.join(out, base2 + '.pdf'), True, '신구조문 대비표')
 # docx: 같은 html을 pandoc으로(가로 서식)
 subprocess.run(['pandoc', '-f', 'html', '-t', 'docx', hp2, '--reference-doc', ref_l, '-o', os.path.join(out, base2 + '.docx')], check=True)
 for f in sorted(os.listdir(out)):
     if not f.startswith('_'): print(f, os.path.getsize(os.path.join(out, f)))
+
+# ---------- docx 후처리: 표 테두리·머리글 반복 ----------
+def finish_docx(path):
+    import docx
+    from docx.oxml.ns import qn
+    from docx.oxml import OxmlElement
+    d = docx.Document(path)
+    for tb in d.tables:
+        tblPr = tb._tbl.tblPr
+        b = tblPr.find(qn('w:tblBorders'))
+        if b is None:
+            b = OxmlElement('w:tblBorders'); tblPr.append(b)
+        for side in ('top', 'left', 'bottom', 'right', 'insideH', 'insideV'):
+            e = b.find(qn('w:' + side))
+            if e is None:
+                e = OxmlElement('w:' + side); b.append(e)
+            e.set(qn('w:val'), 'single'); e.set(qn('w:sz'), '4'); e.set(qn('w:space'), '0'); e.set(qn('w:color'), '888888')
+        if tb.rows:
+            trPr = tb.rows[0]._tr.get_or_add_trPr()
+            h = OxmlElement('w:tblHeader'); h.set(qn('w:val'), 'true'); trPr.append(h)
+    d.save(path)
+for f in (base + '.docx', base2 + '.docx'):
+    finish_docx(os.path.join(out, f))
+print('docx 표 테두리 처리 완료')
