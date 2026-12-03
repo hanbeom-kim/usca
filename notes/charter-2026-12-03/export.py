@@ -49,6 +49,7 @@ make_ref(ref_p, False); make_ref(ref_l, True)
 
 # ---------- 정관 md 전처리: 항·호·목을 문단으로, "1." 자동 목록 막기 ----------
 src = io.open(md_p, encoding='utf-8').read()
+src = src.split('\n## 작성자 메모')[0]   # 내부 메모는 배포본에서 뺀다
 src = src.split('\n## 부록(정관 본문이 아님)')[0] + ('\n\n## 부록(정관 본문이 아님)' + src.split('\n## 부록(정관 본문이 아님)', 1)[1] if '## 부록(정관 본문이 아님)' in src else '')
 lines = []
 for l in src.split('\n'):
