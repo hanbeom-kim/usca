@@ -43,12 +43,13 @@
   }
   .rule{width:44px;height:3px;background:var(--blue);margin:22px auto 34px}
   p{
-    margin:0 0 15px;
+    margin:0 0 15px; text-indent:1em;
     font-family:var(--body-font); font-weight:var(--body-weight);
     font-size:21px; line-height:1.7; letter-spacing:-.012em;
     text-align:justify; text-wrap:pretty;
   }
-  .ln{display:block;white-space:nowrap}
+  .ln{display:block;white-space:nowrap;text-indent:0}
+  .ln:first-child{text-indent:1em} /* 문단 첫 줄 1자 들여쓰기 */
   h2{
     margin:28px 0 11px;
     font-family:var(--serif); font-weight:700; font-size:22.5px; line-height:1.5;
