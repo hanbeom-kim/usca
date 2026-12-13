@@ -1,6 +1,7 @@
 # 세칙·규정 12 종(v2), 현행 강령·규약, 정관 통합안 v2를 docx로 내보낸다.
 # 정관 최종 작업본·대비표 docx는 notes/charter-2026-12-03/export.py가 만든다(같은 서식).
-# 사용: python3 -I export_docx.py <usca 루트> <출력 폴더> <날짜 YYYY-MM-DD>
+# 사용: python3 -I export_docx.py <usca 루트> <출력 폴더> <날짜 YYYY-MM-DD> [<docs/charter 기준 md> <이름>]
+#   md·이름을 주면 그 문서 하나만 만든다(예: 2026-12-13_정관통합안_v2_조문만.md 정관통합안_v2_조문만)
 import html, io, os, re, subprocess, sys
 import docx
 from docx.shared import Pt, Cm
@@ -110,6 +111,8 @@ def prep_current(src):
     return '\n'.join(out)
 
 
+if len(sys.argv) > 5:
+    DOCS = [(sys.argv[4], sys.argv[5])]
 ref = os.path.join(WORK, 'ref_portrait.docx'); make_ref(ref)
 for fn, name in DOCS:
     src = io.open(os.path.join(C, fn), encoding='utf-8').read()
