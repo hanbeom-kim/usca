@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>전총협 정관·세칙·규정 열람</title>
+<meta name="claude:search" content="전국총학생회협의회 정관 전부개정 최종 작업본, 신구조문 대비표, 현행 강령·규약, 세칙·규정 12 종 초안을 한 페이지에서 골라 읽는 문서 열람기. 위 막대에 지금 읽는 문서와 장이 보이고, 누르면 문서 목록·장 목차·조 번호 이동·주석 숨기기가 열린다. 법령집·규정집 뷰어처럼 생긴 흰 바탕 읽기용 페이지.">
+<style>
+/*FONT*/
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#e9e7f2);--muted:light-dark(#5d5a66,#a3a1b4);--line:light-dark(#e3e2ea,#262838);--surface:light-dark(#f5f5f9,#161827);--accent:light-dark(#1d2bd8,#8f9bff);--mark:light-dark(#fff1b8,#4a3f10);--bar:light-dark(rgba(255,255,255,.94),rgba(13,14,24,.94))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.72 "Pretendard",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--accent)}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-right)) calc(48px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+/* 위 막대 */
+#bar{position:fixed;top:0;left:0;right:0;z-index:20;background:var(--bar);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+#bar button{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:10px;width:100%;max-width:760px;margin:0 auto;min-height:48px;padding:6px max(16px,env(safe-area-inset-right)) 6px max(16px,env(safe-area-inset-left));cursor:pointer}
+#bar button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+#bar .doc{font-weight:700;font-size:14px;color:var(--accent);flex:none;max-width:45%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#bar .cur{flex:1;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#bar .n{font-size:13px;color:var(--muted);flex:none;font-variant-numeric:tabular-nums}
+#bar .ic{flex:none;width:18px;height:18px;border:1.5px solid currentColor;border-radius:4px;position:relative;color:var(--muted)}
+#bar .ic::before,#bar .ic::after{content:"";position:absolute;left:3px;right:3px;height:1.5px;background:currentColor;top:5px}#bar .ic::after{top:10px}
+#prog{height:2px;background:var(--accent);transform-origin:0 50%;transform:scaleX(0)}
+body{padding-top:calc(50px + env(safe-area-inset-top))}
+[id]{scroll-margin-top:calc(64px + env(safe-area-inset-top))}
+/* 패널 */
+#scrim{position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:21}
+#panel{position:fixed;z-index:22;top:calc(50px + env(safe-area-inset-top));left:0;right:0;margin:0 auto;max-width:760px;max-height:min(78vh,calc(100vh - 70px));overflow:auto;overscroll-behavior:contain;background:var(--bg);border:1px solid var(--line);border-top:0;border-radius:0 0 14px 14px;box-shadow:0 14px 36px rgba(0,0,0,.18);padding:12px max(16px,env(safe-area-inset-right)) 18px max(16px,env(safe-area-inset-left))}
+#panel[hidden],#scrim[hidden]{display:none}
+#panel h4{margin:14px 0 6px;font-size:13px;color:var(--muted);font-weight:600}
+#panel h4:first-child{margin-top:4px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tools form{display:flex;gap:6px;flex:1 1 220px}
+.tools input[type=text]{flex:1;font:inherit;font-size:16px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);min-height:44px}
+.btn{font:inherit;font-size:15px;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:light-dark(#fff,#0d0e18);font-weight:700}
+label.chk{display:flex;align-items:center;gap:8px;min-height:44px;font-size:15px;cursor:pointer}
+label.chk input{width:20px;height:20px;accent-color:var(--accent)}
+#msg{font-size:14px;color:#c2410c;min-height:0;margin:4px 0 0}
+#toc,#mini{list-style:none;margin:0;padding:0}
+#toc a,#mini a{display:block;padding:9px 10px;border-radius:8px;text-decoration:none;color:var(--ink);font-size:15px;line-height:1.45}
+#toc a[aria-current],#mini a[aria-current]{background:var(--surface);color:var(--accent);font-weight:700}
+#mini{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:2px}
+#mini a{font-size:14px;padding:8px 10px}
+/* 첫 화면 */
+#home h1{font-size:clamp(28px,7vw,40px);line-height:1.15;margin:28px 0 10px;letter-spacing:-.01em}
+.lede{color:var(--muted);margin:0 0 18px}
+.warn{border-left:3px solid var(--accent);background:var(--surface);padding:12px 14px;border-radius:0 10px 10px 0;font-size:15px;margin:0 0 8px}
+.warn b{color:var(--accent)}
+#home h3{font-size:15px;color:var(--muted);margin:26px 0 8px;font-weight:600}
+ul.docs{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+ul.docs a{display:block;padding:13px 2px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+ul.docs b{display:block;font-size:17px}
+ul.docs span{display:block;font-size:14px;color:var(--muted);line-height:1.5;margin-top:2px}
+ul.docs a:hover b{color:var(--accent)}
+/* 문서 */
+.dochead{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:18px 0 0;font-size:14px}
+.dochead a{min-height:44px;display:inline-flex;align-items:center}
+#rnote{margin-top:12px}
+#doc h1{font-size:clamp(24px,6vw,32px);line-height:1.25;margin:18px 0 14px}
+#doc h2{font-size:22px;line-height:1.35;margin:44px 0 14px;padding-top:14px;border-top:2px solid var(--ink)}
+#doc h3{font-size:18px;margin:30px 0 8px}
+#doc h4{font-size:16.5px;margin:22px 0 6px}
+#doc p{margin:0 0 12px}
+#doc p.art{margin:26px 0 6px;font-size:17px}
+#doc p.art strong,#doc h3[id]{color:var(--ink)}
+#doc blockquote{margin:12px 0 16px;padding:10px 14px;background:var(--surface);border-radius:10px;font-size:15px;line-height:1.65;color:var(--muted)}
+#doc blockquote p:last-child{margin-bottom:0}
+#doc blockquote.note{border-left:3px solid var(--line);border-radius:0 10px 10px 0;font-size:14.5px}
+body.hide-notes #doc blockquote.note{display:none}
+#doc ol,#doc ul{padding-left:1.5em;margin:0 0 12px}
+#doc li{margin:2px 0}
+#doc code{font-family:inherit;font-size:13.5px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1px 6px;color:var(--muted)}
+#doc pre{overflow-x:auto;white-space:pre-wrap;background:var(--surface);border:1px solid var(--line);padding:12px 14px;border-radius:10px;font-size:14px;line-height:1.6;margin:10px 0 18px}
+#doc pre code{border:0;background:none;padding:0;color:var(--ink);font-size:inherit}
+#doc hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+#doc mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 2px}
+#doc p.raw{font-size:16px}
+.scroll{overflow-x:auto;margin:10px 0 18px;-webkit-overflow-scrolling:touch}
+#doc table{border-collapse:collapse;font-size:14.5px;line-height:1.5;min-width:100%}
+#doc th,#doc td{border:1px solid var(--line);padding:7px 9px;vertical-align:top;text-align:left;min-width:7em}
+#doc th{background:var(--surface);font-weight:600}
+.flash{animation:fl 1.6s ease-out}
+@keyframes fl{0%{background:var(--mark)}100%{background:transparent}}
+@media (prefers-reduced-motion:reduce){.flash{animation:none}html{scroll-behavior:auto}}
+@media (max-width:600px){#doc table{font-size:13.5px}#doc th,#doc td{min-width:9em}}
+</style>
+</head>
+<body>
+<div id="bar"><button type="button" aria-expanded="false" aria-controls="panel"><span class="ic" aria-hidden="true"></span><span class="doc" id="bdoc">문서 목록</span><span class="cur" id="bcur"></span><span class="n" id="bn"></span></button><div id="prog"></div></div>
+<div id="scrim" hidden></div>
+<div id="panel" hidden role="dialog" aria-label="문서와 목차">
+  <h4>문서</h4>
+  <ul id="mini"></ul>
+  <div id="ptools" hidden>
+    <h4>조 번호로 이동</h4>
+    <div class="tools">
+      <form id="jump"><input type="text" id="jn" inputmode="text" placeholder="예: 12, 12의2" aria-label="조 번호"><button class="btn primary" type="submit">이동</button></form>
+      <label class="chk"><input type="checkbox" id="hn">[주] 주석 숨기기</label>
+    </div>
+    <p id="msg"></p>
+    <h4>목차</h4>
+    <ol id="toc"></ol>
+  </div>
+</div>
+
+<div class="wrap">
+<section id="home">
+  <h1>전총협 정관·세칙·규정 열람</h1>
+  <p class="lede">정관 개정 작업 문서 16 개를 한곳에서 읽습니다. 모두 확정 전 초안입니다. 위 막대를 누르면 어디서든 문서를 바꾸고, 장 목차를 열고, 조 번호로 바로 갑니다.</p>
+  <p class="warn"><b>조 번호가 두 판입니다.</b> 정관 최종 작업본(2026-12-03)은 57 조로 줄인 판입니다. 세칙·규정 12 종(2026-11-23 v2)은 그 전 판인 통합안 v2(129 조)를 기준으로 썼으므로, 규정 안의 "정관 제○조"는 통합안 v2 번호입니다. 세칙·규정은 최종 작업본에 맞춰 새로 만들 예정입니다.</p>
+  <p class="warn"><b>표지</b> [확인]은 사실 확인 뒤 채울 숫자·명칭, [법률 검토]는 변호사 확인이 필요한 곳, [선택]은 집행부가 아직 고르지 않은 대안입니다. [주]는 출처·설명이며 본문이 아닙니다.</p>
+  <!--DOCLIST-->
+</section>
+<section id="view" hidden>
+  <div class="dochead"><a href="#home">← 문서 목록</a></div>
+  <p class="warn" id="rnote" hidden><b>번호 주의</b> 이 규정의 "정관 제○조"는 통합안 v2(129 조) 번호입니다. 최종 작업본(57 조)과 다릅니다. 참고 묶음의 「정관 통합안 v2」에서 찾아 보세요.</p>
+  <article id="doc"></article>
+</section>
+</div>
+
+<!--TEMPLATES-->
+
+<script>
+{
+const names={/*NAMES*/};
+const $=s=>document.querySelector(s);
+const home=$('#home'),view=$('#view'),doc=$('#doc'),bar=$('#bar button'),panel=$('#panel'),scrim=$('#scrim');
+const bdoc=$('#bdoc'),bcur=$('#bcur'),bn=$('#bn'),prog=$('#prog'),toc=$('#toc'),mini=$('#mini'),msg=$('#msg');
+let cur='home',secs=[],idx=-1,saveT=0;
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+mini.innerHTML=Object.entries(names).map(([d,s])=>`<li><a href="#${d}" data-doc="${d}">${s}</a></li>`).join('');
+function headOf(s){const h=s.querySelector('h2');return h?h.textContent.trim():''}
+function show(id){
+  if(!names[id])id='home';
+  if(id===cur)return;
+  cur=id;
+  for(const a of mini.querySelectorAll('a'))a.toggleAttribute('aria-current',a.dataset.doc===id);
+  if(id==='home'){home.hidden=false;view.hidden=true;doc.replaceChildren();secs=[];$('#ptools').hidden=true;bdoc.textContent='문서 목록';bcur.textContent='';bn.textContent='';document.title='전총협 정관·세칙·규정 열람';window.scrollTo(0,0);onScroll();return}
+  const t=document.getElementById('t-'+id);
+  doc.replaceChildren(t.content.cloneNode(true));
+  home.hidden=true;view.hidden=false;$('#ptools').hidden=false;
+  $('#rnote').hidden=!/^r\d/.test(id);
+  bdoc.textContent=names[id];document.title=names[id]+' · 전총협 정관 열람';
+  secs=[...doc.querySelectorAll('section.level2')].filter(s=>headOf(s));
+  toc.innerHTML=secs.map((s,i)=>`<li><a href="#${id}" data-i="${i}">${headOf(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}</a></li>`).join('');
+  idx=-1;msg.textContent='';
+  const y=+store.get('pos-'+id)||0;
+  window.scrollTo(0,0);
+  requestAnimationFrame(()=>{window.scrollTo(0,y);onScroll()});
+}
+function setCur(i){
+  if(i===idx)return;idx=i;
+  bcur.textContent=i>=0?headOf(secs[i]):'';
+  bn.textContent=secs.length&&i>=0?`${i+1}/${secs.length}`:'';
+  for(const a of toc.querySelectorAll('a'))a.toggleAttribute('aria-current',+a.dataset.i===i);
+}
+let tick=false;
+function onScroll(){
+  if(tick)return;tick=true;
+  requestAnimationFrame(()=>{
+    tick=false;
+    const max=document.documentElement.scrollHeight-innerHeight;
+    prog.style.transform=`scaleX(${max>0?Math.min(1,scrollY/max):0})`;
+    if(cur==='home')return;
+    const line=bar.getBoundingClientRect().bottom+24;let i=-1;
+    for(let k=0;k<secs.length;k++){if(secs[k].getBoundingClientRect().top<=line)i=k;else break}
+    if(max-scrollY<4&&secs.length)i=secs.length-1;
+    setCur(i);
+    clearTimeout(saveT);const d=cur;saveT=setTimeout(()=>store.set('pos-'+d,String(Math.round(scrollY))),300);
+  });
+}
+function open(){panel.hidden=false;scrim.hidden=false;bar.setAttribute('aria-expanded','true');const a=panel.querySelector('#toc a[aria-current]')||panel.querySelector('#mini a[aria-current]');if(a&&!$('#ptools').hidden)a.scrollIntoView({block:'center'})}
+function close(){panel.hidden=true;scrim.hidden=true;bar.setAttribute('aria-expanded','false')}
+function go(el){if(!el)return;el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')}
+bar.addEventListener('click',()=>panel.hidden?open():close());
+scrim.addEventListener('click',close);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!panel.hidden){close();bar.focus()}});
+toc.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();close();go(secs[+a.dataset.i])});
+mini.addEventListener('click',e=>{if(e.target.closest('a'))close()});
+$('#jump').addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=$('#jn').value.replace(/\s/g,'');const m=v.match(/^제?(\d+)(?:조)?(?:의(\d+))?(?:조)?$/);
+  if(!m){msg.textContent='숫자로 적어 주세요. 예: 12, 12의2';return}
+  const el=document.getElementById(`${cur}-a${m[1]}`+(m[2]?`-${m[2]}`:''));
+  if(!el){msg.textContent=`이 문서에 제${m[1]}조${m[2]?'의'+m[2]:''}가 없습니다.`;return}
+  msg.textContent='';close();go(el);
+});
+const hn=$('#hn');
+hn.checked=store.get('hide-notes')==='1';document.body.classList.toggle('hide-notes',hn.checked);
+hn.addEventListener('change',()=>{document.body.classList.toggle('hide-notes',hn.checked);store.set('hide-notes',hn.checked?'1':'0')});
+addEventListener('scroll',onScroll,{passive:true});
+addEventListener('resize',onScroll);
+addEventListener('hashchange',()=>show(location.hash.slice(1)));
+cur='';show(location.hash.slice(1)||'home');
+}
+</script>
+</body>
+</html>
