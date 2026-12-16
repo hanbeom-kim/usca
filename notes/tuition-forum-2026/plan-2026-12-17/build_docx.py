@@ -360,7 +360,7 @@ class Builder:
                     add_inline(p, txt, TABLE_PT + 0.5, bold=True)
                 else:
                     cell_borders(c, top=line, bottom=line, left=line, right=line)
-                    center = schedule or ci == 0 or (ci == ncol - 1 and len(txt) <= 14)
+                    center = schedule or ci == 0 or ci == ncol - 1
                     para_fmt(p, line=1.3, align=WD_ALIGN_PARAGRAPH.CENTER if center else WD_ALIGN_PARAGRAPH.LEFT)
                     add_inline(p, txt, TABLE_PT, bold=False)
                 c.vertical_alignment = WD_CELL_VERTICAL_ALIGNMENT.CENTER
