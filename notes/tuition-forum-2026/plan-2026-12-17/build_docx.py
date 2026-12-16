@@ -18,8 +18,8 @@ FONT = "맑은 고딕"
 BLUE = RGBColor(0x2E, 0x54, 0xC9)
 NAVY = RGBColor(0x1F, 0x38, 0x64)
 GREY = RGBColor(0x59, 0x59, 0x59)
-BODY_PT = 11.5
-TABLE_PT = 10
+BODY_PT = 11
+TABLE_PT = 9.5
 
 
 def set_font(run, size=None, bold=None, color=None, underline=None, italic=None):
@@ -43,7 +43,7 @@ def set_font(run, size=None, bold=None, color=None, underline=None, italic=None)
         run.font.italic = italic
 
 
-def para_fmt(p, before=0, after=0, line=1.45, align=None, left=None, hanging=None):
+def para_fmt(p, before=0, after=0, line=1.38, align=None, left=None, hanging=None):
     pf = p.paragraph_format
     pf.space_before = Pt(before)
     pf.space_after = Pt(after)
@@ -171,6 +171,17 @@ class Builder:
         st.font.name = FONT
         st.font.size = Pt(BODY_PT)
         st.element.rPr.rFonts.set(qn("w:eastAsia"), FONT)
+        # 기본값: 한국어, 한글·숫자 사이 자동 간격 끔
+        dd = self.doc.styles.element.find(qn("w:docDefaults"))
+        lang = dd.find(".//" + qn("w:lang"))
+        if lang is not None:
+            lang.set(qn("w:eastAsia"), "ko-KR")
+            lang.set(qn("w:val"), "ko-KR")
+        ppr = dd.find(".//" + qn("w:pPrDefault")).find(qn("w:pPr"))
+        for tag in ("w:autoSpaceDE", "w:autoSpaceDN"):
+            e = OxmlElement(tag)
+            e.set(qn("w:val"), "0")
+            ppr.insert(0, e)
         self.meta = {}
         self.cols = None
         self._footer()
