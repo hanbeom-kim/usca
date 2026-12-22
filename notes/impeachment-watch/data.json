@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 19:08",
+ "updated": "2026-12-22 19:20",
  "summary": [
   {
    "k": "대학가",
@@ -185,8 +185,13 @@
       "official": true
      },
      {
-      "name": "채널A",
-      "url": "https://www.youtube.com/watch?v=EPyigKamgv0",
+      "name": "SBS",
+      "url": "https://www.youtube.com/watch?v=m6y3ALDGcOU",
+      "official": false
+     },
+     {
+      "name": "뉴스핌",
+      "url": "https://www.youtube.com/watch?v=I5BtJ6DCodg",
       "official": false
      }
     ],
@@ -225,7 +230,7 @@
     "start": "18:30",
     "place": "아크로폴리스광장",
     "step": "참석 집계 중",
-    "count": 317,
+    "count": 876,
     "quorum": 1631,
     "note": "17시 40분쯤부터 재학생이 입장하고 있다. 헌재의 공정·신속 심리 촉구 안건도 함께 다룬다",
     "asof": "22일 17:41",
@@ -265,6 +270,12 @@
     ],
     "log": [
      {
+      "t": "22일 19:00",
+      "v": "19:00까지 876명이 입장했다. 정족수는 1,631명이다",
+      "src": "한국경제",
+      "url": "https://v.daum.net/v/20261222191333424"
+     },
+     {
       "t": "22일 18:30",
       "v": "총회를 소집했다. 18:00까지 317명이 모였다.",
       "src": "JTBC",
@@ -283,7 +294,7 @@
       "url": "https://n.news.naver.com/mnews/article/052/0002450512"
      }
     ],
-    "countAt": "18:00"
+    "countAt": "19:00"
    },
    "ch": [
     {
@@ -328,6 +339,12 @@
       "v": "총회를 소집해 참석 인원을 기다리고 있다",
       "src": "국민일보",
       "url": "https://v.daum.net/v/20261222190305228"
+     },
+     {
+      "t": "22일 18:30",
+      "v": "학생들의 총회장 입장이 시작됐다",
+      "src": "채널A",
+      "url": "https://v.daum.net/v/20261222191837501"
      }
     ]
    },
@@ -362,11 +379,6 @@
     "src": "MBN",
     "url": "https://n.news.naver.com/mnews/article/057/0001983779",
     "watch": [
-     {
-      "name": "방송국 VOU",
-      "url": "https://www.youtube.com/watch?v=d4L463NOWkc",
-      "official": true
-     },
      {
       "name": "연합뉴스TV",
       "url": "https://www.youtube.com/watch?v=7pGZeg5ot8I",
@@ -1035,6 +1047,7 @@
   }
  ],
  "checks": [
+  "서강대 개의 정족수: 뉴시스는 901명, 채널A는 902명으로 전했다.",
   "단국대 개의 정족수: 뉴시스는 2,628명, YTN은 2,542명으로 적었다.",
   "한국외대 구성원 217명이 대법원장 파면을 촉구했다는 미디어인뉴스 기사(22일 12:45)는 제목만 확인했고 본문은 열지 못했다.",
   "경희대 서울 총회 날짜: 뉴시스 첫 기사 본문 한 곳은 23일로 적었지만 제목과 후속 종합기사, 머니투데이는 22일이다. 22일로 적었다.",
