@@ -15,6 +15,7 @@ for r in D['rounds']:
     for i in r['items']:
         if i['cat'] not in CAT: E.append('cat: '+i['cat'])
         if not i.get('url','').startswith('https://') or not i.get('src'): E.append('출처 없음: '+i['text'][:30])
+        if not 4<=len(i.get('title',''))<=30: E.append('title 4~30자: '+i['text'][:30])
         if len(i['text'])>220: E.append('220자 초과: '+i['text'][:30])
 if len(D['summary'])>6: E.append('summary 6줄 초과')
 if E: sys.exit('\n'.join(E))

@@ -3,6 +3,7 @@
   collect.py new            지난 실행 뒤 새로 뜬 기사 제목·커뮤니티 글만 출력(state/seen.json 갱신)
   collect.py new --peek     seen.json을 갱신하지 않고 출력
   collect.py read "검색어1" "검색어2" ...  검색어마다 네이버 뉴스(최근 1일) 1건의 본문을 병렬로 읽어 출력
+  collect.py brief          사용자의 챗GPT 브리핑 사이트에서 지난번 뒤 바뀐 줄과 출처 링크만 출력
   collect.py quotes         data.json의 “ ” 인용이 출처 기사에 글자 그대로 있는지 대조(띄어쓰기 무시)
 """
 import sys,re,json,html,os,urllib.request,urllib.parse
@@ -61,6 +62,14 @@ def one(q):
             return body(L[0]) if L else '### 결과 없음: '+q
         except Exception as e: err=e
     return '### 실패 %s %s'%(q,err)
+def brief():
+    B=os.path.join(H,'state','brief_seen.json'); seen=set(json.load(open(B))) if os.path.exists(B) else set()
+    x=re.sub(r'<script.*?</script>|<style.*?</style>',' ',get('https://campus-briefing-261222.hanbumbsup.chatgpt.site/',20),flags=re.S)
+    x=re.sub(r'<a [^>]*href="(https?://[^"]+)"[^>]*>(.*?)</a>',lambda m:'\n[%s] %s\n'%(txt(m[2]),m[1]),x,flags=re.S)
+    L=[txt(l) for l in re.sub(r'</?(?:p|div|li|h\d|section|article|time|button)\b[^>]*>','\n',x).split('\n')]
+    N=[l for l in dict.fromkeys(L) if len(l)>7 and l not in seen]
+    print('## 챗GPT 브리핑 새 줄 %d개'%len(N)); print('\n'.join(l[:400] for l in N[:80]))
+    json.dump(sorted(seen|set(L)),open(B,'w'),ensure_ascii=False,indent=0)
 def quotes():
     D=json.load(open(os.path.join(H,'data.json'),encoding='utf8')); n=lambda t:re.sub(r'[\s“”‘’"\'.,·]','',t)
     L=[(q,i['url']) for r in D['rounds'] for i in r['items'] for q in re.findall('“([^”]+)”',i['text'])]
@@ -80,6 +89,7 @@ def quotes():
 if __name__=='__main__':
     a=sys.argv
     if a[1]=='new': new('--peek' in a)
+    elif a[1]=='brief': brief()
     elif a[1]=='quotes': quotes()
     else:
         with ThreadPoolExecutor(6) as ex:
