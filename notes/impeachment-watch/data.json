@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 02:52",
+ "updated": "2026-12-23 03:02",
  "summary": [
   {
    "k": "대학가",
@@ -553,7 +553,7 @@
     "start": "18:30",
     "place": "아크로폴리스광장",
     "step": "가결",
-    "count": 2035,
+    "count": 2157,
     "quorum": 1631,
     "note": "17시 40분쯤부터 재학생이 입장하고 있다. 헌재의 공정·신속 심리 촉구 안건도 함께 다룬다",
     "asof": "22일 17:41",
@@ -566,6 +566,11 @@
       "official": true
      },
      {
+      "name": "연합뉴스TV",
+      "url": "https://www.youtube.com/watch?v=giZZDkMS6cY",
+      "official": false
+     },
+     {
       "name": "KBS",
       "url": "https://www.youtube.com/watch?v=QnuRtw53KC0",
       "official": false
@@ -576,18 +581,13 @@
       "official": false
      },
      {
+      "name": "SBS",
+      "url": "https://www.youtube.com/watch?v=ho1akZKizJI",
+      "official": false
+     },
+     {
       "name": "채널A",
       "url": "https://www.youtube.com/watch?v=UeNHeYteu94",
-      "official": false
-     },
-     {
-      "name": "뉴스1",
-      "url": "https://www.youtube.com/watch?v=VzLJdvBckfc",
-      "official": false
-     },
-     {
-      "name": "KNN",
-      "url": "https://www.youtube.com/watch?v=BSQDLvPgYA4",
       "official": false
      }
     ],
@@ -837,9 +837,21 @@
       "v": "토론 신청을 마감했다. 남은 토론을 듣고 후속 행동 위임안을 표결한다",
       "src": "전국 대학 학생총회 현황",
       "url": "https://krassemble.org/snu"
+     },
+     {
+      "t": "23일 02:48",
+      "v": "난방 기구가 넘어져 토론을 잠시 멈췄다. 의장은 다친 사람이 없는 것으로 파악된다고 했다",
+      "src": "전국 대학 학생총회 현황",
+      "url": "https://krassemble.org/snu"
+     },
+     {
+      "t": "23일 02:55",
+      "v": "마지막 안건인 후속 행동 위임안 표결을 시작했다",
+      "src": "전국 대학 학생총회 현황",
+      "url": "https://krassemble.org/snu"
      }
     ],
-    "countAt": "02:12",
+    "countAt": "02:50",
     "countBy": "현황 사이트",
     "agenda": [
      {
@@ -852,7 +864,7 @@
      },
      {
       "t": "후속 행동 위임안",
-      "s": "토론 중"
+      "s": "표결 중"
      }
     ]
    },
@@ -887,7 +899,7 @@
     "start": "19:00",
     "place": "교내 대강당",
     "step": "개회·토론",
-    "count": 1454,
+    "count": 1465,
     "quorum": 1485,
     "note": "규탄을 전제하지 않고 논의한다",
     "asof": "22일 17:46",
@@ -1050,9 +1062,15 @@
       "v": "정회 중 1,454명이다. 정족수까지 31명 남았다",
       "src": "전국 대학 학생총회 현황",
       "url": "https://krassemble.org/ewha"
+     },
+     {
+      "t": "23일 02:57",
+      "v": "정회 중 1,465명까지 늘었다. 정족수까지 20명 남았다",
+      "src": "전국 대학 학생총회 현황",
+      "url": "https://krassemble.org/ewha"
      }
     ],
-    "countAt": "02:42",
+    "countAt": "02:57",
     "countBy": "현황 사이트",
     "agenda": [
      {
@@ -2272,7 +2290,7 @@
      "cat": "대학가",
      "time": "02:05",
      "title": "이화여대, 의결 전 정회",
-     "text": "비공식 현황 사이트에 따르면 이화여대 총회가 정족수 1,485명에 모자라 02:05에 정회했다. 인원은 02:12에 1,422명까지 줄었다가 02:42에 1,454명이 됐다. 기다리는 동안 자유 발언을 받았고, 탄핵소추에 대한 입장은 아직 의결 전이다.",
+     "text": "비공식 현황 사이트에 따르면 이화여대 총회가 정족수 1,485명에 모자라 02:05에 정회했다. 인원은 02:12에 1,422명까지 줄었다가 02:57에 1,465명이 됐다. 기다리는 동안 자유 발언을 받았고, 탄핵소추에 대한 입장은 아직 의결 전이다.",
      "src": "전국 대학 학생총회 현황",
      "url": "https://krassemble.org/ewha"
     },
