@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 19:00",
+ "updated": "2026-12-22 19:08",
  "summary": [
   {
    "k": "대학가",
@@ -185,23 +185,8 @@
       "official": true
      },
      {
-      "name": "SBS",
-      "url": "https://www.youtube.com/watch?v=m6y3ALDGcOU",
-      "official": false
-     },
-     {
       "name": "채널A",
       "url": "https://www.youtube.com/watch?v=EPyigKamgv0",
-      "official": false
-     },
-     {
-      "name": "뉴스핌",
-      "url": "https://www.youtube.com/watch?v=I5BtJ6DCodg",
-      "official": false
-     },
-     {
-      "name": "KBS",
-      "url": "https://www.youtube.com/watch?v=yt4lq_gYfV0",
       "official": false
      }
     ],
@@ -323,7 +308,7 @@
     "date": "2026-12-22",
     "start": "19:00",
     "place": "교내 대강당",
-    "step": "소집 전",
+    "step": "참석 집계 중",
     "count": null,
     "quorum": 1485,
     "note": "규탄을 전제하지 않고 논의한다",
@@ -335,11 +320,14 @@
       "name": "방송국 EUBS",
       "url": "https://www.youtube.com/watch?v=tTA6fULR_5I",
       "official": true
-     },
+     }
+    ],
+    "log": [
      {
-      "name": "KBS",
-      "url": "https://www.youtube.com/watch?v=yt4lq_gYfV0",
-      "official": false
+      "t": "22일 19:03",
+      "v": "총회를 소집해 참석 인원을 기다리고 있다",
+      "src": "국민일보",
+      "url": "https://v.daum.net/v/20261222190305228"
      }
     ]
    },
@@ -366,7 +354,7 @@
     "date": "2026-12-22",
     "start": "19:00",
     "place": "서울캠퍼스 노천극장",
-    "step": "소집 전",
+    "step": "참석 집계 중",
     "count": null,
     "quorum": null,
     "note": "정회원 7분의 1 이상이 모여야 연다",
@@ -375,9 +363,27 @@
     "url": "https://n.news.naver.com/mnews/article/057/0001983779",
     "watch": [
      {
+      "name": "방송국 VOU",
+      "url": "https://www.youtube.com/watch?v=d4L463NOWkc",
+      "official": true
+     },
+     {
       "name": "연합뉴스TV",
       "url": "https://www.youtube.com/watch?v=7pGZeg5ot8I",
       "official": false
+     },
+     {
+      "name": "뉴스핌",
+      "url": "https://www.youtube.com/watch?v=MwwBZ6Yuakw",
+      "official": false
+     }
+    ],
+    "log": [
+     {
+      "t": "22일 19:03",
+      "v": "총회를 소집해 참석 인원을 기다리고 있다",
+      "src": "국민일보",
+      "url": "https://v.daum.net/v/20261222190305228"
      }
     ]
    },
