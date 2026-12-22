@@ -84,7 +84,7 @@ def quotes():
     print('인용 %d건 중 문제 %d건'%(len(L),len(bad)))
     for b in bad: print(*b,sep=' | ')
     A=''.join(p for p in P.values() if p)
-    for q in re.findall('“([^”]+)”',' '.join(D['summary']+D['checks'])):
+    for q in re.findall('“([^”]+)”',' '.join([s['v'] for s in D['summary']]+D['checks'])):
         if n(q) not in A: print('요약·확인란 인용이 출처들에 없음 |',q)
 if __name__=='__main__':
     a=sys.argv
