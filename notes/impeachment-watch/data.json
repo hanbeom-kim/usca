@@ -170,6 +170,11 @@
       "official": false
      },
      {
+      "name": "뉴스핌",
+      "url": "https://www.youtube.com/watch?v=I5BtJ6DCodg",
+      "official": false
+     },
+     {
       "name": "KBS",
       "url": "https://www.youtube.com/watch?v=yt4lq_gYfV0",
       "official": false
@@ -230,8 +235,8 @@
       "official": false
      },
      {
-      "name": "채널A",
-      "url": "https://www.youtube.com/watch?v=xhCc1lRGVFI",
+      "name": "TV조선",
+      "url": "https://www.youtube.com/watch?v=XjUrzmDEkRA",
       "official": false
      }
     ],
