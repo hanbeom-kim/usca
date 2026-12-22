@@ -4,11 +4,12 @@ import json,os,re,sys
 H=os.path.dirname(os.path.abspath(__file__)); D=json.load(open(H+'/data.json',encoding='utf8')); E=[]
 CAT={'대학가','정치권','정부·경찰','법조·헌재','학계','언론','커뮤니티'}
 ST=['규탄 결의 가결','결의 부결·무산','오늘 총회','총회·투표 확정','소집 절차·검토','성명 발표']
-AREA={'서울','경기·인천','강원·충청','영남','호남','제주'}
+SIDO={'서울':'서울','인천':'경기·인천','경기':'경기·인천','강원':'강원·충청','충북':'강원·충청','충남':'강원·충청','세종':'강원·충청','대전':'강원·충청','대구':'영남','경북':'영남','경남':'영남','부산':'영남','울산':'영남','전북':'호남','전남':'호남','광주':'호남','제주':'제주'}
 if not re.fullmatch(r'\d{4}-\d\d-\d\d \d\d:\d\d',D['updated']): E.append('updated 형식')
 for s in D['schools']:
     if s['state'] not in ST: E.append('state: '+s['name'])
-    if s.get('area') not in AREA: E.append('area: '+s['name'])
+    if s.get('sido') not in SIDO: E.append('sido(서울·경기·부산 등 17개 시도): '+s['name'])
+    else: s['area']=SIDO[s['sido']]
     if '·' in s['name']: E.append('학교는 한 칸에 하나씩: '+s['name'])
     v=s.get('votes')
     if v and (v['yes']>v['total'] or (None not in (v.get('no'),v.get('abstain')) and v['yes']+v['no']+v['abstain']!=v['total'])): E.append('표 합계 불일치: '+s['name'])
@@ -21,6 +22,8 @@ for r in D['rounds']:
         if not 4<=len(i.get('title',''))<=30: E.append('title 4~30자: '+i['text'][:30])
         if len(i['text'])>220: E.append('220자 초과: '+i['text'][:30])
 if len(D['summary'])>6: E.append('summary 6줄 초과')
+for s in D['summary']:
+    if not isinstance(s,dict) or s.get('k') not in CAT or not 8<=len(s.get('v',''))<=70: E.append('summary는 {k:분야, v:8~70자}: '+str(s)[:50])
 for b in D['background']+[D['polls']]:
     if not b['url'].startswith('https://') or not b['src']: E.append('배경·여론조사 출처 없음')
 for p in D['polls']['rows']:
@@ -32,5 +35,7 @@ def when(s):
     return (int(d[1]) if d else 99,int(h[1])*60+int(h[2]) if h else 0 if '새벽' in t else 1440)
 D['schools'].sort(key=lambda s:(ST.index(s['state']),when(s)))
 os.makedirs(H+'/page',exist_ok=True)
-open(H+'/page/index.html','w',encoding='utf8').write(open(H+'/template.html',encoding='utf8').read().replace('/*DATA*/',json.dumps(D,ensure_ascii=False).replace('<','\\u003c')))
+t=open(H+'/template.html',encoding='utf8').read()
+t=t.replace('/*LOGO*/',open(H+'/assets/logo.b64').read().strip()).replace('/*MAP*/',json.dumps(json.load(open(H+'/assets/korea.json',encoding='utf8')),ensure_ascii=False)).replace('/*DATA*/',json.dumps(D,ensure_ascii=False).replace('<','\\u003c'))
+open(H+'/page/index.html','w',encoding='utf8').write(t)
 print('ok',len(D['rounds']),'구간',sum(len(r['items']) for r in D['rounds']),'건')
