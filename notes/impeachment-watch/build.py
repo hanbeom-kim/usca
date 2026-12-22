@@ -32,6 +32,8 @@ for s in D['schools']:
     for k in ('count','quorum'):
         if l.get(k) is not None and (type(l[k]) is not int or l[k]<1): E.append(m+k+'는 자연수나 null')
     if l.get('count') is not None and l['step'] in STEP[1:5] and not re.fullmatch(r'\d\d:\d\d',str(l.get('countAt'))): E.append(m+'count를 넣으면 몇 시 기준인지 countAt("18:00")도 넣는다')
+    for z in [l.get('countBy') or '']+[x['v'] for x in l.get('log') or []]:
+        if '중계 화면' in z and '캡처' not in z: E.append(m+'우리는 중계 영상을 보지 못한다. krassemble 숫자는 "현황 사이트", 사용자가 준 사진은 "중계 화면 캡처"로 쓴다: '+z[:40])
     if not l.get('asof') or not l.get('src') or not str(l.get('url')).startswith('https://'): E.append(m+'asof·src·url 필요')
     if l['step'] in STEP[1:5] and not l.get('log'): E.append(m+'진행 중이면 log(현장 기록)가 한 줄은 있어야 한다')
     for w in l.get('watch') or []:
