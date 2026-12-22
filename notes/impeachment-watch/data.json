@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 18:59",
+ "updated": "2026-12-22 19:00",
  "summary": [
   {
    "k": "대학가",
@@ -190,6 +190,16 @@
       "official": false
      },
      {
+      "name": "채널A",
+      "url": "https://www.youtube.com/watch?v=EPyigKamgv0",
+      "official": false
+     },
+     {
+      "name": "뉴스핌",
+      "url": "https://www.youtube.com/watch?v=I5BtJ6DCodg",
+      "official": false
+     },
+     {
       "name": "KBS",
       "url": "https://www.youtube.com/watch?v=yt4lq_gYfV0",
       "official": false
@@ -253,6 +263,11 @@
       "official": false
      },
      {
+      "name": "MBC",
+      "url": "https://www.youtube.com/watch?v=PPjzrvUel-0",
+      "official": false
+     },
+     {
       "name": "JTBC",
       "url": "https://www.youtube.com/watch?v=2jz9nrgoNDE",
       "official": false
@@ -260,11 +275,6 @@
      {
       "name": "채널A",
       "url": "https://www.youtube.com/watch?v=xhCc1lRGVFI",
-      "official": false
-     },
-     {
-      "name": "뉴스1",
-      "url": "https://www.youtube.com/watch?v=VzLJdvBckfc",
       "official": false
      }
     ],
@@ -277,7 +287,7 @@
      },
      {
       "t": "22일 18:28",
-      "v": "결의안 반대 3명이 확성기 시위를 해 소란이 있었다",
+      "v": "결의안에 반대하는 3명이 확성기로 시위하자 일부 시민과 유튜버가 맞서 고성이 오갔다",
       "src": "파이낸셜뉴스",
       "url": "https://v.daum.net/v/20261222185651048"
      },
