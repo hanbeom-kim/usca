@@ -218,6 +218,20 @@ def count():
             hit=list(dict.fromkeys(t for t in hit if num.search(t)))
             print(' ',w['name'],'| 최근 글 %d건 | 썸네일 https://i.ytimg.com/vi/%s/maxresdefault_live.jpg'%(len(M),v))
             for t in ['[고정] '+t for t in pin]+hit[-12:]: print('    ',t[:100])
+def titles():
+    """중계 방송 제목만 가볍게 읽는다(oembed). 제목에 참석 인원이나 개회·가결 속보를 적는 방송이 있다."""
+    D=json.load(open(os.path.join(H,'data.json'),encoding='utf8')); now=datetime.now(K).strftime('%Y-%m-%d'); V={}
+    for x in D['schools']:
+        l=x.get('live') or {}
+        if l.get('date')==now and l['step'] not in ('가결','부결','무산'):
+            for w in (l.get('watch') or [])+(l.get('log') or []):
+                m=re.search(r'youtube\.com/watch\?v=([\w-]{11})',w['url'])
+                if m: V[m[1]]=1
+    def f(v):
+        try: J=json.loads(get('https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v='+v,10)); return '%s | %s | %s'%(J['author_name'],J['title'],v)
+        except Exception as e: return '%s 실패 %s'%(v,str(e)[:40])
+    with ThreadPoolExecutor(5) as ex: L=list(ex.map(f,V))
+    print(datetime.now(K).strftime('%H:%M'),'방송 제목'); print('\n'.join('  '+z for z in L))
 def put(A):
     """사용자가 준 에브리타임 집계 반영: collect.py put "서울대=1449@20:00" ... (지금 숫자보다 늦은 시각만 넣는다)"""
     P=os.path.join(H,'data.json'); D=json.load(open(P,encoding='utf8')); now=datetime.now(K)
@@ -248,7 +262,8 @@ if __name__=='__main__':
     if a[1]=='new': new('--peek' in a)
     elif a[1]=='brief': brief()
     elif a[1]=='live': live()
-    elif a[1]=='count': count()
+    elif a[1]=='count': titles(); count()
+    elif a[1]=='titles': titles()
     elif a[1]=='put': put(a[2:])
     elif a[1]=='quotes': quotes()
     else:
