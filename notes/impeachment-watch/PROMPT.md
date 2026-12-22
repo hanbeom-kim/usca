@@ -13,8 +13,8 @@
    - `rounds` 맨 앞에 새 구간 `{label:"22일 14시", lead:"한 문장", items:[...]}`. 항목 3~12건. 항목은 `cat,time,text,src,url`이고 cat은 대학가/정치권/정부·경찰/법조·헌재/학계/언론/커뮤니티 중 하나, text는 1~3문장·220자 이내.
    - `schools`: 결과가 나오면 state를 바꾸고 `votes{total,yes,no,abstain}`를 넣는다(모르는 값은 null). 날짜가 바뀌면 "오늘 총회" 분류를 다시 맞춘다. 새 대학은 추가한다.
    - `schedule`: 지난 일정은 지우고 새 일정을 넣는다. `summary`: 지금 상황 6줄 이내로 고쳐 쓴다. `checks`: 엇갈리는 보도를 넣고 풀린 것은 지운다. `updated`를 현재 시각으로.
-6. `python3 -I build.py`. 오류가 나오면 데이터를 고친다.
-7. `state/artifact.json`의 slug로 `get_artifact`를 불러 version을 받고, `publish_files`(slug, base_version, files=[{as:"index.html", path:".../page/index.html"}], label=구간 이름)로 다시 발행한다.
+6. `python3 -I build.py`와 `python3 -I collect.py quotes`. 오류나 "원문에 없음"이 나오면 데이터를 고친다. 따옴표 안을 줄이거나 다듬지 않는다. 줄여야 하면 따옴표를 빼고 "~라는 취지"로 쓴다. "확인 불가"는 접속 실패이니 한 번 더 돌리고, 그래도 확인 못 한 인용은 따옴표를 뺀다.
+7. `state/artifact.json`의 slug로 `get_artifact`를 불러 version을 받고, `publish_files`(slug, base_version, files=[{as:"index.html", path:".../page/index.html"}], label=구간 이름)로 다시 발행한다. `get_artifact`의 read가 owner가 아니면 `shared_live`에 그 값을, public이면 `artifact_title`에 현재 제목도 넣는다. 공개 페이지이므로 확인 안 된 내용은 싣지 않는다.
 8. `git add -A notes/impeachment-watch && git commit && git push origin HEAD`. 채팅에는 새로 나온 핵심을 3줄 이내로 쓴다. 총회 가결·부결, 헌재 결정, 총궐기 충돌처럼 큰 일이면 `PushNotification`으로도 한 줄 알린다.
 
 새 사실이 하나도 없으면 5~8을 건너뛰고 `git checkout state` 없이 seen.json만 커밋한 뒤 "새 소식 없음" 한 줄로 끝낸다.

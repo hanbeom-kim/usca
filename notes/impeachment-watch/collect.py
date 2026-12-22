@@ -3,6 +3,7 @@
   collect.py new            지난 실행 뒤 새로 뜬 기사 제목·커뮤니티 글만 출력(state/seen.json 갱신)
   collect.py new --peek     seen.json을 갱신하지 않고 출력
   collect.py read "검색어1" "검색어2" ...  검색어마다 네이버 뉴스(최근 1일) 1건의 본문을 병렬로 읽어 출력
+  collect.py quotes         data.json의 “ ” 인용이 출처 기사에 글자 그대로 있는지 대조(띄어쓰기 무시)
 """
 import sys,re,json,html,os,urllib.request,urllib.parse
 from concurrent.futures import ThreadPoolExecutor
@@ -60,9 +61,26 @@ def one(q):
             return body(L[0]) if L else '### 결과 없음: '+q
         except Exception as e: err=e
     return '### 실패 %s %s'%(q,err)
+def quotes():
+    D=json.load(open(os.path.join(H,'data.json'),encoding='utf8')); n=lambda t:re.sub(r'[\s“”‘’"\'.,·]','',t)
+    L=[(q,i['url']) for r in D['rounds'] for i in r['items'] for q in re.findall('“([^”]+)”',i['text'])]
+    def page(u):
+        for _ in (1,2):
+            try: return n(txt(get(u,8)))
+            except Exception as e: err=e
+        return None
+    U=list(dict.fromkeys(u for _,u in L))
+    with ThreadPoolExecutor(6) as ex: P=dict(zip(U,ex.map(page,U)))
+    bad=[(('확인 불가' if P[u] is None else '원문에 없음'),q,u) for q,u in L if P[u] is None or n(q) not in P[u]]
+    print('인용 %d건 중 문제 %d건'%(len(L),len(bad)))
+    for b in bad: print(*b,sep=' | ')
+    A=''.join(p for p in P.values() if p)
+    for q in re.findall('“([^”]+)”',' '.join(D['summary']+D['checks'])):
+        if n(q) not in A: print('요약·확인란 인용이 출처들에 없음 |',q)
 if __name__=='__main__':
     a=sys.argv
     if a[1]=='new': new('--peek' in a)
+    elif a[1]=='quotes': quotes()
     else:
         with ThreadPoolExecutor(6) as ex:
             for r in ex.map(one,a[2:]): print(r)
