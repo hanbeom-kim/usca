@@ -50,11 +50,11 @@ def new(peek):
         seen|=set(out)
     if not peek:
         os.makedirs(os.path.dirname(S),exist_ok=True); json.dump(sorted(seen),open(S,'w'),ensure_ascii=False,indent=0)
-def body(u):
+def body(u,cut=1800):
     x=get(u,8); g=lambda p:(re.search(p,x,re.S) or [0,''])[1]
     t=txt(g(r'<h2 id="title_area"[^>]*>(.*?)</h2>')) or html.unescape(g(r'og:title" content="([^"]*)"')); m=html.unescape(g(r'og:article:author" content="([^"|]*)')); d=g(r'data-date-time="([^"]*)"'); o=html.unescape(g(r'<a href="([^"]*)"[^>]*media_end_head_origin_link'))
     i=x.find('<article id="dic_area"'); b=txt(x[i:x.find('</article>',i)]) if i>0 else ''
-    return '### %s | %s | %s\n%s %s\n%s\n'%(t,m.strip(),d,u,o,b[:1800])
+    return '### %s | %s | %s\n%s %s\n%s\n'%(t,m.strip(),d,u,o,b[:cut])
 def one(q):
     for _ in (1,2):
         try:
@@ -81,14 +81,24 @@ def live():
         L=sorted((parsedate_to_datetime(re.search('<pubDate>(.*?)</pubDate>',i)[1]).astimezone(K).strftime('%H:%M'),html.unescape(re.search('<title>(.*?)</title>',i,re.S)[1])) for i in re.findall(r'<item>(.*?)</item>',x,re.S))
         L=[z for z in L if q[:2] in z[1]] or L[-3:]
         return '## %s 제목\n'%q+'\n'.join('%s %s'%z for z in L[-6:])
-    def n(q):
-        try:
-            x=get('https://search.naver.com/search.naver?ssc=tab.news.all&sort=1&pd=4&query='+urllib.parse.quote(q+' 학생총회'),10); o=[]
-            for l in list(dict.fromkeys(re.findall(r'https://n\.news\.naver\.com/mnews/article/\d+/\d+',x)))[:4]:
-                h=body(l).split('\n'); m=[z.strip() for z in re.split(r'(?<=다)\.|/',h[2]) if q[:2] in z and re.search(r'\d명|정족수|개회|개의|표결|가결|부결|무산',z)]
-                if m: o.append(h[0][4:]+' '+l+'\n   '+' / '.join(m)[:420])
-            return '## %s 최신 기사\n'%q+'\n'.join(o)
-        except Exception as e: return '## %s 네이버 실패 %s'%(q,e)
+    def lst(a):
+        for t in (9,14):
+            try: return re.findall(r'https://n\.news\.naver\.com/mnews/article/\d+/\d+',get('https://search.naver.com/search.naver?ssc=tab.news.all&sort=1&pd=4&start=%d&query=%s'%(a[1],urllib.parse.quote(a[0])),t))
+            except Exception: pass
+        return []
+    def rd(l):
+        try: return l,body(l,9000).split('\n')
+        except Exception: return None
+    def nv(_):
+        with ThreadPoolExecutor(2) as e2: U=list(dict.fromkeys(l for z in e2.map(lst,[('학생총회 정족수',1),('학생총회 참석 인원',1)]) for l in z))
+        with ThreadPoolExecutor(6) as e2: A=[z for z in e2.map(rd,U[:20]) if z]
+        o=['## 네이버 최신 기사 %d건에서 인원·단계 문장'%len(A)]; seen=set()
+        for q in N:
+            for l,h in A:
+                m=[z.strip() for z in re.split(r'(?<=[다요])[.?]\s',h[2]) if q[:2] in z and re.search(r'\d명|정족수|개회|개의|표결|가결|부결|무산',z)]
+                m=[z for z in m if not (re.sub(r'\W','',z)[:50] in seen or seen.add(re.sub(r'\W','',z)[:50]))]
+                if m: o.append('[%s] %s %s\n   %s'%(q,h[0][4:],l,' / '.join(m)[:460]))
+        return '\n'.join(o)
     def y(_):
         try:
             x=get('https://www.youtube.com/results?search_query='+urllib.parse.quote('학생총회')+'&sp=EgJAAQ%253D%253D&hl=ko&gl=KR',14); o=[]
@@ -102,7 +112,7 @@ def live():
             return '## 유튜브 생중계\n'+'\n'.join('%s | %s | %s'%(v['videoId'],T(v.get('ownerText')),T(v.get('title'))[:80]) for v in o[:25])
         except Exception as e: return '## 유튜브 실패 %s (다시 부르지 않는다)'%e
     with ThreadPoolExecutor(6) as ex:
-        for z in ex.map(lambda f:f[0](f[1]),[(y,0)]+[(f,q) for q in N for f in (g,n)]): print(z)
+        for z in ex.map(lambda f:f[0](f[1]),[(y,0),(nv,0)]+[(g,q) for q in N]): print(z)
 def quotes():
     D=json.load(open(os.path.join(H,'data.json'),encoding='utf8')); n=lambda t:re.sub(r'[\s“”‘’"\'.,·]','',t)
     L=[(q,i['url']) for r in D['rounds'] for i in r['items'] for q in re.findall('“([^”]+)”',i.get('title','')+' '+i['text'])]
