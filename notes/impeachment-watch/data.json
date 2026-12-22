@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 20:55",
+ "updated": "2026-12-22 21:00",
  "summary": [
   {
    "k": "대학가",
@@ -211,13 +211,13 @@
       "official": true
      },
      {
-      "name": "SBS",
-      "url": "https://www.youtube.com/watch?v=m6y3ALDGcOU",
+      "name": "채널A",
+      "url": "https://www.youtube.com/watch?v=EPyigKamgv0",
       "official": false
      },
      {
-      "name": "채널A",
-      "url": "https://www.youtube.com/watch?v=EPyigKamgv0",
+      "name": "뉴스핌",
+      "url": "https://www.youtube.com/watch?v=I5BtJ6DCodg",
       "official": false
      }
     ],
@@ -257,6 +257,12 @@
       "v": "학생들이 청년광장으로 들어가기 시작했다. 서강대 총회는 10년 만이다.",
       "src": "YTN",
       "url": "https://v.daum.net/v/20261222174912094"
+     },
+     {
+      "t": "22일 20:00",
+      "v": "광장에 500여 명이 자리를 잡았다. 절차를 문제 삼는 의견과 헌재 판단에 맡기자는 의견이 함께 나왔다",
+      "src": "YTN",
+      "url": "https://v.daum.net/v/20261222205212150"
      }
     ],
     "countAt": "20:40",
@@ -310,8 +316,8 @@
       "official": false
      },
      {
-      "name": "채널A",
-      "url": "https://www.youtube.com/watch?v=UeNHeYteu94",
+      "name": "JTBC",
+      "url": "https://www.youtube.com/watch?v=O_UfPZ7TFeM",
       "official": false
      },
      {
@@ -1269,6 +1275,7 @@
  ],
  "checks": [
   "이화여대·서강대·경희대·단국대 참석 인원: 에브리타임 이용자가 모아 올린 숫자다. 같은 집계의 이화여대 515명, 서울대 1,449명과 1,892명은 언론 보도와 일치했다.",
+  "서강대 20시쯤 참석 인원: YTN은 500여 명, 에브리타임 집계는 600명으로 다르다. 700명(20:40)도 기사로는 확인하지 못했다.",
   "단국대 개의 정족수: 뉴시스는 2,628명, 연합뉴스와 YTN은 2,542명으로 적었다. 페이지는 2,542명을 쓴다.",
   "한국외대 구성원 217명이 대법원장 파면을 촉구했다는 미디어인뉴스 기사(22일 12:45)는 제목만 확인했고 본문은 열지 못했다.",
   "경희대 서울 총회 날짜: 뉴시스 첫 기사 본문 한 곳은 23일로 적었지만 제목과 후속 종합기사, 머니투데이는 22일이다. 22일로 적었다.",
