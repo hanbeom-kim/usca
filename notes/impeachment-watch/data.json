@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 20:02",
+ "updated": "2026-12-22 20:05",
  "summary": [
   {
    "k": "대학가",
@@ -120,7 +120,7 @@
     "start": "16:00",
     "place": "죽전캠퍼스 범정관 앞 분수대",
     "step": "참석 집계 중",
-    "count": 635,
+    "count": 670,
     "quorum": 2542,
     "note": "죽전·천안 공동 총회이고 22시까지 참석 인원을 센다",
     "asof": "22일 17:41",
@@ -131,14 +131,15 @@
       "name": "총학생회",
       "url": "https://www.youtube.com/watch?v=W0lzDmS-gpI",
       "official": true
-     },
-     {
-      "name": "방송국 DKBS",
-      "url": "https://www.youtube.com/watch?v=Lvwxo2iNZC8",
-      "official": true
      }
     ],
     "log": [
+     {
+      "t": "22일 20:04",
+      "v": "중계 채팅에 670명이라는 글이 여러 건 올라왔다(미확인)",
+      "src": "총학생회 중계 채팅",
+      "url": "https://www.youtube.com/watch?v=W0lzDmS-gpI"
+     },
      {
       "t": "22일 19:48",
       "v": "에브리타임 이용자 집계로 635명이 모였다(미확인)",
@@ -164,8 +165,8 @@
       "url": "https://www.yna.co.kr/view/AKR20261222148400061"
      }
     ],
-    "countAt": "19:48",
-    "countBy": "에타 집계, 미확인"
+    "countAt": "20:04",
+    "countBy": "중계 채팅, 미확인"
    },
    "ch": [
     {
@@ -199,11 +200,6 @@
     "url": "https://v.daum.net/v/20261222182132229",
     "watch": [
      {
-      "name": "방송국 SGBS",
-      "url": "https://www.youtube.com/watch?v=Xf2ID6Ey8PQ",
-      "official": true
-     },
-     {
       "name": "SBS",
       "url": "https://www.youtube.com/watch?v=m6y3ALDGcOU",
       "official": false
@@ -211,6 +207,11 @@
      {
       "name": "채널A",
       "url": "https://www.youtube.com/watch?v=EPyigKamgv0",
+      "official": false
+     },
+     {
+      "name": "뉴스핌",
+      "url": "https://www.youtube.com/watch?v=I5BtJ6DCodg",
       "official": false
      }
     ],
@@ -297,22 +298,22 @@
       "official": false
      },
      {
-      "name": "채널A",
-      "url": "https://www.youtube.com/watch?v=xhCc1lRGVFI",
+      "name": "JTBC",
+      "url": "https://www.youtube.com/watch?v=O_UfPZ7TFeM",
       "official": false
      },
      {
-      "name": "뉴스1",
-      "url": "https://www.youtube.com/watch?v=VzLJdvBckfc",
+      "name": "채널A",
+      "url": "https://www.youtube.com/watch?v=xhCc1lRGVFI",
       "official": false
      }
     ],
     "log": [
      {
       "t": "22일 20:00",
-      "v": "에브리타임 이용자 집계로 1,449명이 모였다(미확인)",
-      "src": "에브리타임 연합 자유게시판",
-      "url": "https://everytime.kr/"
+      "v": "1,449명이 참석했다. 정족수까지 182명 남았다",
+      "src": "KNN 생중계",
+      "url": "https://www.youtube.com/watch?v=BSQDLvPgYA4"
      },
      {
       "t": "22일 19:45",
@@ -363,8 +364,7 @@
       "url": "https://n.news.naver.com/mnews/article/052/0002450512"
      }
     ],
-    "countAt": "20:00",
-    "countBy": "에타 집계, 미확인"
+    "countAt": "20:00"
    },
    "ch": [
     {
@@ -1149,7 +1149,7 @@
   }
  ],
  "checks": [
-  "서울대·서강대·경희대·단국대 참석 인원: 에브리타임 이용자가 모아 올린 숫자다. 이화여대 515명은 기사와 같았고, 나머지는 기사로 확인하지 못했다.",
+  "서강대·경희대·단국대 참석 인원: 에브리타임 이용자 집계와 중계 채팅에 나온 숫자다. 같은 집계의 이화여대 515명과 서울대 1,449명은 언론 보도와 일치했다.",
   "서강대 개의 정족수: 뉴시스·머니투데이는 901명, 채널A·파이낸셜뉴스는 902명으로 전했다.",
   "이화여대 개의 정족수: 채널A 등은 1,485명, 파이낸셜뉴스는 1,465명으로 전했다.",
   "단국대 개의 정족수: 뉴시스는 2,628명, YTN은 2,542명으로 적었다.",

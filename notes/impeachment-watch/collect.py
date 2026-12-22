@@ -150,7 +150,7 @@ def live():
                     if k is not None and v['videoId'] not in [p[1] for p in P]: P.append((k,v['videoId'],tx(v.get('title'))))
         except Exception as e: ok=False; o.append('유튜브 검색 실패 %s (이번에는 다시 부르지 않는다)'%e)
         for k,i,h in P:
-            if key(h) not in seen and any(r.search(h) for r in rx.values()): seen.append(key(h)); o.append('방송 제목: %s | %s'%(PR[k][1],h[:90]))
+            if key(h) not in seen and any(r.search(h) for r in rx.values()): seen.append(key(h)); o.append('방송 제목: %s | %s | https://www.youtube.com/watch?v=%s'%(PR[k][1],h[:90],i))
         for x in T:
             C=[]; f=False; old=x['live'].get('watch') or []
             for c in x.get('ch') or []:
