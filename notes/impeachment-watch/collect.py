@@ -72,7 +72,7 @@ def brief():
     json.dump(sorted(seen|set(L)),open(B,'w'),ensure_ascii=False,indent=0)
 def quotes():
     D=json.load(open(os.path.join(H,'data.json'),encoding='utf8')); n=lambda t:re.sub(r'[\s“”‘’"\'.,·]','',t)
-    L=[(q,i['url']) for r in D['rounds'] for i in r['items'] for q in re.findall('“([^”]+)”',i['text'])]
+    L=[(q,i['url']) for r in D['rounds'] for i in r['items'] for q in re.findall('“([^”]+)”',i.get('title','')+' '+i['text'])]
     def page(u):
         for _ in (1,2):
             try: return n(txt(get(u,8)))
