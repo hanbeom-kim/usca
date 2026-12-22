@@ -112,7 +112,7 @@ footer{padding:22px 0 calc(34px + env(safe-area-inset-bottom));color:var(--mute)
 <div class="pn w" id="poll" role="tabpanel" aria-label="배경"><section><h2>여론조사와 탄핵 경과</h2><div class="g2" id="bl"></div></section>
 <section><h2>엇갈리거나 확인이 덜 된 것</h2><details class="card" id="ck"><summary class="ar"><span id="cn"></span></summary><ul id="cl"></ul></details></section></div>
 </main>
-<footer><div class="w"><div class="org"><img src="data:image/png;base64,/*LOGO*/" alt=""><div><b>전국총학생회협의회</b>학생자치협력국장 김한범 정리</div></div><p>기사 본문을 읽고 요약했습니다. 참석 인원은 학교나 언론이 밝힌 수만 적습니다. 커뮤니티 글은 익명 게시물이라 여론의 크기를 뜻하지 않습니다. 지도 경계는 통계청 2018년 자료를 단순하게 그린 것이고, 울릉도와 독도는 위치를 옮겨 크게 그렸습니다.</p></div></footer>
+<footer><div class="w"><div class="org"><img src="data:image/png;base64,/*LOGO*/" alt=""><div><b>전국총학생회협의회</b>학생자치협력국장 김한범 정리</div></div><p>기사 본문을 읽고 요약했습니다. 참석 인원은 학교나 언론이 밝힌 수를 적고, 커뮤니티 집계는 "미확인"으로 표시합니다. 커뮤니티 글은 익명 게시물이라 여론의 크기를 뜻하지 않습니다. 지도 경계는 통계청 2018년 자료를 단순하게 그린 것이고, 울릉도와 독도는 위치를 옮겨 크게 그렸습니다.</p></div></footer>
 <script id="data" type="application/json">/*DATA*/</script><script id="kr" type="application/json">/*MAP*/</script>
 <script>
 {const D=JSON.parse(document.getElementById('data').textContent),KR=JSON.parse(document.getElementById('kr').textContent),$=i=>document.getElementById(i),$$=s=>[...document.querySelectorAll(s)],
@@ -146,7 +146,7 @@ stt=s=>Date.parse(`${s.live.date}T${s.live.start||'23:59'}:00+09:00`),pp=s=>SP[s
 wl=s=>{const w=(s.live||{}).watch||[];return [...w.filter(x=>x.official),...w.filter(x=>!x.official),...(s.ch||[]).map(c=>({name:c.name+' 채널',url:'https://www.youtube.com/'+encodeURI(c.id)+'/streams',off:1})).slice(0,w.some(x=>x.official)?0:9)]},
 ln=x=>`<a href="${e(x.url)}" target="_blank" rel="noopener">${e(x.name)}</a>`,
 TD=D.schools.filter(s=>s.live&&(s.live.date===day||pp(s)>=1&&pp(s)<4)),
-qn=(s,t)=>{const l=s.live,q=qr(s);return l.count!=null?`<b>${n(l.count)}</b>${q?' / '+n(q)+'명':'명 참석'}${l.countAt&&!s.votes?` (${e(l.countAt)})`:''}`:q?`정족수 ${n(q)}명`:e(s.qrule||'정족수 확인 중')};
+qn=(s,t)=>{const l=s.live,q=qr(s);return l.count!=null?`<b>${n(l.count)}</b>${q?' / '+n(q)+'명':'명 참석'}${l.countAt&&!s.votes?` (${e(l.countAt)}${l.countBy?' '+e(l.countBy):''})`:''}`:q?`정족수 ${n(q)}명`:e(s.qrule||'정족수 확인 중')};
 const lt=x=>e(x.t.replace(new RegExp('^'+DD+'일 '),'')),ll=L=>`<ol class="lg">${L.map(x=>`<li><time>${lt(x)}</time><span>${e(x.v)} <a href="${e(x.url)}" target="_blank" rel="noopener">${e(x.src)}</a></span></li>`).join('')}</ol>`,
 lg=(l,v)=>(l.log||[]).length>1?`<details class="n"><summary class="ar">${e(v)}<small>현장 기록 ${l.log.length}건</small></summary>${ll(l.log)}</details>`:`<p class="n">${e(v)}</p>`;
 const EV=(D.events||[]).map(x=>({...x,t0:Date.parse(`${x.date}T${x.start}:00+09:00`),t1:Date.parse(`${x.date}T${x.end}:00+09:00`)})),ev=x=>{const st=x.steps.map(([t])=>Date.parse(`${x.date}T${t}:00+09:00`)),c=st.filter(t=>t<=Date.now()).length,k=x.at!=null?x.at:c,on=Date.now()>=x.t0&&Date.now()<x.t1+36e5&&!x.done;return {on,k,sure:x.at!=null}},
