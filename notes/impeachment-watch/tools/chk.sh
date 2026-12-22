@@ -1,0 +1,3 @@
+cd /home/user/usca/notes/impeachment-watch && git pull --ff-only 2>&1 | tail -1; S=$(mktemp -d); T=/home/user/usca/notes/impeachment-watch/tools; H=$1; shift
+(timeout 45 python3 -I collect.py site 2>&1 | grep khu-sga | cut -c1-200 > $S/st.txt) & (timeout 45 python3 -B $T/q.py "서울대 총회" "단국대 총회" "단국대 가결" "이화여대 총회" "이화여대 가결" "경희대 총회" "경희대 가결" "학생총회 속보" 2>&1 | grep -E "^($H)" | cut -c1-240 | sort -u -t'|' -k3,3 > $S/q.txt) & (timeout 45 python3 -I collect.py comm > $S/cm.txt 2>&1) & (timeout 40 python3 -B $T/ag.py "$@" > $S/ag.txt 2>&1) & wait
+TZ=Asia/Seoul date +%H:%M; cat $S/q.txt; echo ==; grep -v '새 글 없음' $S/cm.txt | grep -E '^##|표결|가결|부결|폐회|명\?' | cut -c1-120 | head -36; echo ==; cat $S/st.txt; sed 's/시간별 인원.*//' $S/ag.txt | cut -c1-560
