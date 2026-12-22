@@ -218,6 +218,15 @@ def count():
             hit=list(dict.fromkeys(t for t in hit if num.search(t)))
             print(' ',w['name'],'| 최근 글 %d건 | 썸네일 https://i.ytimg.com/vi/%s/maxresdefault_live.jpg'%(len(M),v))
             for t in ['[고정] '+t for t in pin]+hit[-12:]: print('    ',t[:100])
+def put(A):
+    """사용자가 준 에브리타임 집계 반영: collect.py put "서울대=1449@20:00" ... (지금 숫자보다 늦은 시각만 넣는다)"""
+    P=os.path.join(H,'data.json'); D=json.load(open(P,encoding='utf8')); now=datetime.now(K)
+    for a in A:
+        name,c,t=re.fullmatch(r'(.+)=(\d+)@(\d\d:\d\d)',a).groups(); l=next(x['live'] for x in D['schools'] if x['name']==name)
+        if t<=(l.get('countAt') or ''): print('건너뜀(더 늦은 숫자가 있음):',a); continue
+        l.update(count=int(c),countAt=t,countBy='에타 집계, 미확인')
+        l['log'].insert(0,{'t':now.strftime('%d일 ')+t,'v':'에브리타임 이용자 집계로 %s명이 모였다(미확인)'%format(int(c),','),'src':'에브리타임 연합 자유게시판','url':'https://everytime.kr/'}); print('반영:',a)
+    D['updated']=now.strftime('%Y-%m-%d %H:%M'); json.dump(D,open(P,'w',encoding='utf8'),ensure_ascii=False,indent=1)
 def quotes():
     D=json.load(open(os.path.join(H,'data.json'),encoding='utf8')); n=lambda t:re.sub(r'[\s“”‘’"\'.,·]','',t)
     L=[(q,i['url']) for r in D['rounds'] for i in r['items'] for q in re.findall('“([^”]+)”',i.get('title','')+' '+i['text'])]
@@ -240,6 +249,7 @@ if __name__=='__main__':
     elif a[1]=='brief': brief()
     elif a[1]=='live': live()
     elif a[1]=='count': count()
+    elif a[1]=='put': put(a[2:])
     elif a[1]=='quotes': quotes()
     else:
         with ThreadPoolExecutor(6) as ex:
