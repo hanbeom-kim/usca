@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 20:35",
+ "updated": "2026-12-22 20:46",
  "summary": [
   {
    "k": "대학가",
@@ -210,8 +210,8 @@
       "official": false
      },
      {
-      "name": "뉴스핌",
-      "url": "https://www.youtube.com/watch?v=I5BtJ6DCodg",
+      "name": "채널A",
+      "url": "https://www.youtube.com/watch?v=EPyigKamgv0",
       "official": false
      }
     ],
@@ -298,32 +298,32 @@
       "official": false
      },
      {
-      "name": "뉴스1",
-      "url": "https://www.youtube.com/watch?v=VzLJdvBckfc",
+      "name": "채널A",
+      "url": "https://www.youtube.com/watch?v=UeNHeYteu94",
       "official": false
      },
      {
-      "name": "KNN",
-      "url": "https://www.youtube.com/watch?v=BSQDLvPgYA4",
+      "name": "뉴스1",
+      "url": "https://www.youtube.com/watch?v=VzLJdvBckfc",
       "official": false
      }
     ],
     "log": [
      {
       "t": "22일 20:31",
-      "v": "참석 인원이 1,892명으로 늘었다고 뉴시스가 전했다",
+      "v": "입장 중인 학생까지 1,892명이 참석했다고 총회 기획단이 확인했다",
       "src": "뉴시스",
-      "url": "https://www.newsis.com/view/NISX20261222_0003920015"
+      "url": "https://www.newsis.com/view/NISX20261222_0003920139"
      },
      {
-      "t": "22일 20:21",
-      "v": "학생총회가 개의했다",
-      "src": "연합뉴스",
-      "url": "https://v.daum.net/v/20261222202122625"
+      "t": "22일 20:30",
+      "v": "의장이 총회 개의를 선언했다",
+      "src": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261222_0003920139"
      },
      {
       "t": "22일 20:13",
-      "v": "정족수를 채워 1,642명으로 개의를 선언했다. 2024년 12월 이후 2년 만이다",
+      "v": "1,642명이 모여 정족수를 채웠다. 총회 성립은 2024년 12월 이후 2년 만이다",
       "src": "연합뉴스",
       "url": "https://v.daum.net/v/20261222203126799"
      },
@@ -479,7 +479,7 @@
     "start": "19:00",
     "place": "서울캠퍼스 노천극장",
     "step": "참석 집계 중",
-    "count": 415,
+    "count": 476,
     "quorum": 1953,
     "note": "정회원 7분의 1 이상이 모여야 연다",
     "asof": "22일 17:12",
@@ -503,6 +503,12 @@
      }
     ],
     "log": [
+     {
+      "t": "22일 20:30",
+      "v": "476명이 모였다. 정족수까지 1,477명 남았다",
+      "src": "파이낸셜뉴스",
+      "url": "https://v.daum.net/v/20261222203852923"
+     },
      {
       "t": "22일 20:15",
       "v": "중계 채팅에 415명이라는 글이 여러 건 올라왔다(미확인)",
@@ -534,8 +540,7 @@
       "url": "https://v.daum.net/v/20261222191927511"
      }
     ],
-    "countAt": "20:15",
-    "countBy": "중계 채팅, 미확인"
+    "countAt": "20:30"
    },
    "qrule": "정회원 1/7 이상",
    "ch": [
