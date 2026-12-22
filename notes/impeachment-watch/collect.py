@@ -73,12 +73,17 @@ def brief():
     json.dump(sorted(seen|set(L)),open(B,'w'),ensure_ascii=False,indent=0)
 def live():
     """진행 중이거나 65분 안에 시작하는 총회만 본다. 새 소식과 중계 변경만 출력한다. 중계(watch)는 data.json 에 바로 넣는다."""
-    D=json.load(open(os.path.join(H,'data.json'),encoding='utf8')); now=datetime.now(K); END=('가결','부결','무산')
+    D=json.load(open(os.path.join(H,'data.json'),encoding='utf8')); END=('가결','부결','무산'); NT=os.environ.get('LIVE_NOW') # 시험용 시각
+    now=datetime.strptime(NT,'%Y-%m-%d %H:%M').replace(tzinfo=K) if NT else datetime.now(K)
     at=lambda x:datetime.strptime(x['live']['date']+' '+(x['live'].get('start') or '18:00'),'%Y-%m-%d %H:%M').replace(tzinfo=K)
     T=[x for x in D['schools'] if x.get('live') and x['live']['step'] not in END and timedelta(hours=-18)<at(x)-now<timedelta(minutes=65)]
+    # 집회·행진(events)도 같은 방식으로 본다
+    EVS=[{'name':v['name'],'live':v,'ch':v.get('ch'),'ev':1} for v in D.get('events') or [] if not v.get('done')]
+    T+=[x for x in EVS if at(x)-timedelta(minutes=65)<now<datetime.strptime(x['live']['date']+' '+x['live']['end'],'%Y-%m-%d %H:%M').replace(tzinfo=K)+timedelta(hours=1)]
     if not T: print('진행 중인 총회 없음'); return
+    evn=any(x.get('ev') for x in T); stp=lambda x:'집회·행진' if x.get('ev') else x['live']['step']; term=lambda x:'대학생 총궐기' if x.get('ev') else short(x)+' 학생총회'
     AL={'이화여대':'이화여대|이대(?!로|한|학교?병)|이화여자','한국외대':'외대|한국외국어','서울시립대':'시립대','서울과기대':'과기대|과학기술대','포스텍':'포스텍|포항공'}
-    short=lambda x:x['name'].split(' ')[0]; rx={x['name']:re.compile(AL.get(short(x),short(x))) for x in T}
+    short=lambda x:x['name'].split(' ')[0]; rx={x['name']:re.compile('총궐기|행진|신촌.{0,12}집회' if x.get('ev') else AL.get(short(x),short(x))) for x in T}
     SF=os.path.expanduser('~/.cache/impeachment-live.json')
     try: seen=json.load(open(SF))
     except Exception: seen=[]
@@ -102,9 +107,9 @@ def live():
             if now-p<timedelta(hours=2): L.append((p.strftime('%H:%M'),g('title')[:90],g('link'),g('description')+' '+g('content:encoded')))
         return L
     q=urllib.parse.quote; FE=['https://www.yna.co.kr/rss/news.xml','https://www.yna.co.kr/rss/society.xml','https://newsis.com/RSS/sokbo.xml','https://newsis.com/RSS/society.xml','https://www.yonhapnewstv.co.kr/browse/feed/']
-    FE+=['https://search.daum.net/search?w=news&sort=recency&q='+q(z) for z in ['학생총회 정족수','학생총회 개회']+[short(x)+' 학생총회' for x in T]]
-    FE+=['https://news.google.com/rss/search?q='+q(short(x)+' 학생총회 when:2h')+'&hl=ko&gl=KR&ceid=KR:ko' for x in T]
-    kw=re.compile(r'총회|정족수'); nu=re.compile(r'\d명|정족수|개회|개의|성사|표결|가결|부결|무산|입장하|집계|모였|운집')
+    FE+=['https://search.daum.net/search?w=news&sort=recency&q='+q(z) for z in ['학생총회 정족수','학생총회 개회']+[term(x) for x in T]]
+    FE+=['https://news.google.com/rss/search?q='+q(term(x)+' when:2h')+'&hl=ko&gl=KR&ceid=KR:ko' for x in T]
+    kw=re.compile(r'총회|정족수'+('|총궐기|행진' if evn else '')); nu=re.compile(r'\d명|정족수|개회|개의|성사|표결|가결|부결|무산|입장하|집계|모였|운집'+('|출정식|추산|도착|해산|충돌|통제' if evn else ''))
     def news(_):
         with ThreadPoolExecutor(8) as e2: R=[a for z in e2.map(feed,FE) for a in z]
         N={}
@@ -135,7 +140,7 @@ def live():
     def tube(_):
         o=[]; tx=lambda v:''.join(z['text'] for z in (v or {}).get('runs',[])); P=[]; ok=True
         try:
-            for z in ['학생총회']+(['이대 학생총회'] if any(x['name']=='이화여대' for x in T) else []):
+            for z in ['학생총회']+(['이대 학생총회'] if any(x['name']=='이화여대' for x in T) else [])+(['대학생 총궐기'] if evn else []):
                 for v in wk(yt('https://www.youtube.com/results?search_query='+q(z)+'&sp=EgJAAQ%253D%253D&hl=ko&gl=KR'),'videoRenderer'):
                     w=tx(v.get('ownerText')).strip(); k=next((n for n,(a,_) in enumerate(PR) if w==a),None)
                     if k is not None and v['videoId'] not in [p[1] for p in P]: P.append((k,v['videoId'],tx(v.get('title'))))
@@ -160,7 +165,7 @@ def live():
         json.dump(D,open(os.path.join(H,'data.json'),'w',encoding='utf8'),ensure_ascii=False,indent=1); return o
     with ThreadPoolExecutor(2) as ex: a,b=list(ex.map(lambda f:f(0),[news,tube]))
     os.makedirs(os.path.dirname(SF),exist_ok=True); json.dump(seen[-800:],open(SF,'w'),ensure_ascii=False)
-    print('%s 기준 | %s'%(now.strftime('%H:%M'),' / '.join('%s %s %s'%(x['name'],x['live'].get('start') or '',x['live']['step']) for x in T)))
+    print('%s 기준 | %s'%(now.strftime('%H:%M'),' / '.join('%s %s %s'%(x['name'],x['live'].get('start') or '',stp(x)) for x in T)))
     for z in out+a+b: print(z)
     if not a and not b: print('새 소식 없음')
     # 다음 확인: 총회가 진행 중일 때만 하나씩 건다. 두 시간 조용하면 간격을 30분으로 늘린다.
@@ -170,7 +175,7 @@ def live():
     if a or b or 'news' not in st: st['news']=now.timestamp()
     if st.get('next',0)-now.timestamp()>180: print('다음 확인: 이미 걸려 있음(%s). 더 걸지 않는다'%datetime.fromtimestamp(st['next'],K).strftime('%H:%M'))
     else:
-        W=[x for x in T if at(x)<=now or x['live']['step']!='소집 전']
+        W=[x for x in T if at(x)<=now or stp(x) not in ('소집 전','집회·행진')]
         d=(30 if now.timestamp()-st['news']>7200 else 10) if W else max(5,int((min(at(x) for x in T)-now).total_seconds()//60)+2)
         st['next']=now.timestamp()+d*60
         print('다음 확인: send_later delay_minutes=%d 하나'%d)

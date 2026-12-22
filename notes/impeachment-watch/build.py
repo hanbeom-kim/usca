@@ -43,6 +43,16 @@ for s in D['schools']:
         elif l['date']<day: s['state']='오늘 총회'
         else: s['state']='오늘 총회' if l['date']==day else '총회·투표 확정'
 if len({s['name'] for s in D['schools']})!=len(D['schools']): E.append('대학 중복')
+for x in D.get('events') or []:
+    m=x.get('name','?')+' events: '
+    if not re.fullmatch(r'\d{4}-\d\d-\d\d',str(x.get('date'))) or any(not re.fullmatch(r'\d\d:\d\d',str(x.get(k))) for k in ('start','end')): E.append(m+'date·start·end 형식')
+    if not 2<=len(x.get('steps') or [])<=5 or any(not re.fullmatch(r'\d\d:\d\d',q[0]) or not 2<=len(q[1])<=12 for q in x['steps']): E.append(m+'steps는 [["17:00","집회"],...] 2~5개')
+    if x.get('at') is not None and (type(x['at']) is not int or not 0<=x['at']<=len(x['steps'])): E.append(m+'at은 0~단계 수')
+    if x.get('count') and not x.get('countBy'): E.append(m+'count에는 누구 집계인지(countBy)가 필요하다')
+    for q in x.get('log') or []:
+        if not re.fullmatch(r'\d\d일 \d\d:\d\d',str(q.get('t'))) or not 5<=len(q.get('v') or '')<=80 or not q.get('src') or not str(q.get('url')).startswith('https://'): E.append(m+'log는 {t:"23일 18:41", v:5~80자, src, url}: '+str(q)[:60])
+    if x.get('log'): x['log'].sort(key=lambda q:q['t'],reverse=True); x['asof'],x['src'],x['url']=(x['log'][0][k] for k in ('t','src','url'))
+    if not x.get('asof') or not x.get('note') or not x.get('place') or not str(x.get('url')).startswith('https://'): E.append(m+'place·note·asof·url 필요')
 for r in D['rounds']:
     for i in r['items']:
         if i['cat'] not in CAT: E.append('cat: '+i['cat'])
