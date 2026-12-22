@@ -51,7 +51,9 @@ h3{font-size:16px;margin:22px 0 8px}
 .i h4{font-size:17px;line-height:1.4;margin:0 0 3px;color:var(--navy)}
 .i p{margin:0}
 #td{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:0 16px}#td div{border-top:1px solid var(--line);padding:10px 0}#td time{display:block;font-size:19px;font-weight:700;color:var(--blue);font-variant-numeric:tabular-nums;line-height:1.3}
-#q{width:100%;font:inherit;min-height:48px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:inherit;margin-bottom:8px}#q::placeholder{color:var(--mute);opacity:1}#no{color:var(--mute)}.i a,.sch a,.day a{color:var(--mute);font-size:14px;text-underline-offset:3px;display:inline-block;padding:8px 0}
+#q{width:100%;font:inherit;min-height:48px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:inherit;margin-bottom:8px}#q::placeholder{color:var(--mute);opacity:1}dl{margin:0}dt{border-top:1px solid var(--line);padding-top:13px;font-weight:700;font-size:17px;color:var(--navy)}dd{margin:2px 0 6px;white-space:pre-line}dd a,#pl a{color:var(--mute);font-size:14px;text-underline-offset:3px;display:inline-block;padding:8px 0}
+.pr{padding:10px 0}.pr b{display:block;font-size:15px}.pb{display:flex;gap:2px;margin-top:5px;font-size:14px;font-weight:650;font-variant-numeric:tabular-nums}.pb span{padding:7px 0;text-align:center;white-space:nowrap;border-radius:4px}.pb .y{background:var(--soft);color:var(--navy);box-shadow:inset 0 0 0 1px var(--blue)}.pb .n{background:var(--blue);color:var(--on)}.pb .z{background:var(--soft);color:var(--mute)}
+#no{color:var(--mute)}.i a,.sch a,.day a{color:var(--mute);font-size:14px;text-underline-offset:3px;display:inline-block;padding:8px 0}
 footer{color:var(--mute);font-size:14px;padding:26px 0 calc(40px + env(safe-area-inset-bottom))}
 [hidden]{display:none!important}
 </style></head><body>
@@ -62,6 +64,8 @@ footer{color:var(--mute);font-size:14px;padding:26px 0 calc(40px + env(safe-area
 <section id="today"><h2>오늘 열리는 총회</h2><div id="td"></div></section>
 <section id="log"><h2>시간대별 업데이트</h2><input id="q" type="search" placeholder="대학, 인물, 낱말 찾기" aria-label="시간대별 기록에서 찾기" autocomplete="off"><div id="f" role="group" aria-label="분야 고르기"></div><p id="no" role="status" hidden>찾는 내용이 없습니다. 다른 낱말이나 분야로 찾아 보세요.</p><div id="rounds"></div></section>
 <section id="schools"><h2>대학별 현황</h2><div id="sl"></div></section>
+<section id="bg"><h2>탄핵 경과와 쟁점</h2><dl id="bl"></dl></section>
+<section id="poll"><h2>탄핵 찬반 여론조사</h2><div id="pl"></div></section>
 <section id="next"><h2>앞으로 일정</h2><div id="dl"></div></section>
 <section id="check"><h2>엇갈리거나 확인이 덜 된 것</h2><ul id="cl"></ul></section>
 </main>
@@ -73,7 +77,7 @@ e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),n=x=>x.toLocal
 a=(o)=>o.url?`<a href="${e(o.url)}" target="_blank" rel="noopener">${e(o.src||'출처')}</a>`:'';
 const done=D.schools.filter(s=>s.votes),sum=k=>done.reduce((t,s)=>t+s.votes[k],0);
 $('upd').textContent=D.updated+' 기준. 매시간 새로 나온 내용을 더합니다.';
-$('fig').innerHTML=[[done.length+'곳','규탄 결의 표결을 마친 캠퍼스'],[n(sum('total'))+'명','표결 참여'],[(sum('yes')/sum('total')*100).toFixed(1)+' %','찬성 비율']].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+$('fig').innerHTML=[[done.length+'곳','규탄 결의 표결을 마친 캠퍼스'],[n(sum('total'))+'명','표결 참여'],[(sum('yes')/sum('total')*100).toFixed(1)+' %','규탄 결의 찬성']].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
 $('sum').innerHTML=D.summary.map(s=>`<li>${e(s)}</li>`).join('');
 const cats=['전체',...new Set(D.rounds.flatMap(r=>r.items.map(i=>i.cat)))];let on='전체';
 $('f').innerHTML=cats.map(c=>`<button type="button" data-c="${e(c)}">${e(c)}</button>`).join('');
@@ -84,6 +88,8 @@ const td=D.schools.filter(s=>s.state==='오늘 총회');$('td').innerHTML=td.map
 const G=[...new Set(D.schools.map(s=>s.state))];
 $('sl').innerHTML=G.map(g=>`<h3>${e(g)} (${D.schools.filter(s=>s.state===g).length})</h3>`+D.schools.filter(s=>s.state===g).map(s=>{const v=s.votes;return `<div class="sch"><div><strong>${e(s.name)}</strong><span class="st${v?' y':''}">${v?'찬성 '+(v.yes/v.total*100).toFixed(1)+' %':e(s.when)}</span></div>${v?`<div class="g"><i style="width:${v.yes/v.total*100}%"></i></div><p>${e(s.when)}. ${n(v.total)}명 중 찬성 ${n(v.yes)}, 반대 ${v.no??'미확인'}, 기권 ${v.abstain??'미확인'}</p>`:''}${s.note?`<p>${e(s.note)}</p>`:''}${a(s)}</div>`}).join('')).join('');
 $('dl').innerHTML=D.schedule.map(s=>`<div class="day"><time>${e(s.when)}</time><div>${e(s.what)}<br>${a(s)}</div></div>`).join('');
+$('bl').innerHTML=D.background.map(b=>`<dt>${e(b.k)}</dt><dd>${e(b.v)}<br>${a(b)}</dd>`).join('');
+const Q=D.polls;$('pl').innerHTML=`<p class="sub">탄핵 자체에 대한 찬반이다. 학생총회의 ‘찬성’은 탄핵 규탄 결의에 찬성했다는 뜻이라 방향이 반대다.</p>`+Q.rows.map(r=>`<div class="pr"><b>${e(r.when)}</b><div class="pb"><span class="y" style="flex:${r.yes}">찬성 ${r.yes} %</span><span class="n" style="flex:${r.no}">반대 ${r.no} %</span><span class="z" style="flex:${r.etc}"><i hidden>유보 </i>${r.etc} %</span></div></div>`).join('')+`<p class="sub">맨 오른쪽은 의견 유보. ${e(Q.note)}</p>${a(Q)}`;
 $('cl').innerHTML=D.checks.map(s=>`<li>${e(s)}</li>`).join('');
 const S=[...document.querySelectorAll('main section')],T=S.map(s=>s.querySelector('h2').textContent);
 $('toc').innerHTML=S.map((s,i)=>`<a href="#${s.id}">${e(T[i])}</a>`).join('');

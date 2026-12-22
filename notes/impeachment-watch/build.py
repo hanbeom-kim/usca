@@ -18,6 +18,10 @@ for r in D['rounds']:
         if not 4<=len(i.get('title',''))<=30: E.append('title 4~30자: '+i['text'][:30])
         if len(i['text'])>220: E.append('220자 초과: '+i['text'][:30])
 if len(D['summary'])>6: E.append('summary 6줄 초과')
+for b in D['background']+[D['polls']]:
+    if not b['url'].startswith('https://') or not b['src']: E.append('배경·여론조사 출처 없음')
+for p in D['polls']['rows']:
+    if not 98<=p['yes']+p['no']+p['etc']<=102: E.append('여론조사 합계: '+p['when'])
 if E: sys.exit('\n'.join(E))
 D['schools'].sort(key=lambda s:ST.index(s['state']))
 os.makedirs(H+'/page',exist_ok=True)
