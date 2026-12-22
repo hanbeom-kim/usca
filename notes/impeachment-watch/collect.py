@@ -163,6 +163,16 @@ def live():
     print('%s 기준 | %s'%(now.strftime('%H:%M'),' / '.join('%s %s %s'%(x['name'],x['live'].get('start') or '',x['live']['step']) for x in T)))
     for z in out+a+b: print(z)
     if not a and not b: print('새 소식 없음')
+    # 다음 확인: 총회가 진행 중일 때만 하나씩 건다. 두 시간 조용하면 간격을 30분으로 늘린다.
+    NF=os.path.expanduser('~/.cache/impeachment-next.json')
+    try: st=json.load(open(NF))
+    except Exception: st={}
+    if a or b or 'news' not in st: st['news']=now.timestamp()
+    if st.get('next',0)-now.timestamp()>180: print('다음 확인: 이미 걸려 있음(%s). 더 걸지 않는다'%datetime.fromtimestamp(st['next'],K).strftime('%H:%M'))
+    else:
+        d=30 if now.timestamp()-st['news']>7200 else 10; st['next']=now.timestamp()+d*60
+        print('다음 확인: send_later delay_minutes=%d 하나'%d)
+    json.dump(st,open(NF,'w'))
 def quotes():
     D=json.load(open(os.path.join(H,'data.json'),encoding='utf8')); n=lambda t:re.sub(r'[\s“”‘’"\'.,·]','',t)
     L=[(q,i['url']) for r in D['rounds'] for i in r['items'] for q in re.findall('“([^”]+)”',i.get('title','')+' '+i['text'])]

@@ -24,12 +24,15 @@ for s in D['schools']:
     if s['state']=='오늘 총회' and not l: E.append('오늘 총회면 live 필요: '+s['name'])
     if not l: continue
     m=s['name']+' live: '
+    for x in l.get('log') or []:
+        if not re.fullmatch(r'\d\d일 \d\d:\d\d',str(x.get('t'))) or not 5<=len(x.get('v') or '')<=80 or not x.get('src') or not str(x.get('url')).startswith('https://'): E.append(m+'log는 {t:"22일 18:41", v:5~80자, src, url}: '+str(x)[:60])
+    if l.get('log'): l['log'].sort(key=lambda x:x['t'],reverse=True); l['asof'],l['src'],l['url']=(l['log'][0][k] for k in ('t','src','url'))
     if not re.fullmatch(r'\d{4}-\d\d-\d\d',l['date']) or not re.fullmatch(r'\d\d:\d\d',l.get('start') or '00:00'): E.append(m+'date·start 형식')
     if l['step'] not in STEP: E.append(m+'step은 '+' / '.join(STEP))
     for k in ('count','quorum'):
         if l.get(k) is not None and (type(l[k]) is not int or l[k]<1): E.append(m+k+'는 자연수나 null')
     if not l.get('asof') or not l.get('src') or not str(l.get('url')).startswith('https://'): E.append(m+'asof·src·url 필요')
-    if l['step'] in STEP[1:5] and not 10<=len(l.get('now') or '')<=80: E.append(m+'진행 중이면 now(지금 상황 한두 문장, 10~80자) 필요')
+    if l['step'] in STEP[1:5] and not l.get('log'): E.append(m+'진행 중이면 log(현장 기록)가 한 줄은 있어야 한다')
     for w in l.get('watch') or []:
         if not w.get('name') or not str(w.get('url')).startswith('https://'): E.append(m+'watch는 name과 https url')
     if (l['step']=='가결')!=bool(s.get('votes')): E.append(m+'가결이면 votes와 state도 함께 바꾼다')
