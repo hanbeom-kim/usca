@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22 21:53",
+ "updated": "2026-12-22 22:02",
  "summary": [
   {
    "k": "대학가",
-   "v": "서울대는 규탄 결의안을 논의 중이고 서강대도 정족수를 채웠다. 단국대·이화여대·경희대는 인원을 모으고 있다."
+   "v": "서울대와 서강대가 총회를 열어 규탄 결의안을 논의 중이다. 단국대·이화여대·경희대는 인원을 모으고 있다."
   },
   {
    "k": "대학가",
@@ -120,9 +120,9 @@
     "start": "16:00",
     "place": "죽전캠퍼스 범정관 앞 분수대",
     "step": "참석 집계 중",
-    "count": 1444,
+    "count": 1524,
     "quorum": 2542,
-    "note": "죽전·천안 공동 총회이고 22시까지 참석 인원을 센다",
+    "note": "죽전·천안 공동 총회다. 애초 22시까지 참석 인원을 세기로 했다",
     "asof": "22일 17:41",
     "src": "YTN",
     "url": "https://n.news.naver.com/mnews/article/052/0002450512",
@@ -140,16 +140,16 @@
     ],
     "log": [
      {
+      "t": "22일 21:53",
+      "v": "1,524명이 모여 24시까지 연장했고 1,900명이 되면 더 연장한다는 글이 여러 건이다(미확인)",
+      "src": "디시인사이드",
+      "url": "https://gall.dcinside.com/mgallery/board/view/?id=newconservativeparty&no=5842694"
+     },
+     {
       "t": "22일 21:43",
       "v": "디시 갤러리 두 곳에 1,444명이라는 글이 올라왔다(미확인)",
       "src": "디시인사이드",
       "url": "https://gall.dcinside.com/mgallery/board/view/?id=rightpolitics&no=1526191"
-     },
-     {
-      "t": "22일 21:40",
-      "v": "중계 채팅에 22시까지 1,500명이 모이면 연장한다는 글이 올라왔다(미확인)",
-      "src": "총학생회 중계 채팅",
-      "url": "https://www.youtube.com/watch?v=W0lzDmS-gpI"
      },
      {
       "t": "22일 21:37",
@@ -194,7 +194,7 @@
       "url": "https://www.yna.co.kr/view/AKR20261222148400061"
      }
     ],
-    "countAt": "21:43",
+    "countAt": "21:52",
     "countBy": "커뮤니티 집계, 미확인"
    },
    "ch": [
@@ -220,8 +220,8 @@
     "date": "2026-12-22",
     "start": "18:00",
     "place": "청년광장",
-    "step": "정족수 충족",
-    "count": 902,
+    "step": "개회·토론",
+    "count": 1052,
     "quorum": 902,
     "note": "",
     "asof": "22일 18:21",
@@ -239,6 +239,11 @@
       "official": false
      },
      {
+      "name": "채널A",
+      "url": "https://www.youtube.com/watch?v=EPyigKamgv0",
+      "official": false
+     },
+     {
       "name": "뉴스핌",
       "url": "https://www.youtube.com/watch?v=I5BtJ6DCodg",
       "official": false
@@ -246,16 +251,16 @@
     ],
     "log": [
      {
-      "t": "22일 21:40",
-      "v": "중계 채팅에 1,100명을 넘었다는 글이 올라왔다(미확인)",
-      "src": "SGBS 중계 채팅",
-      "url": "https://www.youtube.com/watch?v=nB8tfQ-MoOc"
+      "t": "22일 21:50",
+      "v": "1,052명이 참석한 가운데 총회를 개의했다",
+      "src": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261222_0003920007"
      },
      {
-      "t": "22일 21:36",
-      "v": "정족수 902명을 채웠다. 10년 만의 총회 성립이다",
+      "t": "22일 21:22",
+      "v": "정족수 902명을 채웠다. 총회 성립은 2016년 9월 이후 10년 만이다",
       "src": "뉴스1",
-      "url": "https://v.daum.net/v/20261222213649923"
+      "url": "https://v.daum.net/v/20261222215400193"
      },
      {
       "t": "22일 21:24",
@@ -306,7 +311,7 @@
       "url": "https://v.daum.net/v/20261222205212150"
      }
     ],
-    "countAt": "21:36"
+    "countAt": "21:50"
    },
    "ch": [
     {
@@ -356,13 +361,13 @@
       "official": false
      },
      {
-      "name": "JTBC",
-      "url": "https://www.youtube.com/watch?v=O_UfPZ7TFeM",
+      "name": "뉴스1",
+      "url": "https://www.youtube.com/watch?v=VzLJdvBckfc",
       "official": false
      },
      {
-      "name": "뉴스1",
-      "url": "https://www.youtube.com/watch?v=VzLJdvBckfc",
+      "name": "KNN",
+      "url": "https://www.youtube.com/watch?v=BSQDLvPgYA4",
       "official": false
      }
     ],
@@ -1405,7 +1410,7 @@
  "rounds": [
   {
    "label": "22일 22시",
-   "lead": "서울대가 규탄 결의안 질의응답에 들어갔고 서강대도 총회를 연다. 탄핵에 공동 입장을 낸 법원은 29곳으로 늘었다.",
+   "lead": "서울대에 이어 서강대도 21:50쯤 총회를 개의했다. 탄핵에 공동 입장을 낸 법원은 29곳으로 늘었다.",
    "items": [
     {
      "cat": "대학가",
@@ -1414,6 +1419,14 @@
      "text": "서울대 학생총회 참석 인원이 2,100명을 넘었다. 첫 안건인 대법원장 탄핵소추 규탄 결의안을 놓고 발제자의 취지 발표와 질의응답이 이어지고 있다.",
      "src": "YTN",
      "url": "https://v.daum.net/v/20261222214612095"
+    },
+    {
+     "cat": "대학가",
+     "time": "21:54",
+     "title": "서강대 총회 개의, 10년 만",
+     "text": "서강대 학생총회가 21:22쯤 정족수 902명을 채우고 21:50쯤 1,052명이 참석한 가운데 개의했다. 2016년 9월 이후 10년 만이다. 대법원장 탄핵소추 규탄 결의안과 후속 행동 위임안을 다룬다.",
+     "src": "뉴스1",
+     "url": "https://v.daum.net/v/20261222215400193"
     },
     {
      "cat": "법조·헌재",
@@ -1453,14 +1466,6 @@
    "label": "22일 21시",
    "lead": "서울대에 이어 서강대 총회도 성립했다. 동국대는 26일, 세종대는 28일 총회를 연다. 국회 측은 대법관 등 30여 명을 증인으로 신청했다.",
    "items": [
-    {
-     "cat": "대학가",
-     "time": "21:36",
-     "title": "서강대 총회 성립, 10년 만",
-     "text": "서강대 학생총회가 정족수 902명을 채웠다. 2016년 이후 10년 만이다. 대법원장 탄핵소추 규탄 결의안과 후속 행동 위임안을 다룬다.",
-     "src": "뉴스1",
-     "url": "https://v.daum.net/v/20261222213649923"
-    },
     {
      "cat": "대학가",
      "time": "20:47",
