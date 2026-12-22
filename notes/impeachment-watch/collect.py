@@ -1,0 +1,68 @@
+#!/usr/bin/env python3
+"""대법원장 탄핵소추 대학가 동향 수집기.
+  collect.py new            지난 실행 뒤 새로 뜬 기사 제목·커뮤니티 글만 출력(state/seen.json 갱신)
+  collect.py new --peek     seen.json을 갱신하지 않고 출력
+  collect.py read "검색어1" "검색어2" ...  검색어마다 네이버 뉴스(최근 1일) 1건의 본문을 병렬로 읽어 출력
+"""
+import sys,re,json,html,os,urllib.request,urllib.parse
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime,timezone,timedelta
+from email.utils import parsedate_to_datetime
+K=timezone(timedelta(hours=9)); H=os.path.dirname(os.path.abspath(__file__)); S=os.path.join(H,'state','seen.json')
+Q=['조희대 탄핵 학생총회','조희대 탄핵 총학생회','조희대 탄핵 시국선언','조희대 탄핵 대학생','대학생 총궐기 국회 행진','조희대 탄핵 헌법재판소','조희대 탄핵 민주당','조희대 탄핵 국민의힘','조희대 탄핵 청와대','조희대 탄핵 교수','조희대 탄핵 판사회의','조희대 탄핵 사설','조희대 탄핵 여론조사','조희대']
+def get(u,t=12):
+    r=urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126 Safari/537.36','Accept-Language':'ko'})
+    return urllib.request.urlopen(r,timeout=t).read().decode('utf8','replace')
+def txt(s): return re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',s))).strip()
+def key(t): return re.sub(r'[^0-9A-Za-z가-힣]','',re.sub(r' - [^-]+$','',t))[:40]
+def gnews(q):
+    try: x=get('https://news.google.com/rss/search?q='+urllib.parse.quote(q+' when:1d')+'&hl=ko&gl=KR&ceid=KR:ko')
+    except Exception as e: return [('ERR',q,str(e))]
+    return [(parsedate_to_datetime(re.search('<pubDate>(.*?)</pubDate>',i)[1]).astimezone(K).strftime('%m-%d %H:%M'),html.unescape(re.search('<title>(.*?)</title>',i,re.S)[1]),'') for i in re.findall(r'<item>(.*?)</item>',x,re.S)]
+def dc(p):
+    try: x=get('https://search.dcinside.com/post/p/%d/sort/latest/q/.EC.A1.B0.ED.9D.AC.EB.8C.80'%p)
+    except Exception as e: return [('ERR','dc',str(e))]
+    return [(d[5:].replace('.','-'),'[디시 %s] %s | %s'%(txt(g),txt(t),txt(b)[:90]),u) for u,t,b,g,d in re.findall(r'<a href="([^"]+)" target="_blank" class="tit_txt">(.*?)</a>\s*<p class="link_dsc_txt">(.*?)</p>.*?class="sub_txt">(.*?)</a><span class="date_time">(.*?)</span>',x,re.S)]
+def clien(_):
+    try: x=get('https://www.clien.net/service/search?q=%EC%A1%B0%ED%9D%AC%EB%8C%80&sort=recency')
+    except Exception as e: return [('ERR','clien',str(e))]
+    o=[]
+    for b in x.split('data-role="list-row"')[1:]:
+        t=re.search(r'data-role="list-title-text" title="([^"]*)"',b);u=re.search(r'href="(/service/board/[^"?]+)',b);d=re.search(r'class="timestamp">([^<]+)',b);c=re.search(r'data-comment-count=(\d+)',b);h=re.search(r'class="hit">([^<]+)',b)
+        if t and u and d:o.append((d[1][5:16],'[클리앙 조회 %s 댓글 %s] %s'%(h[1] if h else '?',c[1] if c else '?',html.unescape(t[1])),'https://www.clien.net'+u[1]))
+    return o
+def new(peek):
+    seen=set(json.load(open(S))) if os.path.exists(S) else set()
+    with ThreadPoolExecutor(6) as ex: N=[y for l in ex.map(gnews,Q) for y in l]; C=[y for l in ex.map(dc,(1,2,3)) for y in l]+clien(0)
+    for name,L in (('뉴스',N),('커뮤니티',C)):
+        out={}
+        for d,t,u in L:
+            k=key(t)
+            if d=='ERR': print('수집 오류:',t,u); continue
+            if k and k not in seen and k not in out: out[k]=(d,t,u)
+        print('## %s 새 항목 %d건'%(name,len(out)))
+        L2=sorted(out.values()); cap=110 if name=='뉴스' else 45
+        if len(L2)>cap: print('(최신 %d건만 표시)'%cap)
+        for d,t,u in L2[-cap:]: print(d,t[:110],u)
+        seen|=set(out)
+    if not peek:
+        os.makedirs(os.path.dirname(S),exist_ok=True); json.dump(sorted(seen),open(S,'w'),ensure_ascii=False,indent=0)
+def body(u):
+    x=get(u,8); g=lambda p:(re.search(p,x,re.S) or [0,''])[1]
+    t=txt(g(r'<h2 id="title_area"[^>]*>(.*?)</h2>')) or html.unescape(g(r'og:title" content="([^"]*)"')); m=html.unescape(g(r'og:article:author" content="([^"|]*)')); d=g(r'data-date-time="([^"]*)"'); o=html.unescape(g(r'<a href="([^"]*)"[^>]*media_end_head_origin_link'))
+    i=x.find('<article id="dic_area"'); b=txt(x[i:x.find('</article>',i)]) if i>0 else ''
+    return '### %s | %s | %s\n%s %s\n%s\n'%(t,m.strip(),d,u,o,b[:1800])
+def one(q):
+    for _ in (1,2):
+        try:
+            x=get('https://search.naver.com/search.naver?ssc=tab.news.all&sort=0&pd=4&query='+urllib.parse.quote(q),8)
+            L=re.findall(r'https://n\.news\.naver\.com/mnews/article/\d+/\d+',x)
+            return body(L[0]) if L else '### 결과 없음: '+q
+        except Exception as e: err=e
+    return '### 실패 %s %s'%(q,err)
+if __name__=='__main__':
+    a=sys.argv
+    if a[1]=='new': new('--peek' in a)
+    else:
+        with ThreadPoolExecutor(6) as ex:
+            for r in ex.map(one,a[2:]): print(r)

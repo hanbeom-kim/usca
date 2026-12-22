@@ -1,0 +1,24 @@
+#!/usr/bin/env python3
+"""data.json 검사 → page/index.html 생성. 형식이 틀리면 중단한다."""
+import json,os,re,sys
+H=os.path.dirname(os.path.abspath(__file__)); D=json.load(open(H+'/data.json',encoding='utf8')); E=[]
+CAT={'대학가','정치권','정부·경찰','법조·헌재','학계','언론','커뮤니티'}
+ST=['규탄 결의 가결','결의 부결·무산','오늘 총회','총회·투표 확정','소집 절차·검토']
+if not re.fullmatch(r'\d{4}-\d\d-\d\d \d\d:\d\d',D['updated']): E.append('updated 형식')
+for s in D['schools']:
+    if s['state'] not in ST: E.append('state: '+s['name'])
+    v=s.get('votes')
+    if v and (v['yes']>v['total'] or (None not in (v.get('no'),v.get('abstain')) and v['yes']+v['no']+v['abstain']!=v['total'])): E.append('표 합계 불일치: '+s['name'])
+    if (s['state']==ST[0])!=bool(v): E.append('가결이면 votes 필요, 아니면 없어야 함: '+s['name'])
+if len({s['name'] for s in D['schools']})!=len(D['schools']): E.append('대학 중복')
+for r in D['rounds']:
+    for i in r['items']:
+        if i['cat'] not in CAT: E.append('cat: '+i['cat'])
+        if not i.get('url','').startswith('https://') or not i.get('src'): E.append('출처 없음: '+i['text'][:30])
+        if len(i['text'])>220: E.append('220자 초과: '+i['text'][:30])
+if len(D['summary'])>6: E.append('summary 6줄 초과')
+if E: sys.exit('\n'.join(E))
+D['schools'].sort(key=lambda s:ST.index(s['state']))
+os.makedirs(H+'/page',exist_ok=True)
+open(H+'/page/index.html','w',encoding='utf8').write(open(H+'/template.html',encoding='utf8').read().replace('/*DATA*/',json.dumps(D,ensure_ascii=False).replace('<','\\u003c')))
+print('ok',len(D['rounds']),'구간',sum(len(r['items']) for r in D['rounds']),'건')
