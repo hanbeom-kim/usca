@@ -146,7 +146,7 @@ stt=s=>Date.parse(`${s.live.date}T${s.live.start||'23:59'}:00+09:00`),pp=s=>SP[s
 wl=s=>{const w=(s.live||{}).watch||[];return [...w.filter(x=>x.official),...w.filter(x=>!x.official),...(s.ch||[]).map(c=>({name:c.name+' 채널',url:'https://www.youtube.com/'+encodeURI(c.id)+'/streams',off:1})).slice(0,w.some(x=>x.official)?0:9)]},
 ln=x=>`<a href="${e(x.url)}" target="_blank" rel="noopener">${e(x.name)}</a>`,
 TD=D.schools.filter(s=>s.live&&(s.live.date===day||pp(s)>=1&&pp(s)<4)),
-qn=(s,t)=>{const l=s.live,q=qr(s);return l.count!=null?`<b>${n(l.count)}</b>${q?' / '+n(q)+'명':'명 참석'}`:q?`정족수 ${n(q)}명`:e(s.qrule||'정족수 확인 중')};
+qn=(s,t)=>{const l=s.live,q=qr(s);return l.count!=null?`<b>${n(l.count)}</b>${q?' / '+n(q)+'명':'명 참석'}${l.countAt&&!s.votes?` (${e(l.countAt)})`:''}`:q?`정족수 ${n(q)}명`:e(s.qrule||'정족수 확인 중')};
 const lt=x=>e(x.t.replace(new RegExp('^'+DD+'일 '),'')),ll=L=>`<ol class="lg">${L.map(x=>`<li><time>${lt(x)}</time><span>${e(x.v)} <a href="${e(x.url)}" target="_blank" rel="noopener">${e(x.src)}</a></span></li>`).join('')}</ol>`,
 lg=(l,v)=>(l.log||[]).length>1?`<details class="n"><summary class="ar">${e(v)}<small>현장 기록 ${l.log.length}건</small></summary>${ll(l.log)}</details>`:`<p class="n">${e(v)}</p>`;
 const EV=(D.events||[]).map(x=>({...x,t0:Date.parse(`${x.date}T${x.start}:00+09:00`),t1:Date.parse(`${x.date}T${x.end}:00+09:00`)})),ev=x=>{const st=x.steps.map(([t])=>Date.parse(`${x.date}T${t}:00+09:00`)),c=st.filter(t=>t<=Date.now()).length,k=x.at!=null?x.at:c,on=Date.now()>=x.t0&&Date.now()<x.t1+36e5&&!x.done;return {on,k,sure:x.at!=null}},

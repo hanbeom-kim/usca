@@ -136,7 +136,10 @@ def live():
         elif isinstance(o,list):
             for v in o: yield from wk(v,k)
     def yt(u):
-        time.sleep(.5); return json.loads(re.search(r'ytInitialData\s*=\s*(\{.*?\});</script>',get(u,12),re.S)[1])
+        for i in (0,1):  # 200인데 내용이 빈 화면일 때만 한 번 더 부른다. 차단·오류는 get에서 바로 끝난다
+            time.sleep(.5+i); m=re.search(r'ytInitialData\s*=\s*(\{.*?\});</script>',get(u,12),re.S)
+            if m: return json.loads(m[1])
+        raise ValueError('빈 화면')
     def tube(_):
         o=[]; tx=lambda v:''.join(z['text'] for z in (v or {}).get('runs',[])); P=[]; ok=True
         try:
@@ -154,7 +157,7 @@ def live():
                 except Exception as e: f=True; o.append('%s %s 채널 실패 %s'%(x['name'],c['name'],e)); continue
                 for v in list(wk(J,'lockupViewModel'))[:5]:
                     h=v.get('metadata',{}).get('lockupMetadataViewModel',{}).get('title',{}).get('content','')
-                    if 'BADGE_STYLE_LIVE' in json.dumps(v) and re.search('총회|시국|탄핵',h): C.append({'name':c['name'],'url':'https://www.youtube.com/watch?v='+v['contentId'],'official':True})
+                    if 'BADGE_STYLE_LIVE' in json.dumps(v) and (re.search('총회|시국|탄핵',h) or '총학생회' in c['name']): C.append({'name':c['name'],'url':'https://www.youtube.com/watch?v='+v['contentId'],'official':True})
             if f: C=C or [w for w in old if w.get('official')]
             N2=[]; Z=sorted((sum(1 for y in T if y is not x and rx[y['name']].search(p[2])),p[0],p[1]) for p in P if rx[x['name']].search(p[2]))
             for _,k,i in Z:
