@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 17:55",
+ "updated": "2026-12-22 18:21",
  "summary": [
   {
    "k": "대학가",
@@ -40,7 +40,8 @@
     "no": null,
     "abstain": null
    },
-   "sido": "서울"
+   "sido": "서울",
+   "quorum": 2000
   },
   {
    "name": "중앙대 서울",
@@ -55,7 +56,8 @@
     "no": 7,
     "abstain": 275
    },
-   "sido": "서울"
+   "sido": "서울",
+   "quorum": 2384
   },
   {
    "name": "중앙대 다빈치",
@@ -85,7 +87,8 @@
     "no": 14,
     "abstain": 28
    },
-   "sido": "부산"
+   "sido": "부산",
+   "quorum": 3164
   },
   {
    "name": "연세대",
@@ -100,7 +103,8 @@
     "no": 13,
     "abstain": 53
    },
-   "sido": "서울"
+   "sido": "서울",
+   "quorum": 2710
   },
   {
    "name": "단국대",
@@ -109,7 +113,26 @@
    "note": "죽전·천안 공동 총회, 죽전 범정관 앞 분수대. 통합 정족수 2,542명. 22시까지 참석 인원을 센다.",
    "src": "연합뉴스",
    "url": "https://n.news.naver.com/mnews/article/001/0016514914",
-   "sido": "경기"
+   "sido": "경기",
+   "live": {
+    "date": "2026-12-22",
+    "start": "16:00",
+    "place": "죽전캠퍼스 범정관 앞 분수대",
+    "step": "참석 집계 중",
+    "count": null,
+    "quorum": 2542,
+    "note": "죽전·천안 공동 총회이고 22시까지 참석 인원을 센다",
+    "asof": "22일 17:41",
+    "src": "YTN",
+    "url": "https://n.news.naver.com/mnews/article/052/0002450512",
+    "watch": [
+     {
+      "name": "총학생회 유튜브",
+      "url": "https://www.youtube.com/watch?v=oDSC4fDER8k",
+      "official": true
+     }
+    ]
+   }
   },
   {
    "name": "서강대",
@@ -118,7 +141,36 @@
    "note": "청년광장. 정족수 901명.",
    "src": "머니투데이",
    "url": "https://n.news.naver.com/mnews/article/008/0005458694",
-   "sido": "서울"
+   "sido": "서울",
+   "live": {
+    "date": "2026-12-22",
+    "start": "18:00",
+    "place": "청년광장",
+    "step": "소집 전",
+    "count": null,
+    "quorum": 901,
+    "note": "",
+    "asof": "22일 17:12",
+    "src": "MBN",
+    "url": "https://n.news.naver.com/mnews/article/057/0001983779",
+    "watch": [
+     {
+      "name": "학교 방송국 SGBS",
+      "url": "https://www.youtube.com/watch?v=Xf2ID6Ey8PQ",
+      "official": true
+     },
+     {
+      "name": "SBS 뉴스",
+      "url": "https://www.youtube.com/watch?v=m6y3ALDGcOU",
+      "official": false
+     },
+     {
+      "name": "뉴스핌TV",
+      "url": "https://www.youtube.com/watch?v=I5BtJ6DCodg",
+      "official": false
+     }
+    ]
+   }
   },
   {
    "name": "서울대",
@@ -127,16 +179,73 @@
    "note": "아크로폴리스광장. 정족수 1,631명. 헌재의 공정·신속 심리 촉구 안건도 함께 다룬다.",
    "src": "머니투데이",
    "url": "https://n.news.naver.com/mnews/article/008/0005458694",
-   "sido": "서울"
+   "sido": "서울",
+   "live": {
+    "date": "2026-12-22",
+    "start": "18:30",
+    "place": "아크로폴리스광장",
+    "step": "소집 전",
+    "count": null,
+    "quorum": 1631,
+    "note": "헌재의 공정·신속 심리 촉구 안건도 함께 다룬다",
+    "asof": "22일 17:12",
+    "src": "MBN",
+    "url": "https://n.news.naver.com/mnews/article/057/0001983779",
+    "watch": [
+     {
+      "name": "연합뉴스TV",
+      "url": "https://www.youtube.com/watch?v=TsOzE4z42FM",
+      "official": false
+     },
+     {
+      "name": "JTBC 뉴스",
+      "url": "https://www.youtube.com/watch?v=2jz9nrgoNDE",
+      "official": false
+     },
+     {
+      "name": "MBC 뉴스",
+      "url": "https://www.youtube.com/watch?v=tfBv36VRObM",
+      "official": false
+     },
+     {
+      "name": "채널A 뉴스",
+      "url": "https://www.youtube.com/watch?v=qlK_1Irkck4",
+      "official": false
+     },
+     {
+      "name": "뉴스1TV",
+      "url": "https://www.youtube.com/watch?v=VzLJdvBckfc",
+      "official": false
+     },
+     {
+      "name": "KBS 뉴스",
+      "url": "https://www.youtube.com/watch?v=QnuRtw53KC0",
+      "official": false
+     }
+    ]
+   }
   },
   {
    "name": "이화여대",
    "state": "오늘 총회",
    "when": "오늘 19:00",
-   "note": "교내 대강당. 나무위키에는 정족수가 1,485명으로 적혀 있다(기사 미확인).",
+   "note": "교내 대강당. 전체 재학생의 10분의 1인 1,485명 이상이 모여야 연다.",
    "src": "연합뉴스",
    "url": "https://n.news.naver.com/mnews/article/001/0016511677",
-   "sido": "서울"
+   "sido": "서울",
+   "live": {
+    "date": "2026-12-22",
+    "start": "19:00",
+    "place": "교내 대강당",
+    "step": "소집 전",
+    "count": null,
+    "quorum": 1485,
+    "note": "규탄을 전제하지 않고 논의한다",
+    "asof": "22일 17:46",
+    "src": "머니투데이",
+    "url": "https://n.news.naver.com/mnews/article/008/0005458694",
+    "watch": []
+   }
   },
   {
    "name": "경희대 서울",
@@ -145,7 +254,27 @@
    "note": "노천극장. 정회원 7분의 1 이상이 모여야 연다.",
    "src": "뉴시스",
    "url": "https://n.news.naver.com/mnews/article/003/0014398618",
-   "sido": "서울"
+   "sido": "서울",
+   "live": {
+    "date": "2026-12-22",
+    "start": "19:00",
+    "place": "서울캠퍼스 노천극장",
+    "step": "소집 전",
+    "count": null,
+    "quorum": null,
+    "note": "정회원 7분의 1 이상이 모여야 연다",
+    "asof": "22일 17:12",
+    "src": "MBN",
+    "url": "https://n.news.naver.com/mnews/article/057/0001983779",
+    "watch": [
+     {
+      "name": "연합뉴스TV",
+      "url": "https://www.youtube.com/watch?v=7pGZeg5ot8I",
+      "official": false
+     }
+    ]
+   },
+   "qrule": "정회원 1/7 이상"
   },
   {
    "name": "전남대",
@@ -154,7 +283,20 @@
    "note": "민주마루. 정족수 1,523명.",
    "src": "뉴시스",
    "url": "https://n.news.naver.com/mnews/article/003/0014398574",
-   "sido": "광주"
+   "sido": "광주",
+   "live": {
+    "date": "2026-12-23",
+    "start": "13:00",
+    "place": "민주마루",
+    "step": "소집 전",
+    "count": null,
+    "quorum": 1523,
+    "note": "",
+    "asof": "22일 17:55",
+    "src": "뉴시스",
+    "url": "https://n.news.naver.com/mnews/article/003/0014398574",
+    "watch": []
+   }
   },
   {
    "name": "아주대",
@@ -163,7 +305,20 @@
    "note": "노천극장. 정족수 1,055명. 못 채우면 의결 권한이 전체학생대표자회의로 넘어간다.",
    "src": "뉴스1",
    "url": "https://n.news.naver.com/mnews/article/421/0009358805",
-   "sido": "경기"
+   "sido": "경기",
+   "live": {
+    "date": "2026-12-23",
+    "start": "16:00",
+    "place": "노천극장",
+    "step": "소집 전",
+    "count": null,
+    "quorum": 1055,
+    "note": "못 채우면 의결 권한이 전체학생대표자회의로 넘어간다",
+    "asof": "22일 17:55",
+    "src": "뉴스1",
+    "url": "https://n.news.naver.com/mnews/article/421/0009358805",
+    "watch": []
+   }
   },
   {
    "name": "포스텍",
@@ -172,7 +327,20 @@
    "note": "대강당과 온라인. 정족수 606명.",
    "src": "뉴시스",
    "url": "https://n.news.naver.com/mnews/article/003/0014398574",
-   "sido": "경북"
+   "sido": "경북",
+   "live": {
+    "date": "2026-12-23",
+    "start": "22:00",
+    "place": "대강당과 온라인",
+    "step": "소집 전",
+    "count": null,
+    "quorum": 606,
+    "note": "",
+    "asof": "22일 17:55",
+    "src": "뉴시스",
+    "url": "https://n.news.naver.com/mnews/article/003/0014398574",
+    "watch": []
+   }
   },
   {
    "name": "서울시립대",
@@ -181,7 +349,20 @@
    "note": "교내 대강당.",
    "src": "연합뉴스",
    "url": "https://n.news.naver.com/mnews/article/001/0016511677",
-   "sido": "서울"
+   "sido": "서울",
+   "live": {
+    "date": "2026-12-23",
+    "start": "10:00",
+    "place": "교내 대강당",
+    "step": "소집 전",
+    "count": null,
+    "quorum": null,
+    "note": "",
+    "asof": "22일 17:55",
+    "src": "연합뉴스",
+    "url": "https://n.news.naver.com/mnews/article/001/0016511677",
+    "watch": []
+   }
   },
   {
    "name": "한양대",
@@ -190,7 +371,20 @@
    "note": "서울캠퍼스 노천극장.",
    "src": "연합뉴스",
    "url": "https://n.news.naver.com/mnews/article/001/0016511677",
-   "sido": "서울"
+   "sido": "서울",
+   "live": {
+    "date": "2026-12-23",
+    "start": "13:00",
+    "place": "서울캠퍼스 노천극장",
+    "step": "소집 전",
+    "count": null,
+    "quorum": null,
+    "note": "",
+    "asof": "22일 17:55",
+    "src": "연합뉴스",
+    "url": "https://n.news.naver.com/mnews/article/001/0016511677",
+    "watch": []
+   }
   },
   {
    "name": "성균관대",
@@ -199,7 +393,20 @@
    "note": "인문사회과학캠퍼스 금잔디광장. 인문사회 1,004명과 자연과학 838명을 모두 채워야 연다.",
    "src": "연합뉴스",
    "url": "https://www.yna.co.kr/view/AKR20261221100051004",
-   "sido": "서울"
+   "sido": "서울",
+   "live": {
+    "date": "2026-12-23",
+    "start": "13:00",
+    "place": "인문사회과학캠퍼스 금잔디광장",
+    "step": "소집 전",
+    "count": null,
+    "quorum": 1842,
+    "note": "인문사회 1,004명과 자연과학 838명을 모두 채워야 연다",
+    "asof": "22일 17:55",
+    "src": "연합뉴스",
+    "url": "https://www.yna.co.kr/view/AKR20261221100051004",
+    "watch": []
+   }
   },
   {
    "name": "서울과기대",
@@ -208,7 +415,20 @@
    "note": "나무위키에는 13시로 적혀 있다. 기사로는 날짜만 확인했다.",
    "src": "뉴시스",
    "url": "https://n.news.naver.com/mnews/article/003/0014398833",
-   "sido": "서울"
+   "sido": "서울",
+   "live": {
+    "date": "2026-12-23",
+    "start": null,
+    "place": "",
+    "step": "소집 전",
+    "count": null,
+    "quorum": null,
+    "note": "",
+    "asof": "22일 17:55",
+    "src": "뉴시스",
+    "url": "https://n.news.naver.com/mnews/article/003/0014398833",
+    "watch": []
+   }
   },
   {
    "name": "건국대",
@@ -217,7 +437,20 @@
    "note": "나무위키에는 14시로 적혀 있다. 기사로는 날짜만 확인했다.",
    "src": "뉴시스",
    "url": "https://n.news.naver.com/mnews/article/003/0014398833",
-   "sido": "서울"
+   "sido": "서울",
+   "live": {
+    "date": "2026-12-23",
+    "start": null,
+    "place": "",
+    "step": "소집 전",
+    "count": null,
+    "quorum": null,
+    "note": "",
+    "asof": "22일 17:55",
+    "src": "뉴시스",
+    "url": "https://n.news.naver.com/mnews/article/003/0014398833",
+    "watch": []
+   }
   },
   {
    "name": "전북대",
@@ -235,7 +468,8 @@
    "note": "대운동장. 정족수 2,000명.",
    "src": "뉴시스",
    "url": "https://n.news.naver.com/mnews/article/003/0014398574",
-   "sido": "대구"
+   "sido": "대구",
+   "quorum": 2000
   },
   {
    "name": "홍익대",
@@ -280,7 +514,8 @@
    "note": "전체학생대표자회의가 76명 전원 찬성으로 직권 소집 안건을 가결했다. 정족수 1,327명. 학교 협의에 따라 미뤄질 수 있다.",
    "src": "파이낸셜뉴스",
    "url": "https://n.news.naver.com/mnews/article/014/0005623097",
-   "sido": "서울"
+   "sido": "서울",
+   "quorum": 1327
   },
   {
    "name": "인하대",
@@ -298,7 +533,8 @@
    "note": "연서명 514명(15시 30분 기준)으로 요건 500명을 넘겼다. 총회에는 1,000명 이상이 출석해야 한다.",
    "src": "연합뉴스",
    "url": "https://n.news.naver.com/mnews/article/001/0016514897",
-   "sido": "인천"
+   "sido": "인천",
+   "quorum": 1000
   },
   {
    "name": "국립부경대",
@@ -343,7 +579,20 @@
    "note": "서울캠퍼스 잔디광장. 규탄 결의와 총궐기 참여 결의를 다룬다.",
    "src": "뉴시스",
    "url": "https://n.news.naver.com/mnews/article/003/0014399580",
-   "sido": "서울"
+   "sido": "서울",
+   "live": {
+    "date": "2026-12-23",
+    "start": "10:00",
+    "place": "서울캠퍼스 잔디광장",
+    "step": "소집 전",
+    "count": null,
+    "quorum": null,
+    "note": "규탄 결의와 총궐기 참여 결의를 다룬다",
+    "asof": "22일 17:55",
+    "src": "뉴시스",
+    "url": "https://n.news.naver.com/mnews/article/003/0014399580",
+    "watch": []
+   }
   },
   {
    "name": "충남대",
@@ -442,9 +691,27 @@
   },
   {
    "when": "23일 17:00",
-   "what": "전국 대학생 총궐기, 신촌. 19:00 출정식, 20:00 서강대교를 거쳐 행진, 21:30~23:00 국회 앞 집회. 주최 측 예상 31개 대학 5,000명. 경희대·시립대·외대는 13:30쯤 청량리역에서 출발해 합류.",
+   "what": "전국 대학생 총궐기. 주최 측 예상 31개 대학 5,000명. 경희대·시립대·외대는 13:30쯤 청량리역에서 출발해 합류한다.",
    "src": "경향신문",
-   "url": "https://n.news.naver.com/mnews/article/032/0003490457"
+   "url": "https://n.news.naver.com/mnews/article/032/0003490457",
+   "steps": [
+    [
+     "17:00",
+     "집회"
+    ],
+    [
+     "19:00",
+     "출정식"
+    ],
+    [
+     "20:00",
+     "행진"
+    ],
+    [
+     "21:30",
+     "집회"
+    ]
+   ]
   },
   {
    "when": "28일 15:00",
@@ -1186,40 +1453,119 @@
  ],
  "background": [
   {
-   "k": "12월 10일 가결",
-   "v": "국회가 재석 180명 중 찬성 169, 반대 4, 기권 3, 무효 4로 탄핵소추안을 가결했다. 현직 대법원장이 탄핵심판을 받는 것은 처음이고, 직무는 바로 정지됐다.",
+   "k": "12월 10일 국회 가결",
+   "v": "현직 대법원장이 탄핵심판을 받는 것은 처음이고, 직무는 바로 정지됐다.",
    "src": "매일경제",
-   "url": "https://n.news.naver.com/mnews/article/009/0005781056"
+   "url": "https://n.news.naver.com/mnews/article/009/0005781056",
+   "viz": {
+    "type": "seats",
+    "parts": [
+     [
+      "찬성",
+      169
+     ],
+     [
+      "반대",
+      4
+     ],
+     [
+      "기권",
+      3
+     ],
+     [
+      "무효",
+      4
+     ]
+    ]
+   }
   },
   {
-   "k": "소추 사유 6가지",
-   "v": "① 12·3 비상계엄 때 사법권 수호 조치를 하지 않음\n② 이재명 당시 후보 공직선거법 사건의 이례적 절차\n③ 대법관 제청권 장기 불행사와 재제청 거부\n④ 내란 재판 절차의 하자\n⑤ 국회 출석·증언 거부\n⑥ 대법관 격려금과 업무추진비 집행",
+   "k": "소추 사유 6가지와 전문가 전망",
+   "v": "막대는 한겨레21이 물은 전문가 11명 가운데 그 사유로 인용될 가능성이 있다고 꼽은 사람 수다(복수 응답).",
    "src": "뉴스1",
-   "url": "https://n.news.naver.com/mnews/article/421/0009356742"
+   "url": "https://n.news.naver.com/mnews/article/421/0009356742",
+   "more": [
+    {
+     "src": "주간경향",
+     "url": "https://n.news.naver.com/mnews/article/033/0000054223"
+    }
+   ],
+   "viz": {
+    "type": "grounds",
+    "of": 11,
+    "rows": [
+     [
+      "12·3 비상계엄 때 사법권 수호 조치를 하지 않음",
+      4
+     ],
+     [
+      "이재명 당시 후보 공직선거법 사건의 이례적 절차",
+      4
+     ],
+     [
+      "대법관 제청권 장기 불행사와 재제청 거부",
+      2
+     ],
+     [
+      "내란 재판 절차의 하자",
+      0
+     ],
+     [
+      "국회 출석·증언 거부",
+      0
+     ],
+     [
+      "대법관 격려금과 업무추진비 집행",
+      0
+     ]
+    ]
+   }
   },
   {
-   "k": "국회 측 주장",
-   "v": "탄핵 대상은 대법원장 개인 한 명이고, 사유도 재판 내용이 아니라 직무상 헌법·법률 위반이라고 한다.",
+   "k": "양쪽 주장",
+   "v": "",
    "src": "시사저널",
-   "url": "https://n.news.naver.com/mnews/article/586/0000144797"
+   "url": "https://n.news.naver.com/mnews/article/586/0000144797",
+   "viz": {
+    "type": "sides",
+    "rows": [
+     [
+      "국회 측",
+      "탄핵 대상은 대법원장 개인 한 명이고, 사유도 재판 내용이 아니라 직무상 헌법·법률 위반이라고 한다.",
+      "시사저널",
+      "https://n.news.naver.com/mnews/article/586/0000144797"
+     ],
+     [
+      "대법원장 측",
+      "재판을 문제 삼은 소추는 탄핵 사유가 될 수 없고 소추권 남용이라며, 본안을 따지기 전에 각하해 달라고 한다.",
+      "뉴스1",
+      "https://n.news.naver.com/mnews/article/421/0009356742"
+     ]
+    ]
+   }
   },
   {
-   "k": "대법원장 측 주장",
-   "v": "재판을 문제 삼은 소추는 탄핵 사유가 될 수 없고 소추권 남용이라며, 본안을 따지기 전에 각하해 달라고 한다.",
-   "src": "뉴스1",
-   "url": "https://n.news.naver.com/mnews/article/421/0009356742"
-  },
-  {
-   "k": "날짜가 쟁점인 이유",
-   "v": "대법원장의 정년은 2027년 6월 5일이고, 법이 정한 심판 기간 180일은 6월 8일에 찬다. 결정이 늦으면 업무에 복귀하지 못한 채 퇴임할 수 있다.",
+   "k": "정년이 심판 기한보다 사흘 빠르다",
+   "v": "결정이 늦어지면 대법원장이 업무에 복귀하지 못한 채 퇴임할 수 있다.",
    "src": "조선비즈",
-   "url": "https://n.news.naver.com/mnews/article/366/0001213015"
-  },
-  {
-   "k": "전문가 11명의 전망",
-   "v": "한겨레21이 묻자 사유 6가지 중 3가지에서만 인용 가능성을 꼽은 사람이 나왔다(복수 응답). 계엄 대응 4명, 선거법 재판 절차 4명, 대법관 제청 2명이다.",
-   "src": "주간경향",
-   "url": "https://n.news.naver.com/mnews/article/033/0000054223"
+   "url": "https://n.news.naver.com/mnews/article/366/0001213015",
+   "viz": {
+    "type": "dates",
+    "rows": [
+     [
+      "2026-12-10",
+      "가결, 직무 정지"
+     ],
+     [
+      "2027-06-05",
+      "대법원장 정년"
+     ],
+     [
+      "2027-06-08",
+      "심판 기간 180일 끝"
+     ]
+    ]
+   }
   }
  ],
  "polls": {

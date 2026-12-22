@@ -4,6 +4,7 @@
   collect.py new --peek     seen.json을 갱신하지 않고 출력
   collect.py read "검색어1" "검색어2" ...  검색어마다 네이버 뉴스(최근 1일) 1건의 본문을 병렬로 읽어 출력
   collect.py brief          사용자의 챗GPT 브리핑 사이트에서 지난번 뒤 바뀐 줄과 출처 링크만 출력
+  collect.py live           오늘 총회(결과가 안 나온 학교)의 최근 기사 제목, 참석 인원 문장, 유튜브 생중계 목록
   collect.py quotes         data.json의 “ ” 인용이 출처 기사에 글자 그대로 있는지 대조(띄어쓰기 무시)
 """
 import sys,re,json,html,os,urllib.request,urllib.parse
@@ -70,6 +71,38 @@ def brief():
     N=[l for l in dict.fromkeys(L) if len(l)>7 and l not in seen]
     print('## 챗GPT 브리핑 새 줄 %d개'%len(N)); print('\n'.join(l[:400] for l in N[:80]))
     json.dump(sorted(seen|set(L)),open(B,'w'),ensure_ascii=False,indent=0)
+def live():
+    D=json.load(open(os.path.join(H,'data.json'),encoding='utf8')); t=datetime.now(K).strftime('%Y-%m-%d')
+    N=[x['name'].split(' ')[0] for x in D['schools'] if (x.get('live') or {}).get('date')==t and x['live']['step'] not in ('가결','부결','무산')]
+    if not N: print('오늘 남은 총회 없음'); return
+    def g(q):
+        try: x=get('https://news.google.com/rss/search?q='+urllib.parse.quote(q+' 학생총회 when:3h')+'&hl=ko&gl=KR&ceid=KR:ko',10)
+        except Exception as e: return '## %s 구글 뉴스 실패 %s'%(q,e)
+        L=sorted((parsedate_to_datetime(re.search('<pubDate>(.*?)</pubDate>',i)[1]).astimezone(K).strftime('%H:%M'),html.unescape(re.search('<title>(.*?)</title>',i,re.S)[1])) for i in re.findall(r'<item>(.*?)</item>',x,re.S))
+        L=[z for z in L if q[:2] in z[1]] or L[-3:]
+        return '## %s 제목\n'%q+'\n'.join('%s %s'%z for z in L[-6:])
+    def n(q):
+        try:
+            x=get('https://search.naver.com/search.naver?ssc=tab.news.all&sort=1&pd=4&query='+urllib.parse.quote(q+' 학생총회'),10); o=[]
+            for l in list(dict.fromkeys(re.findall(r'https://n\.news\.naver\.com/mnews/article/\d+/\d+',x)))[:4]:
+                h=body(l).split('\n'); m=[z.strip() for z in re.split(r'(?<=다)\.|/',h[2]) if q[:2] in z and re.search(r'\d명|정족수|개회|개의|표결|가결|부결|무산',z)]
+                if m: o.append(h[0][4:]+' '+l+'\n   '+' / '.join(m)[:420])
+            return '## %s 최신 기사\n'%q+'\n'.join(o)
+        except Exception as e: return '## %s 네이버 실패 %s'%(q,e)
+    def y(_):
+        try:
+            x=get('https://www.youtube.com/results?search_query='+urllib.parse.quote('학생총회')+'&sp=EgJAAQ%253D%253D&hl=ko&gl=KR',14); o=[]
+            def w(j):
+                if isinstance(j,dict):
+                    if 'videoRenderer' in j: o.append(j['videoRenderer'])
+                    for v in j.values(): w(v)
+                elif isinstance(j,list):
+                    for v in j: w(v)
+            w(json.loads(re.search(r'ytInitialData\s*=\s*(\{.*?\});</script>',x,re.S)[1])); T=lambda v:''.join(z['text'] for z in (v or {}).get('runs',[]))
+            return '## 유튜브 생중계\n'+'\n'.join('%s | %s | %s'%(v['videoId'],T(v.get('ownerText')),T(v.get('title'))[:80]) for v in o[:25])
+        except Exception as e: return '## 유튜브 실패 %s (다시 부르지 않는다)'%e
+    with ThreadPoolExecutor(6) as ex:
+        for z in ex.map(lambda f:f[0](f[1]),[(y,0)]+[(f,q) for q in N for f in (g,n)]): print(z)
 def quotes():
     D=json.load(open(os.path.join(H,'data.json'),encoding='utf8')); n=lambda t:re.sub(r'[\s“”‘’"\'.,·]','',t)
     L=[(q,i['url']) for r in D['rounds'] for i in r['items'] for q in re.findall('“([^”]+)”',i.get('title','')+' '+i['text'])]
@@ -90,6 +123,7 @@ if __name__=='__main__':
     a=sys.argv
     if a[1]=='new': new('--peek' in a)
     elif a[1]=='brief': brief()
+    elif a[1]=='live': live()
     elif a[1]=='quotes': quotes()
     else:
         with ThreadPoolExecutor(6) as ex:

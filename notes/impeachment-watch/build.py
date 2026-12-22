@@ -14,16 +14,42 @@ for s in D['schools']:
     v=s.get('votes')
     if v and (v['yes']>v['total'] or (None not in (v.get('no'),v.get('abstain')) and v['yes']+v['no']+v['abstain']!=v['total'])): E.append('표 합계 불일치: '+s['name'])
     if (s['state']==ST[0])!=bool(v): E.append('가결이면 votes 필요, 아니면 없어야 함: '+s['name'])
+STEP=['소집 전','참석 집계 중','정족수 충족','개회·토론','표결 중','가결','부결','무산']; day=D['updated'][:10]
+for s in D['schools']:
+    l=s.get('live')
+    if s.get('quorum') is not None and type(s['quorum']) is not int: E.append('quorum은 자연수나 null: '+s['name'])
+    if len(s.get('qrule') or '')>11: E.append('qrule은 11자 이내: '+s['name'])
+    if s['state']=='오늘 총회' and not l: E.append('오늘 총회면 live 필요: '+s['name'])
+    if not l: continue
+    m=s['name']+' live: '
+    if not re.fullmatch(r'\d{4}-\d\d-\d\d',l['date']) or not re.fullmatch(r'\d\d:\d\d',l.get('start') or '00:00'): E.append(m+'date·start 형식')
+    if l['step'] not in STEP: E.append(m+'step은 '+' / '.join(STEP))
+    for k in ('count','quorum'):
+        if l.get(k) is not None and (type(l[k]) is not int or l[k]<1): E.append(m+k+'는 자연수나 null')
+    if not l.get('asof') or not l.get('src') or not str(l.get('url')).startswith('https://'): E.append(m+'asof·src·url 필요')
+    for w in l.get('watch') or []:
+        if not w.get('name') or not str(w.get('url')).startswith('https://'): E.append(m+'watch는 name과 https url')
+    if (l['step']=='가결')!=bool(s.get('votes')): E.append(m+'가결이면 votes와 state도 함께 바꾼다')
+    if l['step'] in ('부결','무산') and s['state']!='결의 부결·무산': E.append(m+'state를 결의 부결·무산으로')
+    if l['step'] in STEP[:5]:
+        if l['date']<day: E.append(m+'날짜가 지났다. 결과나 새 날짜를 넣는다')
+        else: s['state']='오늘 총회' if l['date']==day else '총회·투표 확정'
 if len({s['name'] for s in D['schools']})!=len(D['schools']): E.append('대학 중복')
 for r in D['rounds']:
     for i in r['items']:
         if i['cat'] not in CAT: E.append('cat: '+i['cat'])
         if not i.get('url','').startswith('https://') or not i.get('src'): E.append('출처 없음: '+i['text'][:30])
         if not 4<=len(i.get('title',''))<=30: E.append('title 4~30자: '+i['text'][:30])
+        if '\n' in i['text']: E.append('줄바꿈: '+i['text'][:30])
         if len(i['text'])>220: E.append('220자 초과: '+i['text'][:30])
 if len(D['summary'])>6: E.append('summary 6줄 초과')
 for s in D['summary']:
     if not isinstance(s,dict) or s.get('k') not in CAT or not 8<=len(s.get('v',''))<=70: E.append('summary는 {k:분야, v:8~70자}: '+str(s)[:50])
+for b in D['background']:
+    v=b.get('viz')
+    if v and v['type'] not in ('seats','grounds','sides','dates'): E.append('viz type: '+b['k'])
+for s in D['schedule']:
+    if len(s.get('steps') or [])>4: E.append('steps는 4개까지')
 for b in D['background']+[D['polls']]:
     if not b['url'].startswith('https://') or not b['src']: E.append('배경·여론조사 출처 없음')
 for p in D['polls']['rows']:
