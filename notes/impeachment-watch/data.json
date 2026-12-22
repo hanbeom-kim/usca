@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22 16:58",
+ "updated": "2026-12-22 17:38",
  "summary": [
   "고려대(18일)에 이어 21일 밤부터 22일 새벽 사이 중앙대 서울·다빈치, 부산대, 연세대가 규탄 결의를 가결했다. 연세대는 오전 6시 17분 찬성 97.6 %로 끝났다.",
-  "오늘 저녁에는 단국대 죽전, 서강대, 서울대, 이화여대, 경희대 서울 총회가 이어진다. 숭실대는 23일 총회를 추진하고 인하대·인천대는 총투표·총회 요건을 채웠다. 23일에는 전국 30여 개 대학이 신촌에서 국회까지 행진한다.",
+  "오늘 저녁에는 단국대, 서강대, 서울대, 이화여대, 경희대 서울 총회가 이어진다. 숭실대는 23일 총회를 추진하고 인하대·인천대는 총투표·총회 요건을 채웠다. 23일에는 전국 30여 개 대학이 신촌에서 국회까지 행진한다.",
   "민주당은 의원총회에서 이언주 의원이 처음으로 철회를 주장했고 당권파 의원들이 반박했다. 김민석 대표는 학생들에게 대화를 제안했다.",
   "국민의힘은 탄핵소추 취소 결의안을 당론으로 의결했다. 청와대는 “헌법기관들이 판단할 문제”라며 별도 입장을 내지 않았다.",
   "헌재에는 양측이 공방을 시작했다. 대법원장 측은 각하를 요청하고 대법관 증인신문에 반대했고, 국회 소추단은 28일까지 반박 서면을 낸다.",
@@ -21,7 +21,8 @@
     "yes": 2166,
     "no": null,
     "abstain": null
-   }
+   },
+   "area": "서울"
   },
   {
    "name": "중앙대 서울",
@@ -35,7 +36,8 @@
     "yes": 2521,
     "no": 7,
     "abstain": 275
-   }
+   },
+   "area": "서울"
   },
   {
    "name": "중앙대 다빈치",
@@ -49,7 +51,8 @@
     "yes": 531,
     "no": 8,
     "abstain": 7
-   }
+   },
+   "area": "경기·인천"
   },
   {
    "name": "부산대",
@@ -63,7 +66,8 @@
     "yes": 3487,
     "no": 14,
     "abstain": 28
-   }
+   },
+   "area": "영남"
   },
   {
    "name": "연세대",
@@ -77,15 +81,17 @@
     "yes": 2714,
     "no": 13,
     "abstain": 53
-   }
+   },
+   "area": "서울"
   },
   {
-   "name": "단국대 죽전",
+   "name": "단국대",
    "state": "오늘 총회",
    "when": "오늘 16:00",
-   "note": "법정관 분수대 앞. 정족수 2,628명.",
-   "src": "뉴시스",
-   "url": "https://n.news.naver.com/mnews/article/003/0014398574"
+   "note": "죽전·천안 공동 총회, 죽전 범정관 앞 분수대. 통합 정족수 2,542명. 22시까지 참석 인원을 센다.",
+   "src": "연합뉴스",
+   "url": "https://n.news.naver.com/mnews/article/001/0016514914",
+   "area": "경기·인천"
   },
   {
    "name": "서강대",
@@ -93,7 +99,8 @@
    "when": "오늘 18:00",
    "note": "청년광장. 정족수 901명.",
    "src": "머니투데이",
-   "url": "https://n.news.naver.com/mnews/article/008/0005458694"
+   "url": "https://n.news.naver.com/mnews/article/008/0005458694",
+   "area": "서울"
   },
   {
    "name": "서울대",
@@ -101,7 +108,8 @@
    "when": "오늘 18:30",
    "note": "아크로폴리스광장. 정족수 1,631명. 헌재의 공정·신속 심리 촉구 안건도 함께 다룬다.",
    "src": "머니투데이",
-   "url": "https://n.news.naver.com/mnews/article/008/0005458694"
+   "url": "https://n.news.naver.com/mnews/article/008/0005458694",
+   "area": "서울"
   },
   {
    "name": "이화여대",
@@ -109,7 +117,8 @@
    "when": "오늘 19:00",
    "note": "교내 대강당. 나무위키에는 정족수가 1,485명으로 적혀 있다(기사 미확인).",
    "src": "연합뉴스",
-   "url": "https://n.news.naver.com/mnews/article/001/0016511677"
+   "url": "https://n.news.naver.com/mnews/article/001/0016511677",
+   "area": "서울"
   },
   {
    "name": "경희대 서울",
@@ -117,7 +126,8 @@
    "when": "오늘 19:00",
    "note": "노천극장. 정회원 7분의 1 이상이 모여야 연다.",
    "src": "뉴시스",
-   "url": "https://n.news.naver.com/mnews/article/003/0014398618"
+   "url": "https://n.news.naver.com/mnews/article/003/0014398618",
+   "area": "서울"
   },
   {
    "name": "전남대",
@@ -125,7 +135,8 @@
    "when": "23일 13:00",
    "note": "민주마루. 정족수 1,523명.",
    "src": "뉴시스",
-   "url": "https://n.news.naver.com/mnews/article/003/0014398574"
+   "url": "https://n.news.naver.com/mnews/article/003/0014398574",
+   "area": "호남"
   },
   {
    "name": "아주대",
@@ -133,7 +144,8 @@
    "when": "23일 16:00",
    "note": "노천극장. 정족수 1,055명. 못 채우면 의결 권한이 전체학생대표자회의로 넘어간다.",
    "src": "뉴스1",
-   "url": "https://n.news.naver.com/mnews/article/421/0009358805"
+   "url": "https://n.news.naver.com/mnews/article/421/0009358805",
+   "area": "경기·인천"
   },
   {
    "name": "포스텍",
@@ -141,7 +153,8 @@
    "when": "23일 22:00",
    "note": "대강당과 온라인. 정족수 606명.",
    "src": "뉴시스",
-   "url": "https://n.news.naver.com/mnews/article/003/0014398574"
+   "url": "https://n.news.naver.com/mnews/article/003/0014398574",
+   "area": "영남"
   },
   {
    "name": "서울시립대",
@@ -149,7 +162,8 @@
    "when": "23일 10:00",
    "note": "교내 대강당.",
    "src": "연합뉴스",
-   "url": "https://n.news.naver.com/mnews/article/001/0016511677"
+   "url": "https://n.news.naver.com/mnews/article/001/0016511677",
+   "area": "서울"
   },
   {
    "name": "한양대",
@@ -157,7 +171,8 @@
    "when": "23일 13:00",
    "note": "서울캠퍼스 노천극장.",
    "src": "연합뉴스",
-   "url": "https://n.news.naver.com/mnews/article/001/0016511677"
+   "url": "https://n.news.naver.com/mnews/article/001/0016511677",
+   "area": "서울"
   },
   {
    "name": "성균관대",
@@ -165,15 +180,26 @@
    "when": "23일 13:00",
    "note": "인문사회과학캠퍼스 금잔디광장. 인문사회 1,004명과 자연과학 838명을 모두 채워야 연다.",
    "src": "연합뉴스",
-   "url": "https://www.yna.co.kr/view/AKR20261221100051004"
+   "url": "https://www.yna.co.kr/view/AKR20261221100051004",
+   "area": "서울"
   },
   {
-   "name": "서울과기대·건국대",
+   "name": "서울과기대",
    "state": "총회·투표 확정",
    "when": "23일",
-   "note": "나무위키에는 서울과기대 13시, 건국대 14시로 적혀 있다. 기사로는 날짜만 확인했다.",
+   "note": "나무위키에는 13시로 적혀 있다. 기사로는 날짜만 확인했다.",
    "src": "뉴시스",
-   "url": "https://n.news.naver.com/mnews/article/003/0014398833"
+   "url": "https://n.news.naver.com/mnews/article/003/0014398833",
+   "area": "서울"
+  },
+  {
+   "name": "건국대",
+   "state": "총회·투표 확정",
+   "when": "23일",
+   "note": "나무위키에는 14시로 적혀 있다. 기사로는 날짜만 확인했다.",
+   "src": "뉴시스",
+   "url": "https://n.news.naver.com/mnews/article/003/0014398833",
+   "area": "서울"
   },
   {
    "name": "전북대",
@@ -181,7 +207,8 @@
    "when": "28일 18:00",
    "note": "역사의 광장. 대의원 141명 중 140명이 소집에 찬성했다.",
    "src": "뉴시스",
-   "url": "https://n.news.naver.com/mnews/article/003/0014398574"
+   "url": "https://n.news.naver.com/mnews/article/003/0014398574",
+   "area": "호남"
   },
   {
    "name": "경북대",
@@ -189,7 +216,8 @@
    "when": "28일 18:30",
    "note": "대운동장. 정족수 2,000명.",
    "src": "뉴시스",
-   "url": "https://n.news.naver.com/mnews/article/003/0014398574"
+   "url": "https://n.news.naver.com/mnews/article/003/0014398574",
+   "area": "영남"
   },
   {
    "name": "홍익대",
@@ -197,7 +225,8 @@
    "when": "29일",
    "note": "나무위키에는 20시로 적혀 있다. 기사로는 날짜만 확인했다.",
    "src": "뉴시스",
-   "url": "https://n.news.naver.com/mnews/article/003/0014398833"
+   "url": "https://n.news.naver.com/mnews/article/003/0014398833",
+   "area": "서울"
   },
   {
    "name": "강원대 춘천",
@@ -205,15 +234,26 @@
    "when": "14일 안에 소집",
    "note": "연서명 735명으로 요건 500명을 넘겼다. 의결에는 재석 3분의 2 찬성이 필요하다.",
    "src": "연합뉴스",
-   "url": "https://n.news.naver.com/mnews/article/001/0016513846"
+   "url": "https://n.news.naver.com/mnews/article/001/0016513846",
+   "area": "강원·충청"
   },
   {
-   "name": "동국대·국민대",
+   "name": "동국대",
    "state": "소집 절차·검토",
    "when": "요건 충족",
    "note": "소집에 필요한 서명을 채웠다. 날짜는 미정.",
    "src": "뉴시스",
-   "url": "https://n.news.naver.com/mnews/article/003/0014398833"
+   "url": "https://n.news.naver.com/mnews/article/003/0014398833",
+   "area": "서울"
+  },
+  {
+   "name": "국민대",
+   "state": "소집 절차·검토",
+   "when": "요건 충족",
+   "note": "소집에 필요한 서명을 채웠다. 날짜는 미정.",
+   "src": "뉴시스",
+   "url": "https://n.news.naver.com/mnews/article/003/0014398833",
+   "area": "서울"
   },
   {
    "name": "숭실대",
@@ -221,7 +261,8 @@
    "when": "23일 19:00 추진",
    "note": "전체학생대표자회의가 76명 전원 찬성으로 직권 소집 안건을 가결했다. 정족수 1,327명. 학교 협의에 따라 미뤄질 수 있다.",
    "src": "파이낸셜뉴스",
-   "url": "https://n.news.naver.com/mnews/article/014/0005623097"
+   "url": "https://n.news.naver.com/mnews/article/014/0005623097",
+   "area": "서울"
   },
   {
    "name": "인하대",
@@ -229,7 +270,8 @@
    "when": "요건 충족",
    "note": "총투표 요구 연서명 1,838명으로 선거권자 10분의 1을 넘겼다. 요구 후 30일 안에 총투표를 한다.",
    "src": "연합뉴스",
-   "url": "https://n.news.naver.com/mnews/article/001/0016514897"
+   "url": "https://n.news.naver.com/mnews/article/001/0016514897",
+   "area": "경기·인천"
   },
   {
    "name": "인천대",
@@ -237,7 +279,8 @@
    "when": "요건 충족",
    "note": "연서명 514명(15시 30분 기준)으로 요건 500명을 넘겼다. 총회에는 1,000명 이상이 출석해야 한다.",
    "src": "연합뉴스",
-   "url": "https://n.news.naver.com/mnews/article/001/0016514897"
+   "url": "https://n.news.naver.com/mnews/article/001/0016514897",
+   "area": "경기·인천"
   },
   {
    "name": "국립부경대",
@@ -245,15 +288,26 @@
    "when": "방식 검토",
    "note": "방학 중이라 학생총회와 총투표 가운데 고르는 중이다.",
    "src": "경향신문",
-   "url": "https://n.news.naver.com/mnews/article/032/0003490454"
+   "url": "https://n.news.naver.com/mnews/article/032/0003490454",
+   "area": "영남"
   },
   {
-   "name": "가천대·경기대",
+   "name": "가천대",
    "state": "소집 절차·검토",
    "when": "의견 수렴",
-   "note": "가천대는 22일 18시까지 설문, 경기대는 총회 개최 여부를 논의한다.",
+   "note": "총학생회가 22일 18시까지 설문을 받는다.",
    "src": "뉴스1",
-   "url": "https://n.news.naver.com/mnews/article/421/0009358805"
+   "url": "https://n.news.naver.com/mnews/article/421/0009358805",
+   "area": "경기·인천"
+  },
+  {
+   "name": "경기대",
+   "state": "소집 절차·검토",
+   "when": "의견 수렴",
+   "note": "학생총회 개최 여부를 논의한다.",
+   "src": "뉴스1",
+   "url": "https://n.news.naver.com/mnews/article/421/0009358805",
+   "area": "경기·인천"
   },
   {
    "name": "숙명여대",
@@ -261,7 +315,8 @@
    "when": "연서명 중",
    "note": "학생총회 소집 서명을 받고 있다.",
    "src": "뉴시스",
-   "url": "https://n.news.naver.com/mnews/article/003/0014398833"
+   "url": "https://n.news.naver.com/mnews/article/003/0014398833",
+   "area": "서울"
   },
   {
    "name": "한국외대",
@@ -269,7 +324,8 @@
    "when": "23일 10:00",
    "note": "서울캠퍼스 잔디광장. 규탄 결의와 총궐기 참여 결의를 다룬다.",
    "src": "뉴시스",
-   "url": "https://n.news.naver.com/mnews/article/003/0014399580"
+   "url": "https://n.news.naver.com/mnews/article/003/0014399580",
+   "area": "서울"
   },
   {
    "name": "충남대",
@@ -277,7 +333,8 @@
    "when": "22일 19:00 회의",
    "note": "중앙운영위원회가 연서를 받을지 의결한다. 총회에는 1천 명 이상의 연서 등이 필요하다.",
    "src": "연합뉴스",
-   "url": "https://n.news.naver.com/mnews/article/001/0016514282"
+   "url": "https://n.news.naver.com/mnews/article/001/0016514282",
+   "area": "강원·충청"
   },
   {
    "name": "한림대",
@@ -285,7 +342,8 @@
    "when": "연서명 중",
    "note": "재학생 태스크포스가 400명을 목표로 연서명을 받는다. 총학생회도 소집을 논의한다.",
    "src": "연합뉴스",
-   "url": "https://n.news.naver.com/mnews/article/001/0016514408"
+   "url": "https://n.news.naver.com/mnews/article/001/0016514408",
+   "area": "강원·충청"
   },
   {
    "name": "한밭대",
@@ -293,7 +351,44 @@
    "when": "23일 18:00 회의",
    "note": "전체학생대표자회의에서 학생총회 개최 요구 안건을 의결한다.",
    "src": "연합뉴스",
-   "url": "https://n.news.naver.com/mnews/article/001/0016514891"
+   "url": "https://n.news.naver.com/mnews/article/001/0016514891",
+   "area": "강원·충청"
+  },
+  {
+   "name": "KAIST",
+   "state": "성명 발표",
+   "when": "규탄 성명",
+   "note": "총학생회가 탄핵 규탄 성명에 동참했다.",
+   "src": "연합뉴스",
+   "url": "https://n.news.naver.com/mnews/article/001/0016514253",
+   "area": "강원·충청"
+  },
+  {
+   "name": "GIST",
+   "state": "성명 발표",
+   "when": "규탄 성명",
+   "note": "총학생회가 탄핵 규탄 성명에 동참했다.",
+   "src": "연합뉴스",
+   "url": "https://n.news.naver.com/mnews/article/001/0016514253",
+   "area": "호남"
+  },
+  {
+   "name": "DGIST",
+   "state": "성명 발표",
+   "when": "규탄 성명",
+   "note": "총학생회가 탄핵 규탄 성명에 동참했다. 재적생 3분의 1 이상이 참여한 전체 투표를 거쳤다고 밝혔다.",
+   "src": "연합뉴스",
+   "url": "https://n.news.naver.com/mnews/article/001/0016514253",
+   "area": "영남"
+  },
+  {
+   "name": "UNIST",
+   "state": "성명 발표",
+   "when": "규탄 성명",
+   "note": "총학생회가 탄핵 규탄 성명에 동참했다.",
+   "src": "연합뉴스",
+   "url": "https://n.news.naver.com/mnews/article/001/0016514253",
+   "area": "영남"
   }
  ],
  "schedule": [
@@ -305,7 +400,7 @@
   },
   {
    "when": "22일 16~19시",
-   "what": "단국대 죽전 16:00, 서강대 18:00, 서울대 18:30, 이화여대·경희대 서울 19:00 학생총회",
+   "what": "단국대 16:00, 서강대 18:00, 서울대 18:30, 이화여대·경희대 서울 19:00 학생총회",
    "src": "머니투데이",
    "url": "https://n.news.naver.com/mnews/article/008/0005458694"
   },
