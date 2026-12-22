@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 21:21",
+ "updated": "2026-12-22 21:30",
  "summary": [
   {
    "k": "대학가",
@@ -131,11 +131,6 @@
       "name": "총학생회",
       "url": "https://www.youtube.com/watch?v=W0lzDmS-gpI",
       "official": true
-     },
-     {
-      "name": "방송국 DKBS",
-      "url": "https://www.youtube.com/watch?v=4o0wqQ7aN14",
-      "official": true
      }
     ],
     "log": [
@@ -221,8 +216,8 @@
       "official": false
      },
      {
-      "name": "채널A",
-      "url": "https://www.youtube.com/watch?v=EPyigKamgv0",
+      "name": "뉴스핌",
+      "url": "https://www.youtube.com/watch?v=I5BtJ6DCodg",
       "official": false
      }
     ],
@@ -459,7 +454,7 @@
     "log": [
      {
       "t": "22일 21:00",
-      "v": "에브리타임 이용자 집계로 730명이 모였다(미확인)",
+      "v": "에브리타임 집계로 730명이다. 디시에도 881명 입장, 151명 퇴장으로 730명이라는 글이 있다(미확인)",
       "src": "에브리타임 연합 자유게시판",
       "url": "https://everytime.kr/"
      },
@@ -486,6 +481,12 @@
       "v": "학생들의 총회장 입장이 시작됐다",
       "src": "채널A",
       "url": "https://v.daum.net/v/20261222191837501"
+     },
+     {
+      "t": "22일 20:00",
+      "v": "정족수 1,485명 가운데 612명이 참석했다",
+      "src": "TV조선",
+      "url": "https://n.news.naver.com/mnews/article/448/0000659101"
      }
     ],
     "countAt": "21:00",
