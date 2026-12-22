@@ -39,13 +39,13 @@ for s in D['schools']:
     for w in l.get('watch') or []:
         if not w.get('name') or not str(w.get('url')).startswith('https://'): E.append(m+'watch는 name과 https url')
     if (l['step']=='가결')!=bool(s.get('votes')): E.append(m+'가결이면 votes와 state도 함께 바꾼다')
-    AG=('대기','설명 중','질의응답','토론 중','표결 중','개표 중','가결','부결','철회','폐기'); ag=l.get('agenda') or []; res=[x for x in ag if '규탄' in (x.get('t') or '')]
+    AG=('대기','설명 중','채택 표결 중','질의응답','토론 중','표결 중','개표 중','가결','부결','철회','폐기'); ag=l.get('agenda') or []; res=[x for x in ag if '규탄' in (x.get('t') or '')]
     if any(not 3<=len(x.get('t') or '')<=14 or x.get('s') not in AG for x in ag): E.append(m+'agenda는 [{t:3~14자 안건 이름, s:'+' / '.join(AG)+'}]')
     if l.get('closed') is not None and not re.fullmatch(r'\d\d:\d\d|시각 미확인',str(l['closed'])): E.append(m+'closed는 폐회 시각 "23:58"이나 "시각 미확인"')
     if l['step'] in ('가결','부결') and not ag: E.append(m+'결의안 결과가 나와도 총회가 끝난 것은 아니다. agenda에 안건별 진행을 넣고, 폐회를 확인했을 때만 closed를 넣는다')
     fin=lambda v:v if v in ('가결','부결') else None
     if res and fin(res[0]['s'])!=fin(l['step']): E.append(m+'agenda의 규탄 결의안과 step이 다르다')
-    if l.get('closed') and any(x['s'] in AG[:6] for x in ag): E.append(m+'끝나지 않은 안건이 있는데 closed가 있다')
+    if l.get('closed') and any(x['s'] in AG[:7] for x in ag): E.append(m+'끝나지 않은 안건이 있는데 closed가 있다')
     if l['step'] in ('가결','부결') and not l.get('closed') and l.get('log'):
         t0=datetime.strptime(D['updated'][:8]+l['log'][0]['t'][:2]+' '+l['log'][0]['t'][-5:],'%Y-%m-%d %H:%M')
         if (datetime.strptime(D['updated'],'%Y-%m-%d %H:%M')-t0).total_seconds()>5400: E.append(m+'결과가 나온 뒤 90분 넘게 새 기록이 없다. 폐회했는지 확인해 closed를 넣는다. 안건이 다 끝났는데 시각을 모르면 "시각 미확인"')

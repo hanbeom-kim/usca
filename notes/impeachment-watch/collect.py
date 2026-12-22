@@ -184,6 +184,11 @@ def live():
     with ThreadPoolExecutor(2) as ex: a,b=list(ex.map(lambda f:f(0),[news,tube]))
     os.makedirs(os.path.dirname(SF),exist_ok=True); json.dump(seen[-800:],open(SF,'w'),ensure_ascii=False)
     print('%s 기준 | %s'%(now.strftime('%H:%M'),' / '.join('%s %s %s'%(x['name'],x['live'].get('start') or '',stp(x)) for x in T)))
+    for x in T:
+        l=x['live']
+        if x.get('ev'): continue
+        if l['step'] in ('가결','부결'): print('할 일(%s): 규탄 결의안만 %s됐고 폐회 전이다. site의 "안건:" 줄로 agenda를 고치고, 폐회를 확인하면 closed를 넣는다(PROMPT.md 5번 live)'%(x['name'],l['step']))
+        elif l['step'] in ('개회·토론','표결 중') and not l.get('agenda'): print('할 일(%s): 개회했으니 agenda(안건별 진행)를 넣는다(PROMPT.md 5번 live)'%x['name'])
     for z in out+a+b: print(z)
     if not a and not b: print('새 소식 없음')
     # 다음 확인: 총회가 진행 중일 때만 하나씩 건다. 두 시간 조용하면 간격을 30분으로 늘린다.
