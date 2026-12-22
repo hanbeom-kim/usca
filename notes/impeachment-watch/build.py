@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """data.json 검사 → page/index.html 생성. 형식이 틀리면 중단한다."""
+from datetime import datetime
 import json,os,re,sys
 H=os.path.dirname(os.path.abspath(__file__)); D=json.load(open(H+'/data.json',encoding='utf8')); E=[]
 CAT={'대학가','정치권','정부·경찰','법조·헌재','학계','언론','커뮤니티'}
@@ -17,6 +18,7 @@ for s in D['schools']:
 STEP=['소집 전','참석 집계 중','정족수 충족','개회·토론','표결 중','가결','부결','무산']; day=D['updated'][:10]
 for s in D['schools']:
     l=s.get('live')
+    if any(not c.get('name') or not str(c.get('id')).startswith('@') for c in s.get('ch') or []): E.append('ch는 name과 @로 시작하는 id: '+s['name'])
     if s.get('quorum') is not None and type(s['quorum']) is not int: E.append('quorum은 자연수나 null: '+s['name'])
     if len(s.get('qrule') or '')>11: E.append('qrule은 11자 이내: '+s['name'])
     if s['state']=='오늘 총회' and not l: E.append('오늘 총회면 live 필요: '+s['name'])
@@ -27,12 +29,15 @@ for s in D['schools']:
     for k in ('count','quorum'):
         if l.get(k) is not None and (type(l[k]) is not int or l[k]<1): E.append(m+k+'는 자연수나 null')
     if not l.get('asof') or not l.get('src') or not str(l.get('url')).startswith('https://'): E.append(m+'asof·src·url 필요')
+    if l['step'] in STEP[1:5] and not 10<=len(l.get('now') or '')<=80: E.append(m+'진행 중이면 now(지금 상황 한두 문장, 10~80자) 필요')
     for w in l.get('watch') or []:
         if not w.get('name') or not str(w.get('url')).startswith('https://'): E.append(m+'watch는 name과 https url')
     if (l['step']=='가결')!=bool(s.get('votes')): E.append(m+'가결이면 votes와 state도 함께 바꾼다')
     if l['step'] in ('부결','무산') and s['state']!='결의 부결·무산': E.append(m+'state를 결의 부결·무산으로')
     if l['step'] in STEP[:5]:
-        if l['date']<day: E.append(m+'날짜가 지났다. 결과나 새 날짜를 넣는다')
+        late=l['date']<day and not (l['step'] in STEP[1:5] and (datetime.strptime(D['updated'],'%Y-%m-%d %H:%M')-datetime.strptime(l['date']+' '+(l.get('start') or '18:00'),'%Y-%m-%d %H:%M')).total_seconds()<18*3600)
+        if late: E.append(m+'날짜가 지났다. 결과나 새 날짜를 넣는다')
+        elif l['date']<day: s['state']='오늘 총회'
         else: s['state']='오늘 총회' if l['date']==day else '총회·투표 확정'
 if len({s['name'] for s in D['schools']})!=len(D['schools']): E.append('대학 중복')
 for r in D['rounds']:

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 18:24",
+ "updated": "2026-12-22 18:36",
  "summary": [
   {
    "k": "대학가",
@@ -125,14 +125,19 @@
     "asof": "22일 17:41",
     "src": "YTN",
     "url": "https://n.news.naver.com/mnews/article/052/0002450512",
-    "watch": [
-     {
-      "name": "총학생회 유튜브",
-      "url": "https://www.youtube.com/watch?v=oDSC4fDER8k",
-      "official": true
-     }
-    ]
-   }
+    "watch": [],
+    "now": "죽전과 천안에서 함께 센다. 22시까지 모인다."
+   },
+   "ch": [
+    {
+     "name": "총학생회",
+     "id": "@2026라우드총학생회"
+    },
+    {
+     "name": "방송국 DKBS",
+     "id": "@dkbs_jukjeon"
+    }
+   ]
   },
   {
    "name": "서강대",
@@ -150,27 +155,34 @@
     "count": null,
     "quorum": 901,
     "note": "",
-    "asof": "22일 17:12",
-    "src": "MBN",
-    "url": "https://n.news.naver.com/mnews/article/057/0001983779",
+    "asof": "22일 18:34",
+    "src": "서강대 방송국 SGBS",
+    "url": "https://www.youtube.com/watch?v=Xf2ID6Ey8PQ",
     "watch": [
      {
-      "name": "학교 방송국 SGBS",
+      "name": "방송국 SGBS",
       "url": "https://www.youtube.com/watch?v=Xf2ID6Ey8PQ",
       "official": true
      },
      {
-      "name": "SBS 뉴스",
+      "name": "SBS",
       "url": "https://www.youtube.com/watch?v=m6y3ALDGcOU",
       "official": false
      },
      {
-      "name": "뉴스핌TV",
-      "url": "https://www.youtube.com/watch?v=I5BtJ6DCodg",
+      "name": "KBS",
+      "url": "https://www.youtube.com/watch?v=yt4lq_gYfV0",
       "official": false
      }
-    ]
-   }
+    ],
+    "now": "학교 방송국이 청년광장 현장을 중계하고 있다."
+   },
+   "ch": [
+    {
+     "name": "방송국 SGBS",
+     "id": "@onsgbs"
+    }
+   ]
   },
   {
    "name": "서울대",
@@ -193,37 +205,48 @@
     "url": "https://n.news.naver.com/mnews/article/052/0002450512",
     "watch": [
      {
+      "name": "대학신문·SUB",
+      "url": "https://www.youtube.com/watch?v=eA6AbTkSXPI",
+      "official": true
+     },
+     {
       "name": "연합뉴스TV",
       "url": "https://www.youtube.com/watch?v=TsOzE4z42FM",
       "official": false
      },
      {
-      "name": "JTBC 뉴스",
+      "name": "KBS",
+      "url": "https://www.youtube.com/watch?v=QnuRtw53KC0",
+      "official": false
+     },
+     {
+      "name": "MBC",
+      "url": "https://www.youtube.com/watch?v=PPjzrvUel-0",
+      "official": false
+     },
+     {
+      "name": "JTBC",
       "url": "https://www.youtube.com/watch?v=2jz9nrgoNDE",
       "official": false
      },
      {
-      "name": "MBC 뉴스",
-      "url": "https://www.youtube.com/watch?v=tfBv36VRObM",
-      "official": false
-     },
-     {
-      "name": "채널A 뉴스",
-      "url": "https://www.youtube.com/watch?v=qlK_1Irkck4",
-      "official": false
-     },
-     {
-      "name": "뉴스1TV",
-      "url": "https://www.youtube.com/watch?v=VzLJdvBckfc",
-      "official": false
-     },
-     {
-      "name": "KBS 뉴스",
-      "url": "https://www.youtube.com/watch?v=QnuRtw53KC0",
+      "name": "채널A",
+      "url": "https://www.youtube.com/watch?v=xhCc1lRGVFI",
       "official": false
      }
-    ]
-   }
+    ],
+    "now": "아크로폴리스광장에 재학생이 입장하고 있다."
+   },
+   "ch": [
+    {
+     "name": "대학신문·SUB",
+     "id": "@snunews"
+    },
+    {
+     "name": "방송국 SUB",
+     "id": "@onairsub"
+    }
+   ]
   },
   {
    "name": "이화여대",
@@ -244,8 +267,24 @@
     "asof": "22일 17:46",
     "src": "머니투데이",
     "url": "https://n.news.naver.com/mnews/article/008/0005458694",
-    "watch": []
-   }
+    "watch": [
+     {
+      "name": "KBS",
+      "url": "https://www.youtube.com/watch?v=yt4lq_gYfV0",
+      "official": false
+     }
+    ]
+   },
+   "ch": [
+    {
+     "name": "방송국 EUBS",
+     "id": "@ewhaEUBS"
+    },
+    {
+     "name": "이대학보",
+     "id": "@ewhaweekly"
+    }
+   ]
   },
   {
    "name": "경희대 서울",
@@ -268,13 +307,28 @@
     "url": "https://n.news.naver.com/mnews/article/057/0001983779",
     "watch": [
      {
+      "name": "방송국 VOU",
+      "url": "https://www.youtube.com/watch?v=MnsIXjbO03A",
+      "official": true
+     },
+     {
       "name": "연합뉴스TV",
       "url": "https://www.youtube.com/watch?v=7pGZeg5ot8I",
       "official": false
      }
     ]
    },
-   "qrule": "정회원 1/7 이상"
+   "qrule": "정회원 1/7 이상",
+   "ch": [
+    {
+     "name": "방송국 VOU",
+     "id": "@VoiceOfUniv1957"
+    },
+    {
+     "name": "총학생회",
+     "id": "@khu_58_mate"
+    }
+   ]
   },
   {
    "name": "전남대",
@@ -296,7 +350,13 @@
     "src": "뉴시스",
     "url": "https://n.news.naver.com/mnews/article/003/0014398574",
     "watch": []
-   }
+   },
+   "ch": [
+    {
+     "name": "방송국 CUB",
+     "id": "@CUBroadcasting"
+    }
+   ]
   },
   {
    "name": "아주대",
@@ -318,7 +378,13 @@
     "src": "뉴스1",
     "url": "https://n.news.naver.com/mnews/article/421/0009358805",
     "watch": []
-   }
+   },
+   "ch": [
+    {
+     "name": "방송국 AEBS",
+     "id": "@Ajou_AEBS"
+    }
+   ]
   },
   {
    "name": "포스텍",
@@ -340,7 +406,13 @@
     "src": "뉴시스",
     "url": "https://n.news.naver.com/mnews/article/003/0014398574",
     "watch": []
-   }
+   },
+   "ch": [
+    {
+     "name": "방송국 PBS",
+     "id": "@pbs1606"
+    }
+   ]
   },
   {
    "name": "서울시립대",
@@ -362,7 +434,13 @@
     "src": "연합뉴스",
     "url": "https://n.news.naver.com/mnews/article/001/0016511677",
     "watch": []
-   }
+   },
+   "ch": [
+    {
+     "name": "방송국 JBS",
+     "id": "@uosjbs"
+    }
+   ]
   },
   {
    "name": "한양대",
@@ -384,7 +462,13 @@
     "src": "연합뉴스",
     "url": "https://n.news.naver.com/mnews/article/001/0016511677",
     "watch": []
-   }
+   },
+   "ch": [
+    {
+     "name": "방송국 HUBS",
+     "id": "@hubs1960"
+    }
+   ]
   },
   {
    "name": "성균관대",
@@ -406,7 +490,13 @@
     "src": "연합뉴스",
     "url": "https://www.yna.co.kr/view/AKR20261221100051004",
     "watch": []
-   }
+   },
+   "ch": [
+    {
+     "name": "방송국 SUBS",
+     "id": "@skku_subs1955"
+    }
+   ]
   },
   {
    "name": "서울과기대",
@@ -428,7 +518,17 @@
     "src": "뉴시스",
     "url": "https://n.news.naver.com/mnews/article/003/0014398833",
     "watch": []
-   }
+   },
+   "ch": [
+    {
+     "name": "방송국 STBS",
+     "id": "@seoultechbroadcastingsystem"
+    },
+    {
+     "name": "총학생회",
+     "id": "@seoultech_41"
+    }
+   ]
   },
   {
    "name": "건국대",
@@ -450,7 +550,13 @@
     "src": "뉴시스",
     "url": "https://n.news.naver.com/mnews/article/003/0014398833",
     "watch": []
-   }
+   },
+   "ch": [
+    {
+     "name": "방송국 ABS",
+     "id": "@konkuk_ABS"
+    }
+   ]
   },
   {
    "name": "전북대",
@@ -515,7 +621,13 @@
    "src": "파이낸셜뉴스",
    "url": "https://n.news.naver.com/mnews/article/014/0005623097",
    "sido": "서울",
-   "quorum": 1327
+   "quorum": 1327,
+   "ch": [
+    {
+     "name": "방송국 SSBS",
+     "id": "@SSU_SSBS"
+    }
+   ]
   },
   {
    "name": "인하대",
@@ -592,7 +704,17 @@
     "src": "뉴시스",
     "url": "https://n.news.naver.com/mnews/article/003/0014399580",
     "watch": []
-   }
+   },
+   "ch": [
+    {
+     "name": "방송국 FBS",
+     "id": "@fbs7807"
+    },
+    {
+     "name": "총학생회",
+     "id": "@hufs_student_seoul"
+    }
+   ]
   },
   {
    "name": "충남대",

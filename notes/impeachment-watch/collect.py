@@ -7,7 +7,7 @@
   collect.py live           오늘 총회(결과가 안 나온 학교)의 최근 기사 제목, 참석 인원 문장, 유튜브 생중계 목록
   collect.py quotes         data.json의 “ ” 인용이 출처 기사에 글자 그대로 있는지 대조(띄어쓰기 무시)
 """
-import sys,re,json,html,os,urllib.request,urllib.parse
+import time,sys,re,json,html,os,urllib.request,urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime,timezone,timedelta
 from email.utils import parsedate_to_datetime
@@ -99,18 +99,42 @@ def live():
                 m=[z for z in m if not (re.sub(r'\W','',z)[:50] in seen or seen.add(re.sub(r'\W','',z)[:50]))]
                 if m: o.append('[%s] %s %s\n   %s'%(q,h[0][4:],l,' / '.join(m)[:460]))
         return '\n'.join(o)
+    # 중계: 학교 채널이 켜져 있으면 그것, 아니면 공신력 있는 언론사 생중계. data.json 의 watch 를 바로 고친다
+    PR=[('연합뉴스TV','연합뉴스TV'),('KBS News','KBS'),('MBCNEWS','MBC'),('SBS 뉴스','SBS'),('YTN','YTN'),('JTBC News','JTBC'),('채널A News','채널A'),('MBN News','MBN'),('뉴스TVCHOSUN','TV조선'),('뉴스1TV','뉴스1'),('KNN NEWS','KNN'),('뉴스핌TV','뉴스핌')]
+    AL={'이화여대':'이화여대|이대|이화여자','한국외대':'외대|한국외국어','서울시립대':'시립대','서울과기대':'과기대|과학기술대','포스텍':'포스텍|포항공'}
+    T=[x for x in D['schools'] if (x.get('live') or {}).get('date')==t and x['live']['step'] not in ('가결','부결','무산')]
+    rx=lambda x:re.compile(AL.get(x['name'].split(' ')[0],x['name'].split(' ')[0]))
+    def wk(o,k):
+        if isinstance(o,dict):
+            if k in o: yield o[k]
+            for v in o.values(): yield from wk(v,k)
+        elif isinstance(o,list):
+            for v in o: yield from wk(v,k)
+    def yt(u):
+        time.sleep(.5); return json.loads(re.search(r'ytInitialData\s*=\s*(\{.*?\});</script>',get(u,12),re.S)[1])
     def y(_):
+        o=['## 중계(data.json 에 반영함)']; tx=lambda v:''.join(z['text'] for z in (v or {}).get('runs',[])); P=[]; ok=True
         try:
-            x=get('https://www.youtube.com/results?search_query='+urllib.parse.quote('학생총회')+'&sp=EgJAAQ%253D%253D&hl=ko&gl=KR',14); o=[]
-            def w(j):
-                if isinstance(j,dict):
-                    if 'videoRenderer' in j: o.append(j['videoRenderer'])
-                    for v in j.values(): w(v)
-                elif isinstance(j,list):
-                    for v in j: w(v)
-            w(json.loads(re.search(r'ytInitialData\s*=\s*(\{.*?\});</script>',x,re.S)[1])); T=lambda v:''.join(z['text'] for z in (v or {}).get('runs',[]))
-            return '## 유튜브 생중계\n'+'\n'.join('%s | %s | %s'%(v['videoId'],T(v.get('ownerText')),T(v.get('title'))[:80]) for v in o[:25])
-        except Exception as e: return '## 유튜브 실패 %s (다시 부르지 않는다)'%e
+            for q in ['학생총회']+[x['name'].split(' ')[0]+' 학생총회' for x in T if not x.get('ch')][:3]+(['이대 학생총회'] if any(x['name']=='이화여대' for x in T) else []):
+                for v in wk(yt('https://www.youtube.com/results?search_query='+urllib.parse.quote(q)+'&sp=EgJAAQ%253D%253D&hl=ko&gl=KR'),'videoRenderer'):
+                    w=tx(v.get('ownerText')).strip(); k=next((n for n,(a,_) in enumerate(PR) if w==a),None)
+                    if k is not None and v['videoId'] not in [p[1] for p in P]: P.append((k,v['videoId'],tx(v.get('title'))))
+        except Exception as e: ok=False; o.append('언론사 생중계 검색 실패 %s (다시 부르지 않는다)'%e)
+        for x in T:
+            C=[]; f=False; old=x['live'].get('watch') or []
+            for c in x.get('ch') or []:
+                try: J=yt('https://www.youtube.com/'+urllib.parse.quote(c['id'],safe='@')+'/streams?hl=ko&gl=KR')
+                except Exception as e: f=True; o.append('%s %s 실패 %s'%(x['name'],c['name'],e)); continue
+                for v in list(wk(J,'lockupViewModel'))[:5]:
+                    b=json.dumps(v); h=v.get('metadata',{}).get('lockupMetadataViewModel',{}).get('title',{}).get('content','')
+                    if 'BADGE_STYLE_LIVE' in b and re.search('총회|시국|탄핵',h): C.append({'name':c['name'],'url':'https://www.youtube.com/watch?v='+v['contentId'],'official':True})
+            if f: C=C or [w for w in old if w.get('official')]
+            N2=[]; Z=sorted((sum(1 for q in T if q is not x and rx(q).search(p[2])),p[0],p[1]) for p in P if rx(x).search(p[2]))
+            for _,k,i in Z:
+                if PR[k][1] not in [z['name'] for z in N2]: N2.append({'name':PR[k][1],'url':'https://www.youtube.com/watch?v='+i,'official':False})
+            if not ok: N2=[w for w in old if not w.get('official')]
+            x['live']['watch']=C+N2[:5]; o.append('%s: %s'%(x['name'],', '.join(('학교 ' if w['official'] else '')+w['name'] for w in x['live']['watch']) or '중계 없음'))
+        json.dump(D,open(os.path.join(H,'data.json'),'w',encoding='utf8'),ensure_ascii=False,indent=1); return '\n'.join(o)
     with ThreadPoolExecutor(6) as ex:
         for z in ex.map(lambda f:f[0](f[1]),[(y,0),(nv,0)]+[(g,q) for q in N]): print(z)
 def quotes():
