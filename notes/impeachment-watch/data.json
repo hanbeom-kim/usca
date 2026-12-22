@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 18:36",
+ "updated": "2026-12-22 18:43",
  "summary": [
   {
    "k": "대학가",
@@ -151,13 +151,13 @@
     "date": "2026-12-22",
     "start": "18:00",
     "place": "청년광장",
-    "step": "소집 전",
+    "step": "참석 집계 중",
     "count": null,
     "quorum": 901,
     "note": "",
-    "asof": "22일 18:34",
-    "src": "서강대 방송국 SGBS",
-    "url": "https://www.youtube.com/watch?v=Xf2ID6Ey8PQ",
+    "asof": "22일 18:21",
+    "src": "경향신문",
+    "url": "https://v.daum.net/v/20261222182132229",
     "watch": [
      {
       "name": "방송국 SGBS",
@@ -167,6 +167,11 @@
      {
       "name": "SBS",
       "url": "https://www.youtube.com/watch?v=m6y3ALDGcOU",
+      "official": false
+     },
+     {
+      "name": "채널A",
+      "url": "https://www.youtube.com/watch?v=EPyigKamgv0",
       "official": false
      },
      {
@@ -180,7 +185,7 @@
       "official": false
      }
     ],
-    "now": "학교 방송국이 청년광장 현장을 중계하고 있다."
+    "now": "청년광장에서 학생총회 소집을 시작했다."
    },
    "ch": [
     {
