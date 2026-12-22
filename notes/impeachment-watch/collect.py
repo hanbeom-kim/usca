@@ -72,10 +72,10 @@ def brief():
     print('## 챗GPT 브리핑 새 줄 %d개'%len(N)); print('\n'.join(l[:400] for l in N[:80]))
     json.dump(sorted(seen|set(L)),open(B,'w'),ensure_ascii=False,indent=0)
 def live():
-    """진행 중이거나 30분 안에 시작하는 총회만 본다. 새 소식과 중계 변경만 출력한다. 중계(watch)는 data.json 에 바로 넣는다."""
+    """진행 중이거나 65분 안에 시작하는 총회만 본다. 새 소식과 중계 변경만 출력한다. 중계(watch)는 data.json 에 바로 넣는다."""
     D=json.load(open(os.path.join(H,'data.json'),encoding='utf8')); now=datetime.now(K); END=('가결','부결','무산')
     at=lambda x:datetime.strptime(x['live']['date']+' '+(x['live'].get('start') or '18:00'),'%Y-%m-%d %H:%M').replace(tzinfo=K)
-    T=[x for x in D['schools'] if x.get('live') and x['live']['step'] not in END and timedelta(hours=-18)<at(x)-now<timedelta(minutes=30)]
+    T=[x for x in D['schools'] if x.get('live') and x['live']['step'] not in END and timedelta(hours=-18)<at(x)-now<timedelta(minutes=65)]
     if not T: print('진행 중인 총회 없음'); return
     AL={'이화여대':'이화여대|이대(?!로|한|학교?병)|이화여자','한국외대':'외대|한국외국어','서울시립대':'시립대','서울과기대':'과기대|과학기술대','포스텍':'포스텍|포항공'}
     short=lambda x:x['name'].split(' ')[0]; rx={x['name']:re.compile(AL.get(short(x),short(x))) for x in T}
@@ -170,7 +170,9 @@ def live():
     if a or b or 'news' not in st: st['news']=now.timestamp()
     if st.get('next',0)-now.timestamp()>180: print('다음 확인: 이미 걸려 있음(%s). 더 걸지 않는다'%datetime.fromtimestamp(st['next'],K).strftime('%H:%M'))
     else:
-        d=30 if now.timestamp()-st['news']>7200 else 10; st['next']=now.timestamp()+d*60
+        W=[x for x in T if at(x)<=now or x['live']['step']!='소집 전']
+        d=(30 if now.timestamp()-st['news']>7200 else 10) if W else max(5,int((min(at(x) for x in T)-now).total_seconds()//60)+2)
+        st['next']=now.timestamp()+d*60
         print('다음 확인: send_later delay_minutes=%d 하나'%d)
     json.dump(st,open(NF,'w'))
 def quotes():

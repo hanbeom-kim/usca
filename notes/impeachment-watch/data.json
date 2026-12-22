@@ -183,16 +183,6 @@
       "official": false
      },
      {
-      "name": "채널A",
-      "url": "https://www.youtube.com/watch?v=EPyigKamgv0",
-      "official": false
-     },
-     {
-      "name": "뉴스핌",
-      "url": "https://www.youtube.com/watch?v=I5BtJ6DCodg",
-      "official": false
-     },
-     {
       "name": "KBS",
       "url": "https://www.youtube.com/watch?v=yt4lq_gYfV0",
       "official": false
@@ -266,8 +256,8 @@
       "official": false
      },
      {
-      "name": "TV조선",
-      "url": "https://www.youtube.com/watch?v=XjUrzmDEkRA",
+      "name": "채널A",
+      "url": "https://www.youtube.com/watch?v=xhCc1lRGVFI",
       "official": false
      }
     ],
@@ -349,11 +339,6 @@
     "src": "MBN",
     "url": "https://n.news.naver.com/mnews/article/057/0001983779",
     "watch": [
-     {
-      "name": "방송국 VOU",
-      "url": "https://www.youtube.com/watch?v=MnsIXjbO03A",
-      "official": true
-     },
      {
       "name": "연합뉴스TV",
       "url": "https://www.youtube.com/watch?v=7pGZeg5ot8I",
