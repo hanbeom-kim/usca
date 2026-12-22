@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 22:26",
+ "updated": "2026-12-22 22:34",
  "summary": [
   {
    "k": "대학가",
@@ -374,6 +374,11 @@
       "official": false
      },
      {
+      "name": "채널A",
+      "url": "https://www.youtube.com/watch?v=UeNHeYteu94",
+      "official": false
+     },
+     {
       "name": "뉴스1",
       "url": "https://www.youtube.com/watch?v=VzLJdvBckfc",
       "official": false
@@ -381,11 +386,6 @@
      {
       "name": "KNN",
       "url": "https://www.youtube.com/watch?v=BSQDLvPgYA4",
-      "official": false
-     },
-     {
-      "name": "뉴스핌",
-      "url": "https://www.youtube.com/watch?v=uM10WxITKCg",
       "official": false
      }
     ],
@@ -627,7 +627,7 @@
     "start": "19:00",
     "place": "서울캠퍼스 노천극장",
     "step": "참석 집계 중",
-    "count": 950,
+    "count": 1014,
     "quorum": 1953,
     "note": "정회원 7분의 1 이상이 모여야 연다",
     "asof": "22일 17:12",
@@ -651,6 +651,12 @@
      }
     ],
     "log": [
+     {
+      "t": "22일 22:33",
+      "v": "1,014명이 모여 정족수의 절반을 넘었다. 939명 남았다",
+      "src": "경희대 총학생회 집계",
+      "url": "https://khu-sga-counter.web.app/"
+     },
      {
       "t": "22일 22:00",
       "v": "디시 갤러리 두 곳에 804명이라는 글이 올라왔다(미확인)",
@@ -724,7 +730,7 @@
       "url": "https://khu-sga-counter.web.app/"
      }
     ],
-    "countAt": "22:23",
+    "countAt": "22:33",
     "countBy": "총학생회 집계"
    },
    "qrule": "정회원 1/7 이상",
