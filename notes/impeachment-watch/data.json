@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 18:56",
+ "updated": "2026-12-22 18:59",
  "summary": [
   {
    "k": "대학가",
@@ -253,11 +253,6 @@
       "official": false
      },
      {
-      "name": "MBC",
-      "url": "https://www.youtube.com/watch?v=PPjzrvUel-0",
-      "official": false
-     },
-     {
       "name": "JTBC",
       "url": "https://www.youtube.com/watch?v=2jz9nrgoNDE",
       "official": false
@@ -265,6 +260,11 @@
      {
       "name": "채널A",
       "url": "https://www.youtube.com/watch?v=xhCc1lRGVFI",
+      "official": false
+     },
+     {
+      "name": "뉴스1",
+      "url": "https://www.youtube.com/watch?v=VzLJdvBckfc",
       "official": false
      }
     ],
@@ -274,6 +274,12 @@
       "v": "총회를 소집했다. 18:00까지 317명이 모였다.",
       "src": "JTBC",
       "url": "https://v.daum.net/v/20261222185228959"
+     },
+     {
+      "t": "22일 18:28",
+      "v": "결의안 반대 3명이 확성기 시위를 해 소란이 있었다",
+      "src": "파이낸셜뉴스",
+      "url": "https://v.daum.net/v/20261222185651048"
      },
      {
       "t": "22일 17:41",
@@ -315,6 +321,11 @@
     "src": "머니투데이",
     "url": "https://n.news.naver.com/mnews/article/008/0005458694",
     "watch": [
+     {
+      "name": "방송국 EUBS",
+      "url": "https://www.youtube.com/watch?v=tTA6fULR_5I",
+      "official": true
+     },
      {
       "name": "KBS",
       "url": "https://www.youtube.com/watch?v=yt4lq_gYfV0",
