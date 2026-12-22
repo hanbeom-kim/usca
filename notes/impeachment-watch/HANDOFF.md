@@ -18,7 +18,7 @@
 - 서울중앙지법 전체판사회의 23일 15:00, 민주당·국민의힘 의총 오전, 필리버스터 종결 표결 오후.
 
 ## 도구 (`tools/`)
-- `bash tools/chk.sh '10(0|1)' uos hufs`: 총회 현장 한 번에 확인. 첫 값은 뉴스 시각(HHMM) 앞자리 정규식, 뒤는 krassemble 학교 주소(uos hufs hanyang skku seoultech jnu konkuk ajou jejunu kgu ssu postech).
+- `SCH="서울시립대 한국외대" bash tools/chk.sh '10(0|1)' uos hufs`: 총회 현장 한 번에 확인. 첫 값은 뉴스 시각(HHMM) 앞자리 정규식, 뒤는 krassemble 학교 주소(uos hufs hanyang skku seoultech jnu konkuk ajou jejunu kgu ssu postech).
 - `python3 -B tools/q.py "검색어"`: 다음 뉴스 최신순. `python3 -B tools/bd.py <기사 주소>`: 본문. `python3 -B tools/ag.py uos`: 현황 사이트 안건·기록. `node tools/view.js`: 375 px 화면 글자.
 - 표결 수에 무효표가 있으면 `votes.invalid`에 넣는다. `collect.py site`의 총학생회 집계 페이지는 결과도 보여 준다(경희대가 그랬다).
 - 상정 표결(안건으로 다룰지)과 본 표결을 헷갈리지 않는다. 커뮤니티의 "가결" 글은 상정 표결일 때가 많았다.

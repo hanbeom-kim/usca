@@ -14,7 +14,7 @@ def f(q):
     return o
 def y(u):
     try:
-        x=collect.get(u,10); return [('rss',collect.txt(re.sub(r'<!\[CDATA\[|\]\]>','',t)),'','') for t in re.findall(r'<title>(.*?)</title>',x,re.S) if re.search('서울대|총회|서강|이대|경희|단국',t)][:6]
+        x=collect.get(u,10); return [('rss',collect.txt(re.sub(r'<!\[CDATA\[|\]\]>','',t)),'','') for t in re.findall(r'<title>(.*?)</title>',x,re.S) if re.search('총회|총궐기|탄핵|대학생',t)][:6]
     except Exception as e: return [('err',str(e),'','')]
 Q=sys.argv[1:]
 with ThreadPoolExecutor(8) as ex:
