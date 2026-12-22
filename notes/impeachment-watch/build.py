@@ -13,7 +13,7 @@ for s in D['schools']:
     else: s['area']=SIDO[s['sido']]
     if '·' in s['name']: E.append('학교는 한 칸에 하나씩: '+s['name'])
     v=s.get('votes')
-    if v and (v['yes']>v['total'] or (None not in (v.get('no'),v.get('abstain')) and v['yes']+v['no']+v['abstain']!=v['total'])): E.append('표 합계 불일치: '+s['name'])
+    if v and (v['yes']>v['total'] or (None not in (v.get('no'),v.get('abstain')) and v['yes']+v['no']+v['abstain']+(v.get('invalid') or 0)!=v['total'])): E.append('표 합계 불일치: '+s['name'])
     if (s['state']==ST[0])!=bool(v): E.append('가결이면 votes 필요, 아니면 없어야 함: '+s['name'])
 STEP=['소집 전','참석 집계 중','정족수 충족','개회·토론','표결 중','가결','부결','무산']; day=D['updated'][:10]
 for s in D['schools']:
