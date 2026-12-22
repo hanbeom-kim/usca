@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22 20:17",
+ "updated": "2026-12-22 20:24",
  "summary": [
   {
    "k": "대학가",
-   "v": "고려대, 중앙대, 부산대, 연세대가 규탄 결의를 가결했고 지금 다섯 곳이 총회 참석 인원을 모으고 있다."
+   "v": "서울대 총회가 20:13 정족수를 채워 개의했다. 단국대 등 네 곳은 참석 인원을 모으고 있다."
   },
   {
    "k": "대학가",
@@ -205,6 +205,11 @@
       "official": true
      },
      {
+      "name": "SBS",
+      "url": "https://www.youtube.com/watch?v=m6y3ALDGcOU",
+      "official": false
+     },
+     {
       "name": "뉴스핌",
       "url": "https://www.youtube.com/watch?v=I5BtJ6DCodg",
       "official": false
@@ -264,8 +269,8 @@
     "date": "2026-12-22",
     "start": "18:30",
     "place": "아크로폴리스광장",
-    "step": "참석 집계 중",
-    "count": 1591,
+    "step": "개회·토론",
+    "count": 1631,
     "quorum": 1631,
     "note": "17시 40분쯤부터 재학생이 입장하고 있다. 헌재의 공정·신속 심리 촉구 안건도 함께 다룬다",
     "asof": "22일 17:41",
@@ -293,17 +298,29 @@
       "official": false
      },
      {
-      "name": "JTBC",
-      "url": "https://www.youtube.com/watch?v=O_UfPZ7TFeM",
+      "name": "채널A",
+      "url": "https://www.youtube.com/watch?v=xhCc1lRGVFI",
       "official": false
      },
      {
-      "name": "채널A",
-      "url": "https://www.youtube.com/watch?v=xhCc1lRGVFI",
+      "name": "뉴스1",
+      "url": "https://www.youtube.com/watch?v=VzLJdvBckfc",
       "official": false
      }
     ],
     "log": [
+     {
+      "t": "22일 20:21",
+      "v": "학생총회가 개의했다",
+      "src": "연합뉴스",
+      "url": "https://v.daum.net/v/20261222202122625"
+     },
+     {
+      "t": "22일 20:13",
+      "v": "정족수 1,631명을 채워 총회가 성립했다. 2024년 12월 이후 2년 만이다",
+      "src": "헤럴드경제",
+      "url": "https://v.daum.net/v/20261222201839562"
+     },
      {
       "t": "22일 20:15",
       "v": "중계 채팅에 정족수를 채웠다는 글이 여러 건 올라왔다(미확인)",
@@ -371,7 +388,7 @@
       "url": "https://n.news.naver.com/mnews/article/052/0002450512"
      }
     ],
-    "countAt": "20:10"
+    "countAt": "20:13"
    },
    "ch": [
     {
@@ -1179,8 +1196,16 @@
  "rounds": [
   {
    "label": "22일 20시",
-   "lead": "서울대 등 다섯 곳이 참석 인원을 모으는 중이고, 국회에서는 국민의힘이 필리버스터로 시국선언문을 읽었다.",
+   "lead": "서울대 총회가 2년 만에 개의했고 네 곳은 참석 인원을 모으는 중이다. 국민의힘은 필리버스터에서 시국선언문을 읽었다.",
    "items": [
+    {
+     "cat": "대학가",
+     "time": "20:21",
+     "title": "서울대 총회 성립, 2년 만에 개의",
+     "text": "서울대 학생총회가 20:13에 정족수 1,631명을 채우고 개의했다. 탄핵소추 규탄 결의, 헌재의 공정하고 신속한 심리 촉구, 후속 행동 위임 등 안건 3개를 비표 투표로 정한다. 가결되면 23일 총궐기에 참여할 계획이다.",
+     "src": "헤럴드경제",
+     "url": "https://v.daum.net/v/20261222201839562"
+    },
     {
      "cat": "대학가",
      "time": "19:19",
