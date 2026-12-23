@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 09:52",
+ "updated": "2026-12-23 10:03",
  "summary": [
   {
    "k": "대학가",
@@ -1634,7 +1634,7 @@
     "date": "2026-12-23",
     "start": "10:00",
     "place": "교내 대강당",
-    "step": "소집 전",
+    "step": "참석 집계 중",
     "count": null,
     "quorum": null,
     "note": "현장 333명과 서면동의 500명을 모두 채워야 연다",
@@ -1646,6 +1646,14 @@
       "name": "방송국 JBS",
       "url": "https://www.youtube.com/watch?v=4cCg3GZdPG0",
       "official": true
+     }
+    ],
+    "log": [
+     {
+      "t": "23일 10:02",
+      "v": "방송국 JBS가 총회 생중계를 켰다",
+      "src": "JBS 방송 제목",
+      "url": "https://www.youtube.com/watch?v=4cCg3GZdPG0"
      }
     ]
    },
