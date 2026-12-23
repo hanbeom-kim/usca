@@ -63,3 +63,45 @@ def school(s):
             g=[re.search(re.escape(k)+r' ?([\d,]+)명',x['v']) for k in L['split']]
             if all(g): L['parts']=[{'k':k,'n':N(m[1]),'q':q} for (k,q),m in zip(L['split'].items(),g)]; L['partsAt']=x['t'].split(' ')[1]; break
     L['mk']=M
+
+# ── 소식의 갈래와 시각 ──────────────────────────────────────────
+# 시간 순서로만 쌓인 소식을 한 가지 일마다 이어 읽게 한다. 분야(cat)마다 갈 수 있는 갈래가 정해져 있고, 제목에서 먼저 나온 말이 갈래를 정한다.
+# 틀리면 항목에 "th":"court"처럼 적어 바로잡는다
+THREADS=[('campus','학생총회와 대학'),('rally','총궐기와 공동행동'),('pro','탄핵 찬성 쪽'),('court','헌재 심판'),('judge','법원과 판사'),('gov','여당과 대통령실'),('opp','야당'),('press','언론과 커뮤니티')]
+_T={'pro':r'파면 촉구|파면을 촉구|탄핵 찬성|인용 촉구|인용 지지|찬성 시국선언|찬성 모임|촛불행동|최혁진',
+ 'rally':r'총궐기|공동행동|신촌|행진|시국대회|공동 시국선언|집회 발언|연세로|집회 대학생',
+ 'court':r'헌재|소추단|증인|재판관|대리인단|답변서|대법원장 측|가처분|권한쟁의|국회 측',
+ 'judge':r'판사|(?<!대)법관|법원|지법|고법',
+ 'gov':r'민주당|여당|이언주|박지현|곽상언|유인태|박주민|윤준병|박지원|정대철|의총|김민석|김영진|김용만|한병도|양부남|김상욱|서영교|민주연구원|청와대|대통령|민주노총',
+ 'opp':r'국민의힘|장동혁|한동훈|오세훈|이준석|나경원|정의당|노동당|조정훈|안철수|주호영|정점식|필리버스터|김태규|홍준표|시의원|반대 집회|본회의|여야'}
+_C={'대학가':('pro','rally'),'정치권':('pro','rally','gov','opp','court'),'법조·헌재':('pro','rally','court','judge'),'정부·경찰':('rally','gov'),'학계':('pro',),'언론':(),'커뮤니티':('pro',)}
+_Z={'정치권':'gov','법조·헌재':'court','언론':'press','커뮤니티':'press'}
+def thread(i):
+    if i.get('th'): return i['th']
+    c=_C[i['cat']]
+    for t in ('pro','rally'):
+        if t in c and re.search(_T[t],i['title']): return t
+    hit=[(m.start(),t) for t in c for m in [re.search(_T[t],i['title'])] if m]
+    return min(hit)[1] if hit else _Z.get(i['cat'],'campus')
+def stamp(i,label,upd):
+    """항목 시각을 'YYYY-MM-DD HH:MM'으로. 시각이 없으면 날짜만"""
+    m=re.match(r'(?:(\d+)일자?)?\s*(\d\d:\d\d)?',str(i['time'])); y,mo,ud=map(int,upd[:10].split('-')); lab=re.match(r'(\d+)일 (?:\d+~)?(\d+)시',label)
+    d=int(m[1]) if m[1] else int(lab[1]) if lab else ud
+    if not m[1] and m[2] and lab and int(m[2][:2])>int(lab[2])+3: d-=1  # 24일 00시 구간의 23:55는 전날이다
+    if d<1 or d>ud+1: mo-=1
+    if mo<1: y,mo=y-1,12
+    if d<1: d=30
+    return f'{y}-{mo:02d}-{d:02d}'+(' '+m[2] if m[2] else '')
+def news(D):
+    for r in D['rounds']:
+        for i in r['items']: i['th']=thread(i); i['at']=stamp(i,r['label'],D['updated'])
+    D['threads']=[{'k':k,'t':t} for k,t in THREADS]
+def event(x):
+    """집회 현장 기록에서 주최 측이 밝힌 인원을 시각별로 뽑는다"""
+    d0=date.fromisoformat(x['date']); P={}
+    for g in x.get('log') or []:
+        m=re.search(r'주최 측.{0,24}?([\d,]{3,})명',g['v'])
+        if not m: continue
+        w=re.search(r'(\d{1,2})시(?: (\d{1,2})분)? 기준',g['v']); t=int(w[1])*60+int(w[2] or 0) if w else minute(g['t'],d0)
+        P[t]=N(m[1])
+    x['pts']=[[t,P[t]] for t in sorted(P)]

@@ -88,6 +88,14 @@ for r in D['rounds']:
         if not 4<=len(i.get('title',''))<=30: E.append('title 4~30자: '+i['text'][:30])
         if '\n' in i['text']: E.append('줄바꿈: '+i['text'][:30])
         if len(i['text'])>220: E.append('220자 초과: '+i['text'][:30])
+TH=('campus','rally','pro','court','judge','gov','opp','press')
+for r in D['rounds']:
+    for i in r['items']:
+        if i.get('th') not in (None,)+TH: E.append('th(소식 갈래)는 '+'·'.join(TH)+': '+i['title'])
+VO=D.get('voices') or {}
+for x in VO.get('rows') or []:
+    if x.get('side') not in ('비판','찬성') or not re.fullmatch(r'\d{4}-\d\d-\d\d',str(x.get('d'))) or not 2<=len(x.get('who') or '')<=18 or not 4<=len(x.get('v') or '')<=26 or len(x.get('n') or '')>18 or not x.get('src') or not URL(x.get('url')): E.append('voices.rows는 {side:비판·찬성, d:"2026-12-23", who:2~18자, n:18자 이내나 null, v:4~26자, src, url}: '+str(x)[:70])
+if VO.get('tally') and (not VO['tally'].get('rows') or not URL(VO['tally'].get('url'))): E.append('voices.tally는 {t, rows:[[이름, 수],...], by, src, url}')
 if len(D['summary'])>6: E.append('summary 6줄 초과')
 for s in D['summary']:
     if not isinstance(s,dict) or s.get('k') not in CAT or not 8<=len(s.get('v',''))<=70: E.append('summary는 {k:분야, v:8~70자}: '+str(s)[:50])
@@ -114,6 +122,8 @@ if no: print('알림: 영문 id가 없는 학교(주소에 쓴다. 예 "snu"):',
 ids=[s['id'] for s in D['schools'] if s.get('id')]
 if len(ids)!=len(set(ids)): sys.exit('id가 겹친다: '+', '.join({i for i in ids if ids.count(i)>1}))
 for s in D['schools']: _d.school(s)
+_d.news(D)
+for x in D.get('events') or []: _d.event(x)
 t=open(H+'/template.html',encoding='utf8').read()
 t=t.replace('/*LOGO*/',open(H+'/assets/logo.b64').read().strip()).replace('/*MAP*/',json.dumps(json.load(open(H+'/assets/korea.json',encoding='utf8')),ensure_ascii=False)).replace('/*DATA*/',json.dumps(D,ensure_ascii=False).replace('<','\\u003c'))
 open(H+'/page/index.html','w',encoding='utf8').write(t)
