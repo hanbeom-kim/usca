@@ -82,20 +82,27 @@ def brief():
 def over(l):
     """총회가 끝났는지. 결의안이 가결·부결돼도 폐회(closed)를 확인하기 전에는 진행 중이다"""
     return l.get('step')=='무산' or l.get('step') in ('가결','부결') and bool(l.get('closed'))
+def base(l):
+    """총회 시작 시각. 정회 뒤 재개 예정(resume)이 있으면 그 시각, 다시 열었으면 다시 연 시각을 쓴다(18시간 창이 어제 소집 시각에 묶이지 않게)"""
+    t0=datetime.strptime(l['date']+' '+(l.get('start') or '18:00'),'%Y-%m-%d %H:%M').replace(tzinfo=K)
+    r=l.get('resume') or next((x['t'] for x in l.get('log') or [] if '다시 열었다' in x['v']),None)
+    m=re.match(r'(\d+)일 (\d+):(\d\d)$',r or '')
+    if not m: return t0.replace(hour=6) if not l.get('start') and l['step']!='소집 전' else t0 # 날짜를 넘겨 이어지는 총회(전남대 여수)는 그날 아침부터 본다
+    return max([t0]+[d for d in (t0.replace(hour=int(m[2]),minute=int(m[3]))+timedelta(days=i) for i in range(4)) if d.day==int(m[1])])
 def act(D,now,pre=False):
     """진행 중인 총회. 자정을 넘겨도 시작 뒤 18시간까지 본다. pre면 오늘 아직 시작하지 않은 곳도 넣는다"""
     o=[]
     for x in D['schools']:
         l=x.get('live')
         if not l or over(l): continue
-        t=datetime.strptime(l['date']+' '+(l.get('start') or '18:00'),'%Y-%m-%d %H:%M').replace(tzinfo=K)
+        t=base(l)
         if (l['step']!='소집 전' and timedelta(0)<=now-t+timedelta(hours=3)<timedelta(hours=21)) or (pre and l['date']==now.strftime('%Y-%m-%d')): o.append(x)
     return o
 def live():
     """진행 중이거나 65분 안에 시작하는 총회만 본다. 새 소식과 중계 변경만 출력한다. 중계(watch)는 data.json 에 바로 넣는다."""
     D=json.load(open(os.path.join(H,'data.json'),encoding='utf8')); NT=os.environ.get('LIVE_NOW') # 시험용 시각
     now=datetime.strptime(NT,'%Y-%m-%d %H:%M').replace(tzinfo=K) if NT else datetime.now(K)
-    at=lambda x:datetime.strptime(x['live']['date']+' '+(x['live'].get('start') or '18:00'),'%Y-%m-%d %H:%M').replace(tzinfo=K)
+    at=lambda x:base(x['live'])
     T=[x for x in D['schools'] if x.get('live') and not over(x['live']) and timedelta(hours=-18)<at(x)-now<timedelta(minutes=65)]
     # 집회·행진(events)도 같은 방식으로 본다
     EVS=[{'name':v['name'],'live':v,'ch':v.get('ch'),'ev':1} for v in D.get('events') or [] if not v.get('done')]
