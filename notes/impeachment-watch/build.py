@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """data.json 검사 → page/index.html 생성. 형식이 틀리면 중단한다."""
 from datetime import datetime
-import json,os,re,sys
+import importlib.util as _u,json,os,re,sys
 H=os.path.dirname(os.path.abspath(__file__)); D=json.load(open(H+'/data.json',encoding='utf8')); E=[]
 CAT={'대학가','정치권','정부·경찰','법조·헌재','학계','언론','커뮤니티'}
 ST=['규탄 결의 가결','결의 부결·무산','오늘 총회','총회·투표 확정','소집 절차·검토','성명 발표']
@@ -92,6 +92,13 @@ def when(s):
     return (int(d[1]) if d else 99,int(h[1])*60+int(h[2]) if h else 0 if '새벽' in t else 1440)
 D['schools'].sort(key=lambda s:(ST.index(s['state']),when(s)))
 os.makedirs(H+'/page',exist_ok=True)
+# 화면용 값(인원 그래프, 단계별 시각, 안건별 표 수)은 현장 기록에서 뽑는다. data.json에는 쓰지 않는다
+_s=_u.spec_from_file_location('derive',H+'/derive.py'); _d=_u.module_from_spec(_s); _s.loader.exec_module(_d)
+no=[s['name'] for s in D['schools'] if not re.fullmatch(r'[a-z][a-z0-9-]{1,20}',s.get('id') or '')]
+if no: print('알림: 영문 id가 없는 학교(주소에 쓴다. 예 "snu"):',', '.join(no))
+ids=[s['id'] for s in D['schools'] if s.get('id')]
+if len(ids)!=len(set(ids)): sys.exit('id가 겹친다: '+', '.join({i for i in ids if ids.count(i)>1}))
+for s in D['schools']: _d.school(s)
 t=open(H+'/template.html',encoding='utf8').read()
 t=t.replace('/*LOGO*/',open(H+'/assets/logo.b64').read().strip()).replace('/*MAP*/',json.dumps(json.load(open(H+'/assets/korea.json',encoding='utf8')),ensure_ascii=False)).replace('/*DATA*/',json.dumps(D,ensure_ascii=False).replace('<','\\u003c'))
 open(H+'/page/index.html','w',encoding='utf8').write(t)
