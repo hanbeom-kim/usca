@@ -63,6 +63,15 @@ def school(s):
             g=[re.search(re.escape(k)+r' ?([\d,]+)명',x['v']) for k in L['split']]
             if all(g): L['parts']=[{'k':k,'n':N(m[1]),'q':q} for (k,q),m in zip(L['split'].items(),g)]; L['partsAt']=x['t'].split(' ')[1]; break
     L['mk']=M
+    # 폐회했다가 다시 연 총회: 그 사이는 사람이 모여 있던 때가 아니다. 띠를 비우고 합계에서도 뺀다. 잘못 읽히면 live.gaps:[["23일 22:30","24일 03:49"]]로 적는다
+    if L.get('gaps'): G=[[minute(a,d0),minute(b,d0)] for a,b in L['gaps']]
+    else:
+        G=[];c0=None
+        for x in lg:
+            t,v=minute(x['t'],d0),x['v']
+            if re.search(r'폐회(했|를 선언|를 선포)',v) and '앞선' not in v: c0=t if c0 is None else c0
+            elif c0 is not None and re.search(r'총회를 (다시 열었|재개했)',v): G.append([c0,t]); c0=None
+    if G: L['gp']=G
 
 # ── 소식의 갈래와 시각 ──────────────────────────────────────────
 # 시간 순서로만 쌓인 소식을 한 가지 일마다 이어 읽게 한다. 분야(cat)마다 갈 수 있는 갈래가 정해져 있고, 제목에서 먼저 나온 말이 갈래를 정한다.
