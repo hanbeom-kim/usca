@@ -38,7 +38,7 @@ def school(s):
     for x in lg:
         t,v=minute(x['t'],d0),x['v']; n=x['n'] if 'n' in x else count(v)
         w=vote(v) if re.search(r'(가결|부결)(했|됐|하고)',v) else None
-        if n is None and 'n' not in x and w: n=sum(z or 0 for z in w.values())
+        if n is None and 'n' not in x and w and (w['n'] is not None or w['a'] is not None): n=sum(z or 0 for z in w.values())  # 찬성표만 알면 참석 인원이 아니다(서면동의가 섞인 학교도 있다)
         if 'q' not in M and re.search(r'정족수.{0,14}(채웠|채워|넘어섰|넘겼)|성립했|총회 성립은',v) and not re.search(r'절반|못|다시|글',v): M['q']=t
         if n is None and M.get('q')==t and 'n' not in x: n=quorum(s)
         u=1 if '미확인' in v else 0
@@ -58,4 +58,8 @@ def school(s):
             k=re.split(r'\s',g['t'])[0]; hit=next((w for x,w in R if k in x['v'] and not w.get('u')),None) or (R[i][1] if i<len(R) else None)
             if hit: hit['u']=1; g['votes']={a:b for a,b in hit.items() if a!='u'}
     if P: L['pts']=P
+    if L.get('split'):  # 캠퍼스마다 따로 채워야 하는 학교: 가장 늦은 캠퍼스별 인원
+        for x in lg[::-1]:
+            g=[re.search(re.escape(k)+r' ?([\d,]+)명',x['v']) for k in L['split']]
+            if all(g): L['parts']=[{'k':k,'n':N(m[1]),'q':q} for (k,q),m in zip(L['split'].items(),g)]; L['partsAt']=x['t'].split(' ')[1]; break
     L['mk']=M

@@ -32,6 +32,7 @@ for s in D['schools']:
     if l['step'] not in STEP: E.append(m+'step은 '+' / '.join(STEP))
     for k in ('count','quorum'):
         if l.get(k) is not None and (type(l[k]) is not int or l[k]<1): E.append(m+k+'는 자연수나 null')
+    if l.get('split') and (any(type(q) is not int or q<1 for q in l['split'].values()) or l.get('quorum') not in (None,sum(l['split'].values()))): E.append(m+'split은 {캠퍼스: 정족수}이고 합이 quorum과 같아야 한다')
     if l.get('count') is not None and l['step'] in STEP[1:5] and not re.fullmatch(r'\d\d:\d\d',str(l.get('countAt'))): E.append(m+'count를 넣으면 몇 시 기준인지 countAt("18:00")도 넣는다')
     for z in [l.get('countBy') or '']+[x['v'] for x in l.get('log') or []]:
         if '중계 화면' in z and '캡처' not in z: E.append(m+'우리는 중계 영상을 보지 못한다. krassemble 숫자는 "현황 사이트", 사용자가 준 사진은 "중계 화면 캡처"로 쓴다: '+z[:40])
@@ -70,6 +71,8 @@ for x in D.get('asks') or []:
         if (b.get('id') not in IDS if 'id' in b else not b.get('name')) or not b.get('how') or not b.get('src') or not URL(b.get('url')): E.append(m+'by는 {id(학교) 또는 name, how(결의문·총회 안건·총회 선언문·성명·시국선언·집회·회견), src, url}: '+str(b)[:60])
 for x in D.get('events') or []:
     m=x.get('name','?')+' events: '
+    for z in x.get('counts') or []:
+        if not(isinstance(z.get('n'),int) and z.get('by')): E.append(m+'counts는 {by, n} 꼴이고 n은 자연수')
     if not re.fullmatch(r'\d{4}-\d\d-\d\d',str(x.get('date'))) or any(not re.fullmatch(r'\d\d:\d\d',str(x.get(k))) for k in ('start','end')): E.append(m+'date·start·end 형식')
     if not 2<=len(x.get('steps') or [])<=5 or any(not re.fullmatch(r'\d\d:\d\d',q[0]) or not 2<=len(q[1])<=12 for q in x['steps']): E.append(m+'steps는 [["17:00","집회"],...] 2~5개')
     if x.get('at') is not None and (type(x['at']) is not int or not 0<=x['at']<=len(x['steps'])): E.append(m+'at은 0~단계 수')
