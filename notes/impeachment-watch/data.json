@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 15:52",
+ "updated": "2026-12-23 15:55",
  "summary": [
   {
    "k": "대학가",
@@ -2965,7 +2965,7 @@
     "start": "14:00",
     "place": "서울캠퍼스 노천극장",
     "step": "참석 집계 중",
-    "count": 606,
+    "count": 675,
     "quorum": 1627,
     "note": "",
     "asof": "22일 17:55",
@@ -2989,6 +2989,13 @@
      }
     ],
     "log": [
+     {
+      "t": "23일 15:50",
+      "v": "675명 참석. 정족수 1,627명까지 952명 남았다",
+      "src": "전국 대학 학생총회 현황",
+      "url": "https://krassemble.org/konkuk",
+      "n": 675
+     },
      {
       "t": "23일 15:35",
       "v": "606명 참석. 정족수 1,627명까지 1,021명 남았다",
@@ -3053,7 +3060,7 @@
       "n": null
      }
     ],
-    "countAt": "15:35",
+    "countAt": "15:50",
     "countBy": "현황 사이트"
    },
    "ch": [
@@ -6342,7 +6349,33 @@
    "asof": "22일 18:18",
    "src": "파이낸셜뉴스",
    "url": "https://v.daum.net/v/20261222181850160",
-   "watch": [],
+   "watch": [
+    {
+     "name": "연합뉴스TV",
+     "url": "https://www.youtube.com/watch?v=CPaYoRv_2AM",
+     "official": false
+    },
+    {
+     "name": "MBC",
+     "url": "https://www.youtube.com/watch?v=O-b88xTutxM",
+     "official": false
+    },
+    {
+     "name": "SBS",
+     "url": "https://www.youtube.com/watch?v=7a313IMTtno",
+     "official": false
+    },
+    {
+     "name": "YTN",
+     "url": "https://www.youtube.com/watch?v=rPSy8hLvPSQ",
+     "official": false
+    },
+    {
+     "name": "JTBC",
+     "url": "https://www.youtube.com/watch?v=wVCLe3rBQMY",
+     "official": false
+    }
+   ],
    "log": [
     {
      "t": "23일 10:10",
