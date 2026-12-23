@@ -232,7 +232,7 @@ const stage=s=>{const l=s.live,p=SP[l.step];if(!p)return '소식 확인 중';if(
 const OVER=l=>/이상/.test(l.countBy||''),BY=l=>(l.countBy||'').replace(/[,\s]*이상\s*$/,'').replace(/사이트$/,'사이트 집계'); /* countBy가 "현황 사이트, 이상"이면 300+로 보인다 */
 /* 중계: 학교 채널, 언론사, 아직 켜지지 않은 학교 채널 순서 */
 const cast=s=>{const w=(s.live||{}).watch||[];return [...w.filter(x=>x.official),...w.filter(x=>!x.official),...(s.ch||[]).map(c=>({name:c.name+' 채널',url:'https://www.youtube.com/'+encodeURI(c.id)+'/streams',off:1})).slice(0,w.some(x=>x.official)?0:3)]};
-const LF=l=>sum(l.parts||[],x=>Math.max(0,x.q-x.n)),UNI=l=>new Set(l.map(s=>s.name.split(' ')[0])).size,WON=()=>S.filter(s=>s.votes),SOON=()=>S.filter(s=>['live','today','set'].includes(ph(s))&&!s.votes);
+const LF=l=>sum(l.parts||[],x=>Math.max(0,x.q-x.n)),UNI=l=>new Set(l.map(s=>s.name.split(' ')[0])).size,WON=()=>S.filter(s=>s.votes),SOON=()=>S.filter(s=>['today','set'].includes(ph(s))) /* 이미 열려 진행 중인 곳은 빼고 센다. 학교 탭의 수와 같다 */;
 const live=()=>S.filter(s=>ph(s)==='live').sort((x,y)=>(SP[y.live.step]>2)-(SP[x.live.step]>2)||(y.live.count||0)/(quo(y)||1e9)-(x.live.count||0)/(quo(x)||1e9)||t0(x)-t0(y));
 const EV=D.events||[],evOn=x=>!x.done&&T>=wall(x.date,x.start)&&T<wall(x.date,x.end)+36e5;
 
