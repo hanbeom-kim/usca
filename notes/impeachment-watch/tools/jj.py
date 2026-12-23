@@ -1,0 +1,9 @@
+import urllib.request,re,html,sys
+t=urllib.request.urlopen(urllib.request.Request("https://krassemble.org/jejunu",headers={"User-Agent":"Mozilla/5.0"}),timeout=30).read().decode()
+t=html.unescape(re.sub(r'<(script|style).*?</\1>','',t,flags=re.S)); t=re.sub(r'\s+',' ',re.sub(r'<[^>]+>',' ',t))
+i=t.find('제주대 학생총회:'); print(t[i:i+330])
+t=t[t.find('시간순으로 모두 보기'):]
+p=[m.start() for m in re.finditer(r'24일 \d+:\d\d ',t)]+[len(t)]
+for a,b in zip(p,p[1:]):
+    m=re.match(r'24일 (\d+):(\d\d)',t[a:]); k='%02d:%s'%(int(m[1]),m[2])
+    if k>=sys.argv[1] : print(t[a:min(b,a+330)])
