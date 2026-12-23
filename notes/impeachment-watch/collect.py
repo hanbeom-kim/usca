@@ -9,6 +9,9 @@
   collect.py site           전국 총회 현황 사이트와 경희대 총학생회 실시간 집계
   collect.py comm           디시인사이드의 학교별 총회 글(최근 45분, 인원·개회·표결)
   collect.py gaps           빠진 자료(정족수, 시각, 장소, 채널, 적은 분야, 원문 미확인)를 급한 것부터 출력
+  collect.py press          학보사(학교 신문) 20곳에 새로 올라온 총회·탄핵 기사를 본문까지 출력(state/press.json)
+  collect.py press now      오늘 총회가 있는 학교의 학보사만
+  collect.py page URL ...   학보사 기사 본문 읽기
   collect.py quotes         data.json의 “ ” 인용이 출처 기사에 글자 그대로 있는지 대조(띄어쓰기 무시)
 """
 import time,sys,re,json,html,os,urllib.request,urllib.parse
@@ -368,6 +371,42 @@ def quotes():
     A=''.join(p for p in P.values() if p)
     for q in re.findall('“([^”]+)”',' '.join([x['v'] if isinstance(x,dict) else x for x in D['summary']+D['checks']])):
         if n(q) not in A: print('요약·확인란 인용이 출처들에 없음 |',q)
+PRESS={'고대신문':('고려대','https://www.kunews.ac.kr/'),'대학신문':('서울대','https://www.snunews.com/'),'연세춘추':('연세대','https://chunchu.yonsei.ac.kr/'),'이대학보':('이화여대','https://inews.ewha.ac.kr/'),'대학주보':('경희대','https://media.khu.ac.kr/bbs/board.php?bo_table=univJubo'),
+ '중대신문':('중앙대','https://news.cauon.net/'),'단대신문':('단국대','http://dknews.dankook.ac.kr/'),'채널PNU':('부산대','https://channelpnu.pusan.ac.kr/'),'서울시립대신문':('서울시립대','https://press.uos.ac.kr/'),'한대신문':('한양대','https://www.hynews.ac.kr/'),'성대신문':('성균관대','https://www.skkuw.com/'),
+ '전대신문':('전남대','https://press.cnumedia.com/'),'숭대시보':('숭실대','https://www.ssunews.net/'),'아주대학보':('아주대','https://press.ajou.ac.kr/'),'건대신문':('건국대','https://popkon.konkuk.ac.kr/'),'제주대미디어':('제주대','https://news.jejunu.ac.kr/'),'포항공대신문':('포스텍','https://times.postech.ac.kr/'),
+ '전북대신문':('전북대','https://www.jbpresscenter.com/'),'홍대신문':('홍익대','https://hiupress.hongik.ac.kr/'),'충대신문':('충남대','https://press.cnu.ac.kr/')}
+# 열리지 않는 곳: 서강학보(403), 외대학보·인하대·강원대·영남대·동국대·숙명여대·충북대 학보(502), 과기대신문(시간 초과), 경북대신문(인증서). 우회하지 않는다
+def page(u,cut=2600):
+    x=get(u,12); t=re.search(r'<title>(.*?)</title>',x,re.S); d=re.search(r'published_time" content="([\d\-T:]{16})',x)
+    m=re.search(r'id="article-view-content-div"[^>]*>(.*?)(?:<div class="(?:view-copyright|view-editors|article-relation)|</article>)',x,re.S) or re.search(r'id="bo_v_con"[^>]*>(.*?)<!--',x,re.S)
+    return '### %s | %s\n%s\n%s\n'%(txt(t[1])[:90] if t else '',d[1].replace('T',' ') if d else '',u,txt(re.sub(r'<script.*?</script>|<style.*?</style>',' ',m[1] if m else '(본문을 찾지 못함)',flags=re.S))[:cut])
+def press(now_only=False):
+    """학보사는 총회 현장을 직접 취재해 시각·표 수가 가장 자세하다. 새로 올라온 기사만 본문까지 본다"""
+    P=os.path.join(H,'state','press.json'); seen=json.load(open(P)) if os.path.exists(P) else {}
+    D=json.load(open(os.path.join(H,'data.json'),encoding='utf8')); on={x['name'].split(' ')[0] for x in act(D,datetime.now(K),True)}
+    def f(kv):
+        n,(sc,u)=kv; d={}; er=''
+        for q in ([''] if 'board.php' in u else ['news/articleList.html?view_type=sm','']):
+            try: x=get(u+q,10)
+            except Exception as e: er=str(e)[:50]; continue
+            for m in re.finditer(r'<a[^>]+href="([^"]*(?:articleView\.html\?idxno=|wr_id=)(\d+)[^"]*)"[^>]*>(.*?)</a>',x,re.S):
+                t=txt(m[3])
+                if len(t)>6 and (m[2] not in d or len(t)<len(d[m[2]][0])): d[m[2]]=(t,urllib.parse.urljoin(u,html.unescape(m[1])))
+            if d: break
+        return n,sc,{i:v for i,v in d.items() if re.search('총회|탄핵|대법원장|시국선언|결의안|결의문|규탄|총궐기',v[0])},er if not d else ''
+    L=[(n,v) for n,v in PRESS.items() if not now_only or v[0] in on]; new=[]; bad=[]
+    with ThreadPoolExecutor(8) as ex:
+        for n,sc,d,er in ex.map(f,L):
+            if er: bad.append(n+'('+er+')')
+            for i,(t,u) in d.items():
+                if i not in seen.get(n,[]): new.append((n,sc,t,u)); seen.setdefault(n,[]).append(i)
+    print('## 학보사 %d곳 확인, 새 기사 %d건%s'%(len(L),len(new),' / 열리지 않음: '+', '.join(bad) if bad else ''))
+    for n,sc,t,u in new[8:]: print('-',n,'|',t[:90],'|',u)
+    def g(a):
+        try: return a[0]+' '+page(a[3])
+        except Exception as e: return '### %s %s %s'%(a[0],a[3],e)
+    with ThreadPoolExecutor(4) as ex: print('\n'.join(ex.map(g,new[:8])))
+    json.dump(seen,open(P,'w'),ensure_ascii=False,indent=0)
 def gaps():
     """빠진 자료를 급한 것부터 뽑는다. 실행마다 위에서 2~3개를 채운다"""
     import importlib.util as iu
@@ -427,6 +466,9 @@ if __name__=='__main__':
     elif a[1]=='put': put(a[2:])
     elif a[1]=='quotes': quotes()
     elif a[1]=='gaps': gaps()
+    elif a[1]=='press': press('now' in a)
+    elif a[1]=='page':
+        for u in a[2:]: print(page(u))
     else:
         with ThreadPoolExecutor(6) as ex:
             for r in ex.map(one,a[2:]): print(r)

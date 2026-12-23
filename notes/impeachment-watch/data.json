@@ -30,15 +30,15 @@
   {
    "name": "고려대",
    "state": "규탄 결의 가결",
-   "when": "12월 18일 새벽",
-   "note": "2년 만의 학생총회. 전국 확산의 출발점.",
-   "src": "국민일보",
-   "url": "https://n.news.naver.com/mnews/article/005/0001892455",
+   "when": "12월 18일 02:58",
+   "note": "학부생 748명의 연서명으로 소집했다. 2024년 12월 이후 2년 만이고, 대법원장 탄핵소추를 규탄한 첫 학생총회 결의다.",
+   "src": "고대신문",
+   "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=52005",
    "votes": {
     "total": 2201,
     "yes": 2166,
-    "no": null,
-    "abstain": null
+    "no": 9,
+    "abstain": 26
    },
    "sido": "서울",
    "quorum": 2000,
@@ -46,7 +46,7 @@
    "live": {
     "date": "2026-12-17",
     "start": "18:30",
-    "place": null,
+    "place": "서울캠퍼스 중앙광장",
     "step": "가결",
     "count": null,
     "quorum": 2000,
@@ -66,6 +66,46 @@
       "v": "학생총회를 소집했다. 정족수는 2,000명이다",
       "src": "한국일보",
       "url": "https://n.news.naver.com/mnews/article/469/0000972891"
+     },
+     {
+      "t": "17일 20:30",
+      "v": "773명이 출석했다. 정족수까지 1,227명 모자라 22:30까지 더 기다리기로 했다",
+      "src": "고대신문",
+      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=52000",
+      "n": 773
+     },
+     {
+      "t": "17일 22:30",
+      "v": "1,011명이 출석했다. 자정까지 더 기다리기로 했다",
+      "src": "고대신문",
+      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=52002",
+      "n": 1011
+     },
+     {
+      "t": "18일 00:00",
+      "v": "1,532명으로 늘었다. 정족수까지 468명 남았다",
+      "src": "고대신문",
+      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=52002",
+      "n": 1532
+     },
+     {
+      "t": "18일 02:58",
+      "v": "규탄 결의안을 가결했다. 찬성 2,166, 반대 9, 기권 26표다",
+      "src": "서울경제",
+      "url": "https://v.daum.net/v/20261218080303850"
+     },
+     {
+      "t": "18일 03:20",
+      "v": "1,914명으로 줄어 13분 멈췄다가 정족수를 다시 채워 이어 갔다",
+      "src": "고대신문",
+      "url": "https://www.kunews.ac.kr/news/articleView.html?idxno=52005",
+      "n": null
+     },
+     {
+      "t": "18일 03:37",
+      "v": "후속 행동 위임안도 가결하고 마쳤다. 찬성 2,009, 반대 3, 기권 22표다",
+      "src": "서울경제",
+      "url": "https://v.daum.net/v/20261218080303850"
      }
     ],
     "watch": [],
@@ -73,9 +113,20 @@
      {
       "t": "규탄 결의안",
       "s": "가결"
+     },
+     {
+      "t": "후속 행동 위임안",
+      "s": "가결"
      }
     ],
-    "closed": "시각 미확인"
+    "closed": "03:37",
+    "marks": {
+     "q": "18일 01:04"
+    }
+   },
+   "press": {
+    "name": "고대신문",
+    "url": "https://www.kunews.ac.kr/"
    }
   },
   {
@@ -136,18 +187,33 @@
      {
       "t": "규탄 결의안",
       "s": "가결"
+     },
+     {
+      "t": "후속 행동 위임안",
+      "s": "가결",
+      "votes": {
+       "y": 2283,
+       "n": null,
+       "a": null,
+       "x": null,
+       "t": 2385
+      }
      }
     ],
     "closed": "시각 미확인"
+   },
+   "press": {
+    "name": "중대신문",
+    "url": "https://news.cauon.net/"
    }
   },
   {
    "name": "중앙대 다빈치",
    "state": "규탄 결의 가결",
    "when": "12월 22일 00:15",
-   "note": "서울캠퍼스와 별개의 결의다. 정족수 456명은 디지털타임스가 보도했다.",
-   "src": "국민일보",
-   "url": "https://www.kmib.co.kr/article/20261222500028",
+   "note": "서울캠퍼스와 따로 연 총회다. 경기 지역에서 학생총회로 규탄을 결의한 첫 학교다.",
+   "src": "경향신문",
+   "url": "https://v.daum.net/v/20261222090230882",
    "votes": {
     "total": 546,
     "yes": 531,
@@ -156,13 +222,58 @@
    },
    "sido": "경기",
    "quorum": 456,
-   "id": "cau-davinci"
+   "id": "cau-davinci",
+   "live": {
+    "date": "2026-12-21",
+    "start": "17:00",
+    "place": "금잔디동산",
+    "step": "가결",
+    "count": null,
+    "quorum": 456,
+    "asof": "",
+    "src": "",
+    "url": "",
+    "note": "",
+    "watch": [],
+    "closed": "시각 미확인",
+    "agenda": [
+     {
+      "t": "규탄 결의안",
+      "s": "가결"
+     }
+    ],
+    "log": [
+     {
+      "t": "22일 00:15",
+      "v": "규탄 결의안을 가결했다. 찬성 531, 반대 8, 기권 7명이다",
+      "src": "경향신문",
+      "url": "https://v.daum.net/v/20261222090230882"
+     },
+     {
+      "t": "21일 23:00",
+      "v": "23시를 넘겨 516명이 모이면서 정족수 456명을 채웠다",
+      "src": "경향신문",
+      "url": "https://v.daum.net/v/20261222090230882",
+      "n": 516
+     },
+     {
+      "t": "21일 17:00",
+      "v": "총회를 소집했다. 정족수는 456명이다",
+      "src": "경향신문",
+      "url": "https://v.daum.net/v/20261222090230882"
+     }
+    ]
+   },
+   "press": {
+    "name": "중대신문",
+    "url": "https://news.cauon.net/"
+   }
   },
   {
    "name": "부산대",
    "state": "규탄 결의 가결",
    "when": "12월 22일 01:10",
-   "note": "8년 만의 학생총회. 최다 3,861명 출석, 정족수 3,164명. 후속 대응을 중앙운영위원회에 맡기는 안건도 3,433명 중 3,368명 찬성으로 가결됐다(부산일보).",
+   "note": "8년 만의 학생총회다. 한때 3,928명까지 모였다. 정족수는 재적 회원의 6분의 1인 3,164명이다.",
    "src": "연합뉴스",
    "url": "https://n.news.naver.com/mnews/article/001/0016512696",
    "votes": {
@@ -206,7 +317,7 @@
      },
      {
       "t": "21일 23:00",
-      "v": "3,274명으로 늘어 정족수 3,164명을 넘어섰다",
+      "v": "3,274명으로 늘었다",
       "src": "국제신문",
       "url": "https://n.news.naver.com/mnews/article/658/0000164574"
      },
@@ -227,6 +338,47 @@
       "v": "총회를 소집했다. 정족수는 3,164명이다",
       "src": "국제신문",
       "url": "https://n.news.naver.com/mnews/article/658/0000164574"
+     },
+     {
+      "t": "21일 20:00",
+      "v": "1,413명이 모였다",
+      "src": "채널PNU",
+      "url": "https://channelpnu.pusan.ac.kr/news/articleView.html?idxno=39946",
+      "n": 1413
+     },
+     {
+      "t": "21일 21:25",
+      "v": "2,004명이 모였다",
+      "src": "채널PNU",
+      "url": "https://channelpnu.pusan.ac.kr/news/articleView.html?idxno=39946",
+      "n": 2004
+     },
+     {
+      "t": "21일 22:00",
+      "v": "2,305명이 출석했다. 정족수까지 859명 남았다",
+      "src": "부산일보",
+      "url": "https://v.daum.net/v/20261222082200614",
+      "n": 2305
+     },
+     {
+      "t": "21일 22:56",
+      "v": "3,184명이 모여 정족수 3,164명을 채웠다",
+      "src": "채널PNU",
+      "url": "https://channelpnu.pusan.ac.kr/news/articleView.html?idxno=39946",
+      "n": 3184
+     },
+     {
+      "t": "21일 23:52",
+      "v": "3,928명까지 늘었다. 이날 가장 많은 인원이다",
+      "src": "채널PNU",
+      "url": "https://channelpnu.pusan.ac.kr/news/articleView.html?idxno=39946",
+      "n": 3928
+     },
+     {
+      "t": "22일 01:44",
+      "v": "후속 대응 위임안도 가결하고 폐회했다. 찬성 3,368, 반대 16, 기권 49표다",
+      "src": "부산일보",
+      "url": "https://v.daum.net/v/20261222082200614"
      }
     ],
     "watch": [],
@@ -240,23 +392,26 @@
       "s": "가결",
       "votes": {
        "y": 3368,
-       "n": null,
-       "a": null,
-       "x": null,
-       "t": 3433
+       "n": 16,
+       "a": 49,
+       "x": null
       }
      }
     ],
-    "closed": "시각 미확인"
+    "closed": "01:44"
+   },
+   "press": {
+    "name": "채널PNU",
+    "url": "https://channelpnu.pusan.ac.kr/"
    }
   },
   {
    "name": "연세대",
    "state": "규탄 결의 가결",
    "when": "12월 22일 06:17",
-   "note": "2년 만의 학생총회. 최다 3,767명 출석, 정족수 2,710명. 20여 명이 발언했다.",
-   "src": "연합뉴스",
-   "url": "https://n.news.naver.com/mnews/article/001/0016512757",
+   "note": "2년 만의 학생총회다. 헌재의 신속·공정한 심판을 촉구하는 문구를 넣자는 제안도 나왔지만, 토론을 끝내는 안건이 먼저 통과됐다.",
+   "src": "연세춘추",
+   "url": "https://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33829",
    "votes": {
     "total": 2780,
     "yes": 2714,
@@ -301,6 +456,20 @@
       "v": "소집 전 입장을 받고 있다. 115명이 참석했다",
       "src": "아이뉴스24",
       "url": "https://n.news.naver.com/mnews/article/031/0001086016"
+     },
+     {
+      "t": "22일 05:35",
+      "v": "찬반 토론을 끝내는 데 2,719명 중 2,707명이 찬성했다",
+      "src": "연세춘추",
+      "url": "https://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33829",
+      "n": 2719
+     },
+     {
+      "t": "22일 06:30",
+      "v": "개회 4시간 만에 총회를 마쳤다",
+      "src": "연세춘추",
+      "url": "https://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33829",
+      "n": null
      }
     ],
     "watch": [],
@@ -310,14 +479,18 @@
       "s": "가결"
      }
     ],
-    "closed": "시각 미확인"
+    "closed": "06:30"
+   },
+   "press": {
+    "name": "연세춘추",
+    "url": "https://chunchu.yonsei.ac.kr/"
    }
   },
   {
    "name": "단국대",
    "state": "규탄 결의 가결",
    "when": "12월 23일 01:23",
-   "note": "죽전·천안 공동 총회다. 표결에 참여한 3,120명 중 99.5%가 찬성했다. 정족수 2,542명.",
+   "note": "죽전·천안 공동 총회다. 단국대는 출석 인원의 3분의 2 이상이 찬성해야 안건이 통과된다. 학생총회에서 안건을 의결한 것은 2016년 이후 10년 만이다.",
    "src": "뉴스1",
    "url": "https://v.daum.net/v/20261223020409531",
    "sido": "경기",
@@ -545,15 +718,22 @@
      },
      {
       "t": "23일 01:52",
-      "v": "후속 행동 위임안도 가결했다. 찬성 2,829, 반대 5, 기권 11표다",
-      "src": "전국 대학 학생총회 현황",
-      "url": "https://krassemble.org/dankook"
+      "v": "후속 행동 위임안도 가결했다. 찬성 2,813, 반대 5, 기권 11표다",
+      "src": "단대신문",
+      "url": "http://dknews.dankook.ac.kr/news/articleView.html?idxno=21450"
      },
      {
       "t": "23일 01:53",
       "v": "두 안건을 모두 가결하고 폐회했다",
       "src": "전국 대학 학생총회 현황",
       "url": "https://krassemble.org/dankook"
+     },
+     {
+      "t": "22일 23:32",
+      "v": "정족수 2,542명을 채웠다. 소집 7시간 32분 만이다",
+      "src": "단대신문",
+      "url": "http://dknews.dankook.ac.kr/news/articleView.html?idxno=21450",
+      "n": 2542
      }
     ],
     "countAt": "01:23",
@@ -567,7 +747,10 @@
       "s": "가결"
      }
     ],
-    "closed": "01:53"
+    "closed": "01:53",
+    "marks": {
+     "o": "22일 23:38"
+    }
    },
    "ch": [
     {
@@ -585,7 +768,11 @@
     "no": 2,
     "abstain": 13
    },
-   "id": "dankook"
+   "id": "dankook",
+   "press": {
+    "name": "단대신문",
+    "url": "http://dknews.dankook.ac.kr/"
+   }
   },
   {
    "name": "서강대",
@@ -711,8 +898,8 @@
      {
       "t": "23일 00:08",
       "v": "후속 행동 위임안도 가결했다. 찬성 679, 반대 1, 기권 373명이다",
-      "src": "전국 대학 학생총회 현황",
-      "url": "https://krassemble.org/sogang"
+      "src": "뉴시스",
+      "url": "https://v.daum.net/v/20261223005436268"
      },
      {
       "t": "23일 00:10",
@@ -751,10 +938,10 @@
   {
    "name": "서울대",
    "state": "규탄 결의 가결",
-   "when": "12월 23일 00:04",
-   "note": "표결 참여 2,410명 중 95.9%가 찬성했다. 무효표는 19표다. 2년 만에 열린 총회다.",
-   "src": "경향신문",
-   "url": "https://v.daum.net/v/20261223000804585",
+   "when": "12월 23일 00:02",
+   "note": "총학생회 회원 971명의 연서명으로 소집했다. 2년 만에 열린 총회다. 규탄 결의와 별도로 헌재의 공정하고 신속한 심리를 촉구하는 안건도 의결했다.",
+   "src": "대학신문",
+   "url": "https://www.snunews.com/news/articleView.html?idxno=35937",
    "sido": "서울",
    "live": {
     "date": "2026-12-22",
@@ -963,10 +1150,10 @@
       "url": "https://krassemble.org/snu"
      },
      {
-      "t": "23일 00:04",
+      "t": "23일 00:02",
       "v": "규탄 결의안을 가결했다. 찬성 2,310, 반대 31, 기권 50, 무효 19표다",
-      "src": "경향신문",
-      "url": "https://v.daum.net/v/20261223000804585"
+      "src": "대학신문",
+      "url": "https://www.snunews.com/news/articleView.html?idxno=35937"
      },
      {
       "t": "23일 00:07",
@@ -1068,14 +1255,14 @@
      {
       "t": "23일 03:35",
       "v": "후속 행동 위임안을 가결했다. 찬성 2,020, 반대 21, 기권 35, 무효 66표다",
-      "src": "전국 대학 학생총회 현황",
-      "url": "https://krassemble.org/snu"
+      "src": "대학신문",
+      "url": "https://www.snunews.com/news/articleView.html?idxno=35944"
      },
      {
-      "t": "23일 03:37",
-      "v": "안건 3건을 모두 가결하고 폐회했다. 정문까지 행진을 준비했다",
-      "src": "전국 대학 학생총회 현황",
-      "url": "https://krassemble.org/snu"
+      "t": "23일 03:36",
+      "v": "안건 3건을 모두 가결하고 폐회했다. 참석 학생들은 정문까지 행진했다",
+      "src": "대학신문",
+      "url": "https://www.snunews.com/news/articleView.html?idxno=35944"
      }
     ],
     "countAt": "03:00",
@@ -1094,7 +1281,7 @@
       "s": "가결"
      }
     ],
-    "closed": "03:37"
+    "closed": "03:36"
    },
    "ch": [
     {
@@ -1113,13 +1300,17 @@
     "abstain": 50,
     "invalid": 19
    },
-   "id": "snu"
+   "id": "snu",
+   "press": {
+    "name": "대학신문",
+    "url": "https://www.snunews.com/"
+   }
   },
   {
    "name": "이화여대",
    "state": "규탄 결의 가결",
    "when": "12월 23일 04:30",
-   "note": "탄핵소추에 대한 입장을 논의한 뒤 규탄 결의 문안을 만들어 표결했다. 여대 가운데 처음이다. 소집 약 9시간 30분 만이다.",
+   "note": "재학생 209명의 연서명으로 소집을 요구했다. 상정할지부터 묻고 토론한 뒤 규탄 문안을 표결했다. 여대 가운데 처음이다.",
    "src": "뉴스1",
    "url": "https://v.daum.net/v/20261223044201110",
    "sido": "서울",
@@ -1392,14 +1583,21 @@
      {
       "t": "23일 05:25",
       "v": "후속 대응 위임안도 가결했다. 찬성 1,426, 반대 28, 기권 74명이다",
-      "src": "전국 대학 학생총회 현황",
-      "url": "https://krassemble.org/ewha"
+      "src": "이대학보",
+      "url": "https://inews.ewha.ac.kr/news/articleView.html?idxno=76058"
      },
      {
-      "t": "23일 05:27",
-      "v": "두 안건의 가결을 선포하고 폐회했다. 밤새 모두 1,897명이 참여했다",
-      "src": "전국 대학 학생총회 현황",
-      "url": "https://krassemble.org/ewha"
+      "t": "23일 05:28",
+      "v": "두 안건의 가결을 선포하고 폐회했다. 소집 10시간 28분 만이다",
+      "src": "이대학보",
+      "url": "https://inews.ewha.ac.kr/news/articleView.html?idxno=76058"
+     },
+     {
+      "t": "22일 19:00",
+      "v": "335명이 자리했다. 정족수 1,485명의 22.6%다",
+      "src": "이대학보",
+      "url": "https://inews.ewha.ac.kr/news/articleView.html?idxno=76053",
+      "n": 335
      }
     ],
     "countAt": "04:23",
@@ -1414,7 +1612,7 @@
       "s": "가결"
      }
     ],
-    "closed": "05:27"
+    "closed": "05:28"
    },
    "ch": [
     {
@@ -1432,7 +1630,11 @@
     "no": 111,
     "abstain": 117
    },
-   "id": "ewha"
+   "id": "ewha",
+   "press": {
+    "name": "이대학보",
+    "url": "https://inews.ewha.ac.kr/"
+   }
   },
   {
    "name": "경희대 서울",
@@ -1708,14 +1910,14 @@
      {
       "t": "23일 02:03",
       "v": "후속 행동 위임안도 가결했다. 찬성 1,911, 반대 11, 기권 40표다",
-      "src": "전국 대학 학생총회 현황",
-      "url": "https://krassemble.org/khu"
+      "src": "대학주보",
+      "url": "https://media.khu.ac.kr/bbs/board.php?bo_table=univJubo&wr_id=40278"
      },
      {
       "t": "23일 02:05",
       "v": "두 안건을 모두 가결하고 폐회했다",
-      "src": "전국 대학 학생총회 현황",
-      "url": "https://krassemble.org/khu"
+      "src": "대학주보",
+      "url": "https://media.khu.ac.kr/bbs/board.php?bo_table=univJubo&wr_id=40278"
      }
     ],
     "countAt": "01:29",
@@ -1749,7 +1951,11 @@
     "no": 2,
     "abstain": 3
    },
-   "id": "khu"
+   "id": "khu",
+   "press": {
+    "name": "대학주보",
+    "url": "https://media.khu.ac.kr/"
+   }
   },
   {
    "name": "전남대",
@@ -1830,7 +2036,11 @@
      "id": "@CUBroadcasting"
     }
    ],
-   "id": "jnu"
+   "id": "jnu",
+   "press": {
+    "name": "전대신문",
+    "url": "https://press.cnumedia.com/"
+   }
   },
   {
    "name": "아주대",
@@ -1859,7 +2069,11 @@
      "id": "@Ajou_AEBS"
     }
    ],
-   "id": "ajou"
+   "id": "ajou",
+   "press": {
+    "name": "아주대학보",
+    "url": "https://press.ajou.ac.kr/"
+   }
   },
   {
    "name": "포스텍",
@@ -1888,7 +2102,11 @@
      "id": "@pbs1606"
     }
    ],
-   "id": "postech"
+   "id": "postech",
+   "press": {
+    "name": "포항공대신문",
+    "url": "https://times.postech.ac.kr/"
+   }
   },
   {
    "name": "서울시립대",
@@ -2048,7 +2266,11 @@
     "abstain": 30
    },
    "quorum": 333,
-   "id": "uos"
+   "id": "uos",
+   "press": {
+    "name": "서울시립대신문",
+    "url": "https://press.uos.ac.kr/"
+   }
   },
   {
    "name": "한양대",
@@ -2116,7 +2338,11 @@
     }
    ],
    "id": "hanyang",
-   "quorum": 1575
+   "quorum": 1575,
+   "press": {
+    "name": "한대신문",
+    "url": "https://www.hynews.ac.kr/"
+   }
   },
   {
    "name": "성균관대",
@@ -2174,7 +2400,11 @@
      "id": "@skku_subs1955"
     }
    ],
-   "id": "skku"
+   "id": "skku",
+   "press": {
+    "name": "성대신문",
+    "url": "https://www.skkuw.com/"
+   }
   },
   {
    "name": "서울과기대",
@@ -2276,7 +2506,11 @@
      "id": "@konkuk_ABS"
     }
    ],
-   "id": "konkuk"
+   "id": "konkuk",
+   "press": {
+    "name": "건대신문",
+    "url": "https://popkon.konkuk.ac.kr/"
+   }
   },
   {
    "name": "전북대",
@@ -2299,7 +2533,11 @@
     "url": "https://v.daum.net/v/20261222113231804",
     "watch": []
    },
-   "id": "jbnu"
+   "id": "jbnu",
+   "press": {
+    "name": "전북대신문",
+    "url": "https://www.jbpresscenter.com/"
+   }
   },
   {
    "name": "경북대",
@@ -2334,7 +2572,11 @@
    "url": "https://n.news.naver.com/mnews/article/003/0014398833",
    "sido": "서울",
    "quorum": 1000,
-   "id": "hongik"
+   "id": "hongik",
+   "press": {
+    "name": "홍대신문",
+    "url": "https://hiupress.hongik.ac.kr/"
+   }
   },
   {
    "name": "강원대 춘천",
@@ -2416,7 +2658,11 @@
     "url": "https://www.newsis.com/view/NISX20261222_0003919861",
     "watch": []
    },
-   "id": "ssu"
+   "id": "ssu",
+   "press": {
+    "name": "숭대시보",
+    "url": "https://www.ssunews.net/"
+   }
   },
   {
    "name": "인하대",
@@ -2642,7 +2888,11 @@
    "src": "연합뉴스",
    "url": "https://n.news.naver.com/mnews/article/001/0016515265",
    "sido": "대전",
-   "id": "cnu"
+   "id": "cnu",
+   "press": {
+    "name": "충대신문",
+    "url": "https://press.cnu.ac.kr/"
+   }
   },
   {
    "name": "한림대",
@@ -2779,7 +3029,11 @@
    "src": "뉴시스",
    "url": "https://n.news.naver.com/mnews/article/003/0014401034",
    "sido": "경기",
-   "id": "khu-global"
+   "id": "khu-global",
+   "press": {
+    "name": "대학주보",
+    "url": "https://media.khu.ac.kr/"
+   }
   },
   {
    "name": "세종대",
@@ -2841,7 +3095,11 @@
     ],
     "watch": []
    },
-   "id": "jejunu"
+   "id": "jejunu",
+   "press": {
+    "name": "제주대미디어",
+    "url": "https://news.jejunu.ac.kr/"
+   }
   },
   {
    "name": "건국대 글로컬",
@@ -3106,7 +3364,6 @@
   "서울시립대 표결 수: 총학생회 발표를 전한 연합뉴스는 1,964명 중 찬성 97.1%다. 앞선 속보는 96.9~97%로 적었다.",
   "서울시립대 총회 개의 시각: 연합뉴스와 뉴스1은 11:39쯤, 비공식 현황 사이트는 11:41로 적었다. 기사 시각을 썼다.",
   "이화여대 정회 이유와 시각: 연합뉴스는 02:05쯤 인원이 1,454명으로 줄어 정회했다고 했고, 뉴스1은 01:55쯤 표결 문안을 정리하려고 정회한 뒤 인원이 정족수 아래로 떨어졌다고 했다.",
-  "서울대·경희대·단국대·이화여대 후속 행동 위임안의 표결 수는 비공식 현황 사이트에서 옮겼다. 기사로는 아직 확인하지 못했다.",
   "경희대 총회 개의 시각: 서울경제는 00:15쯤, 뉴스1은 00:19쯤으로 전했다. 총학생회가 밝힌 개의 인원 2,018명이 00:19 기준이어서 00:19로 적었다.",
   "이화여대·단국대 참석 인원: 학생이 만든 비공식 사이트 ‘전국 대학 학생총회 현황’(krassemble.org)이 중계를 보고 적은 숫자다. 이화여대는 나간 사람을 뺀 수를 쓴다.",
   "서강대가 정족수를 채운 시각: 뉴스1과 파이낸셜뉴스는 21:22쯤, 한겨레는 21:36쯤으로 전했다.",
@@ -3118,9 +3375,11 @@
   "대학생 94.8 % 탄핵 반대 수치: 총학생회 공동행동이 17~19일 벌인 자체 조사(13,803명 응답)다. 표본 추출 방식은 확인하지 못했다. 전체 대학생 여론으로 인용하지 않는 편이 안전하다.",
   "찬성 시국선언의 동일 인물 중복 참가: 온라인 사진 비교에서 나온 의혹이며 당사자 확인은 보지 못했다.",
   "에브리타임, 에펨코리아, 더쿠는 직접 열리지 않는다. 디시인사이드와 클리앙은 직접 봤고, 에펨코리아 항목은 챗GPT 브리핑 내용을 옮긴 것이라 원문 미확인으로 표시했다.",
-  "부산대 참석 인원: 나무위키 문서에는 최대 4,500여 명으로 적혀 있지만 연합뉴스가 전한 출석 확인 인원은 3,861명이다. 페이지는 기사 수치를 쓴다.",
+  "부산대 참석 인원: 개회 때 3,861명이었고 23:52에 3,928명으로 가장 많았다(채널PNU). 나무위키 문서에는 최대 4,500여 명으로 적혀 있다.",
   "아주대 총회 시각: 뉴스1은 23일 16시, 나무위키는 17시 30분으로 적었다. 기사 시각을 썼다.",
-  "건국대·한양대·홍익대 정족수와 한성대·가톨릭대 일정은 비공식 현황 사이트가 총학생회 공고를 옮긴 것이다. 기사로는 확인하지 못했다."
+  "건국대·한양대·홍익대 정족수와 한성대·가톨릭대 일정은 비공식 현황 사이트가 총학생회 공고를 옮긴 것이다. 기사로는 확인하지 못했다.",
+  "단국대 후속 행동 위임안: 현황 사이트를 옮겨 찬성 2,829표로 적었으나, 단대신문은 참석 2,829명 중 찬성 2,813표라고 했다. 단대신문을 따라 고쳤다.",
+  "부산대 후속 대응 위임안: 부산일보와 세계일보는 찬성 3,368표, 채널PNU는 3,369표로 적었다. 페이지는 3,368표를 쓴다."
  ],
  "rounds": [
   {
@@ -4932,7 +5191,7 @@
    ]
   },
   {
-   "label": "15~21일 배경",
+   "label": "13~21일 배경",
    "lead": "22일 상황을 읽는 데 필요한 앞선 사실이다.",
    "items": [
     {
@@ -4998,6 +5257,30 @@
      "text": "탄핵 찬성: ‘내란청산과 사법개혁을 요구하는 전국대학생 모임’ 20여 명이 파면을 촉구했다. 19개 대학 학생이 참여한다고 밝혔고, 대학별 시국선언도 예고했다.",
      "src": "오마이뉴스",
      "url": "https://n.news.naver.com/mnews/article/047/0002539565"
+    },
+    {
+     "cat": "대학가",
+     "time": "20일 15:26",
+     "title": "이화여대 공론장에 17명 참석",
+     "text": "이화여대에서 18일 탄핵소추의 정당성과 사법부 독립을 두고 토론하는 공론장이 열렸다. 정당한 견제라는 의견과 소추 사유를 객관적으로 살펴야 한다는 의견이 함께 나왔다.",
+     "src": "이대학보",
+     "url": "https://inews.ewha.ac.kr/news/articleView.html?idxno=76052"
+    },
+    {
+     "cat": "대학가",
+     "time": "18일 10:55",
+     "title": "부산대 학생사회, 엇갈린 목소리",
+     "text": "17일 부산대 정문 앞에서 재학생·동문·교수 30여 명이 파면 촉구 회견을 열었다. 연서명에는 하루 만에 120여 명이 참여했다. 맞은편에서는 탄핵에 반대하는 재학생이 1인 시위를 했다. 총학생회 성명과 회견 모두 학생 의견을 대변하지 못한다는 비판도 나왔다.",
+     "src": "채널PNU",
+     "url": "https://channelpnu.pusan.ac.kr/news/articleView.html?idxno=39936"
+    },
+    {
+     "cat": "대학가",
+     "time": "13일 13:07",
+     "title": "서울대 연석회의, 공동 대응은 부결",
+     "text": "서울대 단과대학생회장연석회의 운영위원회가 탄핵소추에 대한 성명을 14단위 만장일치로 채택했다. 한국대학총학생회 공동포럼의 공동 대응에 참여하는 안건과 별도 시국선언 안건은 모두 부결했다.",
+     "src": "대학신문",
+     "url": "https://www.snunews.com/news/articleView.html?idxno=35913"
     }
    ]
   }
@@ -5195,6 +5478,200 @@
      "v": "24개 대학이 참여를 확정했다고 보도됐다",
      "src": "아시아경제",
      "url": "https://n.news.naver.com/mnews/article/277/0005860043"
+    }
+   ]
+  }
+ ],
+ "asks": [
+  {
+   "to": "국회",
+   "v": "소추 근거와 숙의 과정을 설명할 것",
+   "by": [
+    {
+     "id": "cau-davinci",
+     "how": "결의문",
+     "src": "뉴시스",
+     "url": "https://v.daum.net/v/20261222093308367"
+    },
+    {
+     "id": "snu",
+     "how": "성명",
+     "src": "대학신문",
+     "url": "https://www.snunews.com/news/articleView.html?idxno=35913"
+    },
+    {
+     "id": "konkuk",
+     "how": "성명",
+     "src": "건대신문",
+     "url": "https://popkon.konkuk.ac.kr/news/articleView.html?idxno=23135"
+    }
+   ]
+  },
+  {
+   "to": "국회",
+   "v": "사법부 독립과 권력분립을 존중할 것",
+   "by": [
+    {
+     "id": "pusan",
+     "how": "총회 선언문",
+     "src": "중앙일보",
+     "url": "https://v.daum.net/v/20261222145233573"
+    },
+    {
+     "id": "snu",
+     "how": "성명",
+     "src": "대학신문",
+     "url": "https://www.snunews.com/news/articleView.html?idxno=35913"
+    },
+    {
+     "id": "konkuk",
+     "how": "성명",
+     "src": "건대신문",
+     "url": "https://popkon.konkuk.ac.kr/news/articleView.html?idxno=23135"
+    }
+   ]
+  },
+  {
+   "to": "국회",
+   "v": "충분히 토론하고 권한을 신중히 쓸 것",
+   "by": [
+    {
+     "id": "dankook",
+     "how": "결의문",
+     "src": "한겨레",
+     "url": "https://v.daum.net/v/20261223101609345"
+    },
+    {
+     "id": "snu",
+     "how": "성명",
+     "src": "대학신문",
+     "url": "https://www.snunews.com/news/articleView.html?idxno=35913"
+    }
+   ]
+  },
+  {
+   "to": "국회",
+   "v": "탄핵소추권 남용을 사과할 것",
+   "by": [
+    {
+     "id": "khu",
+     "how": "성명",
+     "src": "대학주보",
+     "url": "https://media.khu.ac.kr/bbs/board.php?bo_table=univJubo&wr_id=40269"
+    },
+    {
+     "id": "khu-global",
+     "how": "성명",
+     "src": "대학주보",
+     "url": "https://media.khu.ac.kr/bbs/board.php?bo_table=univJubo&wr_id=40269"
+    }
+   ]
+  },
+  {
+   "to": "헌재",
+   "v": "공정하고 신속하게 심판할 것",
+   "by": [
+    {
+     "id": "snu",
+     "how": "총회 안건",
+     "src": "대학신문",
+     "url": "https://www.snunews.com/news/articleView.html?idxno=35944"
+    },
+    {
+     "id": "cau-davinci",
+     "how": "결의문",
+     "src": "뉴시스",
+     "url": "https://v.daum.net/v/20261222093308367"
+    },
+    {
+     "id": "khu",
+     "how": "성명",
+     "src": "대학주보",
+     "url": "https://media.khu.ac.kr/bbs/board.php?bo_table=univJubo&wr_id=40269"
+    },
+    {
+     "id": "khu-global",
+     "how": "성명",
+     "src": "대학주보",
+     "url": "https://media.khu.ac.kr/bbs/board.php?bo_table=univJubo&wr_id=40269"
+    }
+   ]
+  },
+  {
+   "to": "헌재",
+   "v": "정치적 압력 없이 독립해 판단할 것",
+   "by": [
+    {
+     "id": "pusan",
+     "how": "총회 선언문",
+     "src": "중앙일보",
+     "url": "https://v.daum.net/v/20261222145233573"
+    },
+    {
+     "id": "cau-davinci",
+     "how": "결의문",
+     "src": "뉴시스",
+     "url": "https://v.daum.net/v/20261222093308367"
+    },
+    {
+     "id": "korea",
+     "how": "성명",
+     "src": "서울경제",
+     "url": "https://v.daum.net/v/20261218080303850"
+    },
+    {
+     "id": "konkuk",
+     "how": "성명",
+     "src": "건대신문",
+     "url": "https://popkon.konkuk.ac.kr/news/articleView.html?idxno=23135"
+    },
+    {
+     "id": "snu",
+     "how": "성명",
+     "src": "대학신문",
+     "url": "https://www.snunews.com/news/articleView.html?idxno=35913"
+    }
+   ]
+  },
+  {
+   "to": "탄핵 찬성",
+   "v": "헌재가 대법원장을 파면할 것",
+   "by": [
+    {
+     "name": "전국 대학생 모임",
+     "how": "회견",
+     "src": "오마이뉴스",
+     "url": "https://n.news.naver.com/mnews/article/047/0002539565"
+    },
+    {
+     "name": "인하대·인천대·경인여대 학생",
+     "how": "시국선언",
+     "src": "뉴스1",
+     "url": "https://n.news.naver.com/mnews/article/421/0009359228"
+    },
+    {
+     "name": "부산대 재학생·동문·교수",
+     "how": "시국선언",
+     "src": "채널PNU",
+     "url": "https://channelpnu.pusan.ac.kr/news/articleView.html?idxno=39936"
+    },
+    {
+     "name": "교수·연구자 500여 명",
+     "how": "성명",
+     "src": "연합뉴스",
+     "url": "https://v.daum.net/v/20261223122838051"
+    }
+   ]
+  },
+  {
+   "to": "탄핵 찬성",
+   "v": "사법개혁을 추진할 것",
+   "by": [
+    {
+     "name": "전국 대학생 모임 서울대지부",
+     "how": "집회",
+     "src": "세계일보",
+     "url": "https://v.daum.net/v/20261222154335633"
     }
    ]
   }

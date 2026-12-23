@@ -37,7 +37,7 @@ def school(s):
     if L.get('start'): h,m=map(int,L['start'].split(':')); M['s']=h*60+m
     for x in lg:
         t,v=minute(x['t'],d0),x['v']; n=x['n'] if 'n' in x else count(v)
-        w=vote(v) if re.search(r'(가결|부결)(했|됐)',v) else None
+        w=vote(v) if re.search(r'(가결|부결)(했|됐|하고)',v) else None
         if n is None and 'n' not in x and w: n=sum(z or 0 for z in w.values())
         if 'q' not in M and re.search(r'정족수.{0,14}(채웠|채워|넘어섰|넘겼)|성립했|총회 성립은',v) and not re.search(r'절반|못|다시|글',v): M['q']=t
         if n is None and M.get('q')==t and 'n' not in x: n=quorum(s)
@@ -52,7 +52,7 @@ def school(s):
         while c<b-5: c+=1440
         M['c']=c
     M.update({k:minute(v,d0) for k,v in (L.get('marks') or {}).items()})
-    R=[(x,vote(x['v'])) for x in lg if re.search(r'(가결|부결)(했|됐)',x['v'])]; R=[(x,w) for x,w in R if w]
+    R=[(x,vote(x['v'])) for x in lg if re.search(r'(가결|부결)(했|됐|하고)',x['v'])]; R=[(x,w) for x,w in R if w]
     for i,g in enumerate(L.get('agenda') or []):
         if g['s'] in ('가결','부결') and 'votes' not in g:
             k=re.split(r'\s',g['t'])[0]; hit=next((w for x,w in R if k in x['v'] and not w.get('u')),None) or (R[i][1] if i<len(R) else None)

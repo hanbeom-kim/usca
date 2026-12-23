@@ -3,6 +3,7 @@
 from datetime import datetime
 import importlib.util as _u,json,os,re,sys
 H=os.path.dirname(os.path.abspath(__file__)); D=json.load(open(H+'/data.json',encoding='utf8')); E=[]
+URL=lambda u:str(u).startswith(('https://','http://dknews.dankook.ac.kr/')) # 단대신문은 https 인증서가 맞지 않아 http만 열린다
 CAT={'대학가','정치권','정부·경찰','법조·헌재','학계','언론','커뮤니티'}
 ST=['규탄 결의 가결','결의 부결·무산','오늘 총회','총회·투표 확정','소집 절차·검토','성명 발표']
 SIDO={'서울':'서울','인천':'경기·인천','경기':'경기·인천','강원':'강원·충청','충북':'강원·충청','충남':'강원·충청','세종':'강원·충청','대전':'강원·충청','대구':'영남','경북':'영남','경남':'영남','부산':'영남','울산':'영남','전북':'호남','전남':'호남','광주':'호남','제주':'제주'}
@@ -25,7 +26,7 @@ for s in D['schools']:
     if not l: continue
     m=s['name']+' live: '
     for x in l.get('log') or []:
-        if not re.fullmatch(r'\d\d일 \d\d:\d\d',str(x.get('t'))) or not 5<=len(x.get('v') or '')<=80 or not x.get('src') or not str(x.get('url')).startswith('https://'): E.append(m+'log는 {t:"22일 18:41", v:5~80자, src, url}: '+str(x)[:60])
+        if not re.fullmatch(r'\d\d일 \d\d:\d\d',str(x.get('t'))) or not 5<=len(x.get('v') or '')<=80 or not x.get('src') or not URL(x.get('url')): E.append(m+'log는 {t:"22일 18:41", v:5~80자, src, url}: '+str(x)[:60])
     if l.get('log'): l['log'].sort(key=lambda x:x['t'],reverse=True); l['asof'],l['src'],l['url']=(l['log'][0][k] for k in ('t','src','url'))
     if not re.fullmatch(r'\d{4}-\d\d-\d\d',l['date']) or not re.fullmatch(r'\d\d:\d\d',l.get('start') or '00:00'): E.append(m+'date·start 형식')
     if l['step'] not in STEP: E.append(m+'step은 '+' / '.join(STEP))
@@ -34,7 +35,7 @@ for s in D['schools']:
     if l.get('count') is not None and l['step'] in STEP[1:5] and not re.fullmatch(r'\d\d:\d\d',str(l.get('countAt'))): E.append(m+'count를 넣으면 몇 시 기준인지 countAt("18:00")도 넣는다')
     for z in [l.get('countBy') or '']+[x['v'] for x in l.get('log') or []]:
         if '중계 화면' in z and '캡처' not in z: E.append(m+'우리는 중계 영상을 보지 못한다. krassemble 숫자는 "현황 사이트", 사용자가 준 사진은 "중계 화면 캡처"로 쓴다: '+z[:40])
-    if not l.get('asof') or not l.get('src') or not str(l.get('url')).startswith('https://'): E.append(m+'asof·src·url 필요')
+    if not l.get('asof') or not l.get('src') or not URL(l.get('url')): E.append(m+'asof·src·url 필요')
     if l['step'] in STEP[1:5] and not l.get('log'): E.append(m+'진행 중이면 log(현장 기록)가 한 줄은 있어야 한다')
     for w in l.get('watch') or []:
         if not w.get('name') or not str(w.get('url')).startswith('https://'): E.append(m+'watch는 name과 https url')
@@ -56,6 +57,14 @@ for s in D['schools']:
         elif l['date']<day: s['state']='오늘 총회'
         else: s['state']='오늘 총회' if l['date']==day else '총회·투표 확정'
 if len({s['name'] for s in D['schools']})!=len(D['schools']): E.append('대학 중복')
+for s in D['schools']:
+    if s.get('press') and (not s['press'].get('name') or not URL(s['press'].get('url'))): E.append('press는 학보사 {name,url}: '+s['name'])
+IDS={s.get('id') for s in D['schools']}
+for x in D.get('asks') or []:
+    m='asks "%s": '%x.get('v')
+    if x.get('to') not in ('국회','헌재','정부','대학','탄핵 찬성') or not 6<=len(x.get('v') or '')<=24 or not x.get('by'): E.append(m+'to는 국회·헌재·정부·대학·탄핵 찬성, v는 6~24자, by는 한 곳 이상')
+    for b in x.get('by') or []:
+        if (b.get('id') not in IDS if 'id' in b else not b.get('name')) or not b.get('how') or not b.get('src') or not URL(b.get('url')): E.append(m+'by는 {id(학교) 또는 name, how(결의문·총회 안건·총회 선언문·성명·시국선언·집회·회견), src, url}: '+str(b)[:60])
 for x in D.get('events') or []:
     m=x.get('name','?')+' events: '
     if not re.fullmatch(r'\d{4}-\d\d-\d\d',str(x.get('date'))) or any(not re.fullmatch(r'\d\d:\d\d',str(x.get(k))) for k in ('start','end')): E.append(m+'date·start·end 형식')
@@ -63,13 +72,13 @@ for x in D.get('events') or []:
     if x.get('at') is not None and (type(x['at']) is not int or not 0<=x['at']<=len(x['steps'])): E.append(m+'at은 0~단계 수')
     if x.get('count') and not x.get('countBy'): E.append(m+'count에는 누구 집계인지(countBy)가 필요하다')
     for q in x.get('log') or []:
-        if not re.fullmatch(r'\d\d일 \d\d:\d\d',str(q.get('t'))) or not 5<=len(q.get('v') or '')<=80 or not q.get('src') or not str(q.get('url')).startswith('https://'): E.append(m+'log는 {t:"23일 18:41", v:5~80자, src, url}: '+str(q)[:60])
+        if not re.fullmatch(r'\d\d일 \d\d:\d\d',str(q.get('t'))) or not 5<=len(q.get('v') or '')<=80 or not q.get('src') or not URL(q.get('url')): E.append(m+'log는 {t:"23일 18:41", v:5~80자, src, url}: '+str(q)[:60])
     if x.get('log'): x['log'].sort(key=lambda q:q['t'],reverse=True); x['asof'],x['src'],x['url']=(x['log'][0][k] for k in ('t','src','url'))
     if not x.get('asof') or not x.get('note') or not x.get('place') or not str(x.get('url')).startswith('https://'): E.append(m+'place·note·asof·url 필요')
 for r in D['rounds']:
     for i in r['items']:
         if i['cat'] not in CAT: E.append('cat: '+i['cat'])
-        if not i.get('url','').startswith('https://') or not i.get('src'): E.append('출처 없음: '+i['text'][:30])
+        if not URL(i.get('url')) or not i.get('src'): E.append('출처 없음: '+i['text'][:30])
         if not 4<=len(i.get('title',''))<=30: E.append('title 4~30자: '+i['text'][:30])
         if '\n' in i['text']: E.append('줄바꿈: '+i['text'][:30])
         if len(i['text'])>220: E.append('220자 초과: '+i['text'][:30])
