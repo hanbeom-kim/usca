@@ -62,6 +62,7 @@ section+section,section+.two{margin-top:52px}
 .t .ct{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 6px;margin-top:10px;font-size:15px;color:var(--h2);line-height:1.25}.t .ct b{font-size:40px;line-height:1.05;font-weight:800;letter-spacing:-.05em;color:#fff}
 .t svg{display:block;width:100%;height:58px;margin-top:8px}.t .br{height:8px;border-radius:4px;background:#ffffff26;margin:14px 0 6px;overflow:hidden}.t .br i{display:block;height:100%;border-radius:4px;background:var(--sky)}
 .t .ms{font-size:15px;line-height:1.5;color:#fff;margin-top:8px}
+.t .by{font-size:13.5px;line-height:1.4;color:var(--h2)}#lv.m .by{font-size:13px}.t .ct b i{font-style:normal;font-weight:600;font-size:.72em;vertical-align:.14em;margin-left:1px}
 .t .lx{font-size:14.5px;line-height:1.5;color:var(--h2);margin-top:6px}#lv.m .lx{display:none}
 .t .ft{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:10px;font-size:13.5px;line-height:1.35;color:var(--h2)}
 .yt{position:relative;z-index:1;flex:none;display:inline-flex;align-items:center;gap:7px;min-height:38px;padding:0 14px;border-radius:12px;background:#fff;color:#0b2545;font-size:14.5px;font-weight:700;white-space:nowrap}.yt::before{content:"";border:solid transparent;border-width:5px 0 5px 8px;border-left-color:currentColor}.yt.q{background:#ffffff24;color:#fff}
@@ -217,7 +218,7 @@ const ph=s=>{if(/부결|무산/.test(s.state))return 'fail';const l=s.live;if(l&
  if(s.votes)return 'pass';if(s.state==='성명 발표')return 'stmt';if(s.state==='소집 절차·검토')return 'prep';return dayOf(s)===DAY?'today':'set'};
 const rate=s=>(s.votes.yes/s.votes.total*100).toFixed(1)+'%',done=x=>/^(가결|부결|철회|폐기)$/.test(x.s),cur=l=>(l.agenda||[]).find(x=>!done(x)&&x.s!=='대기');
 const today=v=>String(v||'').replace(new RegExp('^'+dom(DAY)+'일 '),'').replace(new RegExp('^'+dom(iso(wall(DAY)-864e5))+'일 '),'어제 '),stage=s=>{const l=s.live,p=SP[l.step];if(!p)return '소식 확인 중';if(p<3)return l.step;const c=cur(l);return c?`${c.t} ${c.s}`:p===5?'폐회 전':l.step};
-const srcOf=l=>[l.countAt,l.countBy].filter(Boolean).join(' ');
+const OVER=l=>/이상/.test(l.countBy||''),BY=l=>(l.countBy||'').replace(/[,\s]*이상\s*$/,'').replace(/사이트$/,'사이트 집계'); /* countBy가 "현황 사이트, 이상"이면 300+로 보인다 */
 /* 중계: 학교 채널, 언론사, 아직 켜지지 않은 학교 채널 순서 */
 const cast=s=>{const w=(s.live||{}).watch||[];return [...w.filter(x=>x.official),...w.filter(x=>!x.official),...(s.ch||[]).map(c=>({name:c.name+' 채널',url:'https://www.youtube.com/'+encodeURI(c.id)+'/streams',off:1})).slice(0,w.some(x=>x.official)?0:3)]};
 
@@ -248,11 +249,11 @@ const live=()=>S.filter(s=>ph(s)==='live').sort((x,y)=>(SP[y.live.step]>2)-(SP[x
 const EV=D.events||[],evOn=x=>!x.done&&T>=wall(x.date,x.start)&&T<wall(x.date,x.end)+36e5,evAt=x=>x.at??x.steps.filter(([t])=>wall(x.date,t)<=T).length;
 const yt=(w,who)=>w?`<a class="yt${w.official?'':' q'}" href="${e(w.url)}" target="_blank" rel="noopener" aria-label="${e(who)} 중계, ${e(w.name)}">${w.off?'채널':e(w.name.replace(/^방송국 /,''))}</a>`:'';
 const tile=s=>{const l=s.live,p=SP[l.step],Q=quo(s),w=cast(s)[0],mn=(T-t0(s))/6e4,el=mn<60?dur(mn):(mn/60|0)+'시간',open=p>=3;
- const num=l.count!=null?`<p class="ct"><b>${n(l.count)}</b><span>${Q&&!open?`/ ${n(Q)}명`:'명 참석'}</span></p>`:'';
+ const num=l.count!=null?`<p class="ct"><b>${n(l.count)}${OVER(l)?'<i aria-label="명 이상">+</i>':''}</b><span>${Q&&!open?`/ ${n(Q)}명`:'명 참석'}</span></p>`:'';
  const body=open?`${(l.agenda||[]).length?`<ol class="sa">${l.agenda.map(x=>`<li class="${done(x)?'d':x.s==='대기'?'':'c'}"><div>${e(x.t)} <b class="nw">${e(x.s)}${s.votes&&x.s==='가결'&&/규탄/.test(x.t)?' '+rate(s):''}</b></div></li>`).join('')}</ol>`:''}${num}`
-  :`${num||`<p class="ct"><span>${Q?`정족수 ${n(Q)}명`:e(s.qrule||'정족수 확인 중')}</span></p>`}${spark(s)||(l.count!=null&&Q?`<div class="br"><i style="width:${Math.min(100,l.count/Q*100)}%"></i></div>`:'')}<p class="ms">${l.count!=null&&Q?(l.count>=Q?'정족수를 채웠습니다':`정족수까지 ${n(Q-l.count)}명`):p?'참석 인원 확인 중':`${e(l.start)}에 소집`}</p>`;
+  :`${num||`<p class="ct"><span>${Q?`정족수 ${n(Q)}명`:e(s.qrule||'정족수 확인 중')}</span></p>`}${spark(s)||(l.count!=null&&Q?`<div class="br"><i style="width:${Math.min(100,l.count/Q*100)}%"></i></div>`:'')}<p class="ms">${l.count!=null&&Q?(l.count>=Q?'정족수를 채웠습니다':OVER(l)?`최대 ${n(Q-l.count)}명 부족`:`정족수까지 ${n(Q-l.count)}명`):p?'참석 인원 확인 중':`${e(l.start)}에 소집`}</p>${l.count!=null&&BY(l)?`<p class="by">${e(BY(l))}</p>`:''}`;
  const g=(l.log||[])[0];
- return `<article class="t"><h3><a href="#${s.id}">${e(s.name)}</a><i class="on"></i></h3><p class="sg">${open?'개회':e(stage(s))}, ${el}째</p>${body}${g&&p?`<p class="lx">${e(g.v)}</p>`:''}<div class="ft"><span>${p?e(l.countAt&&!open?srcOf(l):today(l.asof)):''}${p&&!(l.countAt&&!open)?'<span class="gj"> 기준</span>':''}</span>${yt(w,s.name)}</div></article>`};
+ return `<article class="t"><h3><a href="#${s.id}">${e(s.name)}</a><i class="on"></i></h3><p class="sg">${open?'개회':e(stage(s))}, ${el}째</p>${body}${g&&p?`<p class="lx">${e(g.v)}</p>`:''}<div class="ft"><span>${p?e(l.countAt&&!open?l.countAt:today(l.asof))+'<span class="gj"> 기준</span>':''}</span>${yt(w,s.name)}</div></article>`};
 const rally=x=>{const k=evAt(x),w=(x.watch||[])[0],g=(x.log||[])[0];return `<article class="t ra"><h3>${e(x.name)}<i class="on"></i></h3><p class="sg">${e(x.place)}</p><ol class="rs">${x.steps.map(([t,v],i)=>`<li class="${i<k-1?'d':i===k-1?'c':''}"><b>${e(t)}</b>${e(v)}</li>`).join('')}</ol><p class="ms">${e(g?g.v:x.note)}</p><div class="ft"><span>${x.count?`${n(x.count)}명, ${e(x.countBy)}`:x.at==null?'단계는 예정표 기준':e(x.asof)+' 기준'}</span>${yt(w,x.name)}</div></article>`};
 /* 일정 한 줄씩: 총회 + 행사 + 그 밖의 일정 */
 const AG=()=>{const o=[];S.forEach(s=>{const d=dayOf(s),p=ph(s);if(!d||p==='fail'&&!s.live||p==='stmt')return;const st=s.live?.start||(s.when||'').match(/\d\d:\d\d/)?.[0]||null;o.push({d,t:st,s,p})});
@@ -374,7 +375,7 @@ const bar=v=>{const z=[['찬성',v.y,2],['반대',v.n,1],['기권',v.a,4],['무�
 let shown=null,obs=null;
 const paint=s=>{const p=ph(s),l=s.live||{},Q=quo(s),v=s.votes,M=l.mk||{},w=cast(s),N=relN(s),C=relC(s),lg=[...(l.log||[])],pin=store.get('usca-pin')===s.id,d=dayOf(s);
  const st=[['s','소집'],['q','정족수 충족'],['o','개회'],['p','규탄 결의안 가결'],['c','폐회']].filter(([k])=>M[k]!=null);
- const kp=v?[['표결 참여',n(v.total),'명'],['규탄 결의 찬성',(v.yes/v.total*100).toFixed(1),'%'],Q?['정족수',n(Q),'명']:null]:[l.count!=null?['참석',n(l.count),'명']:null,Q?['정족수',n(Q),'명']:s.qrule?['정족수',e(s.qrule),'']:null,l.count!=null&&Q?(l.count>=Q?['정족수보다',n(l.count-Q),'명 많음']:['남은 인원',n(Q-l.count),'명']):l.start&&p!=='live'?['시작',e(l.start),'']:null];
+ const kp=v?[['표결 참여',n(v.total),'명'],['규탄 결의 찬성',(v.yes/v.total*100).toFixed(1),'%'],Q?['정족수',n(Q),'명']:null]:[l.count!=null?['참석',n(l.count),OVER(l)?'명 이상':'명']:null,Q?['정족수',n(Q),'명']:s.qrule?['정족수',e(s.qrule),'']:null,l.count!=null&&Q?(l.count>=Q?['정족수보다',n(l.count-Q),'명 많음']:['남은 인원',n(Q-l.count),'명']):l.start&&p!=='live'?['시작',e(l.start),'']:null];
  const ag=l.agenda||[],AK=AS.flatMap(a=>a.by.filter(b=>b.id===s.id).map(b=>[a,b])),head=p==='live'?`<i class="on"></i>${e(stage(s))}`:p==='pass'?`${e(s.when)} 가결`:e(PH[p][1]);
  dg.innerHTML=`<div class="dh"><button type="button" class="bk" data-x>닫기</button><span><button type="button" data-pin="${s.id}" aria-pressed="${pin}">${pin?'내 학교':'내 학교로 고정'}</button><button type="button" data-cp="#${s.id}">링크 복사</button></span></div>
  <div class="dt"><p class="sg">${head}</p><h2>${e(s.name)}</h2><p class="pl">${e([d?`${mon(d)}월 ${dom(d)}일(${wd(d)})${l.start?' '+l.start:''}`:s.when,place(s)].filter(Boolean).join(', '))}</p></div>
