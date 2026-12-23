@@ -4,10 +4,10 @@ const {chromium}=require('playwright');const fs=require('fs');
 const ALL='now;days;day-22;day-28;schools;schools@#gb [data-g=a];schools@#cb [data-v=a];schools@#cb [data-v=b];schools@#cb [data-v=c];schools@#cb [data-v=d];news;news@#th [data-t=gov];issues;issues@#ib [data-s=a];issues@#ib [data-s=c];issues@#ib [data-s=k]';
 (async()=>{const [,,html,out,at='now',W='375',scheme='light',tabs=ALL]=process.argv;fs.mkdirSync(out,{recursive:true});
 const b=await chromium.launch(),w=+W,c=await b.newContext({viewport:{width:w,height:w<700?812:900},deviceScaleFactor:1,colorScheme:scheme,isMobile:w<700,hasTouch:w<700,timezoneId:'Asia/Seoul',locale:'ko-KR'});
+if(at!=='now')await c.clock.setFixedTime(new Date(at+'+09:00')); // 시계는 쪽마다가 아니라 한 번만 맞춘다. 네 쪽이 함께 맞추면 가끔 깨진다
 const err=[],todo=tabs.split(';').map((t,i)=>[i,t]),out2=[];
 /* 네 쪽을 나란히 연다. 하나씩 열면 다 보는 데 네 배 걸린다 */
 await Promise.all([1,2,3,4].map(async()=>{const p=await c.newPage();p.on('pageerror',e=>err.push(e.message));p.on('console',m=>m.type()==='error'&&!/ERR_|Failed to load/.test(m.text())&&err.push(m.text()));
-if(at!=='now')await p.clock.setFixedTime(new Date(at+'+09:00'));
 while(todo.length){const [no,t]=todo.shift(),[h,sel]=t.split('@'),name=h+(sel?'_'+(sel.match(/data-(\w+=\w+)/)||[0,'x'])[1].replace('=',''):'');
 await p.goto('about:blank');await p.goto('file://'+html+'#'+h);await p.waitForTimeout(500);
 if(sel){if(sel.startsWith('#cb')&&w<1000)await p.click('#sb [data-s=c]');await p.click(sel);await p.waitForTimeout(700);await p.evaluate(()=>scrollTo(0,0));await p.waitForTimeout(200)}

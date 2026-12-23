@@ -66,11 +66,17 @@ def school(s):
     # 폐회했다가 다시 연 총회: 그 사이는 사람이 모여 있던 때가 아니다. 띠를 비우고 합계에서도 뺀다. 잘못 읽히면 live.gaps:[["23일 22:30","24일 03:49"]]로 적는다
     if L.get('gaps'): G=[[minute(a,d0),minute(b,d0)] for a,b in L['gaps']]
     else:
-        G=[];c0=None
+        G=[];c0=z0=None
         for x in lg:
             t,v=minute(x['t'],d0),x['v']
             if re.search(r'폐회(했|를 선언|를 선포)',v) and '앞선' not in v: c0=t if c0 is None else c0
-            elif c0 is not None and re.search(r'총회를 (다시 열었|재개했)',v): G.append([c0,t]); c0=None
+            elif re.search(r'(총회|회의)를 (다시 열었|재개했)',v):
+                if c0 is not None: G.append([c0,t])
+                elif z0 is not None and t-z0>120: G.append([z0,t])  # 두 시간 넘는 정회도 비운다
+                c0=z0=None
+            elif re.search(r'정회했',v): z0=t if z0 is None else z0
+            elif '정회를 마쳤' in v: z0=None
+        if L.get('resume') and z0 is not None: L['pz']=z0  # 지금 정회 중이면 띠를 정회한 시각에서 멈춘다
     if G: L['gp']=G
 
 # ── 소식의 갈래와 시각 ──────────────────────────────────────────

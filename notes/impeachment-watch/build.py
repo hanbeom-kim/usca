@@ -48,12 +48,18 @@ for s in D['schools']:
     fin=lambda v:v if v in ('가결','부결') else None
     if res and fin(res[0]['s'])!=fin(l['step']): E.append(m+'agenda의 규탄 결의안과 step이 다르다')
     if l.get('closed') and any(x['s'] in AG[:7] for x in ag): E.append(m+'끝나지 않은 안건이 있는데 closed가 있다')
+    rs=None
+    if l.get('resume') is not None:  # 정회하고 다시 열기로 한 시각. 그때까지는 새 기록이 없어도 된다
+        if not re.fullmatch(r'\d\d일 \d\d:\d\d',str(l['resume'])): E.append(m+'resume은 다시 열 예정 시각 "24일 17:00"')
+        elif l.get('closed'): E.append(m+'closed가 있으면 resume을 지운다')
+        else: rs=datetime.strptime(D['updated'][:8]+l['resume'][:2]+' '+l['resume'][-5:],'%Y-%m-%d %H:%M')
     if l['step'] in ('가결','부결') and not l.get('closed') and l.get('log'):
         t0=datetime.strptime(D['updated'][:8]+l['log'][0]['t'][:2]+' '+l['log'][0]['t'][-5:],'%Y-%m-%d %H:%M')
+        if rs: t0=max(t0,rs)
         if (datetime.strptime(D['updated'],'%Y-%m-%d %H:%M')-t0).total_seconds()>5400: E.append(m+'결과가 나온 뒤 90분 넘게 새 기록이 없다. 폐회했는지 확인해 closed를 넣는다. 안건이 다 끝났는데 시각을 모르면 "시각 미확인"')
     if l['step'] in ('부결','무산') and s['state']!='결의 부결·무산': E.append(m+'state를 결의 부결·무산으로')
     if l['step'] in STEP[:5]:
-        late=l['date']<day and not (l['step'] in STEP[1:5] and (datetime.strptime(D['updated'],'%Y-%m-%d %H:%M')-datetime.strptime(l['date']+' '+(l.get('start') or '18:00'),'%Y-%m-%d %H:%M')).total_seconds()<18*3600)
+        late=l['date']<day and not (rs and rs>datetime.strptime(D['updated'],'%Y-%m-%d %H:%M')) and not (l['step'] in STEP[1:5] and (datetime.strptime(D['updated'],'%Y-%m-%d %H:%M')-datetime.strptime(l['date']+' '+(l.get('start') or '18:00'),'%Y-%m-%d %H:%M')).total_seconds()<18*3600)
         if late: E.append(m+'날짜가 지났다. 결과나 새 날짜를 넣는다')
         elif l['date']<day: s['state']='오늘 총회'
         else: s['state']='오늘 총회' if l['date']==day else '총회·투표 확정'
