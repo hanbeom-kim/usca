@@ -18,13 +18,13 @@ KEY = [
  ("개회 인원은 1/10이 가장 많습니다.", "8 곳이 1/10입니다. 서강대 1/9, 부산대 1/6, 고려대 2,000 명, 전북대 1,000 명입니다. 누구를 회원으로 세는지는 학교마다 다릅니다."),
  ("공고는 3 일 전부터 20 일 전까지 다양합니다.", "11 곳은 긴급할 때 기한을 줄이거나 예외를 둡니다."),
  ("당일에 새 안건을 받을 수 있는지는 꼭 확인해야 합니다.", "고려대·서울대·연세대는 막고, 서강대·중앙대·한양대는 의결을 거쳐 받습니다. 전북대와 한국외대는 조항이 서로 엇갈립니다."),
- ("회의진행 규정이 있어도 총회에 쓰는지는 따로 봐야 합니다.", "9 곳의 규정을 찾았고 6 곳이 총회에도 씁니다. 건국대·서강대·성균관대의 규정은 전체학생대표자회의용입니다."),
+ ("회의진행 규정이 있어도 총회에 쓰는지는 따로 봐야 합니다.", "원문을 찾은 9 곳 가운데 6 곳이 총회에도 씁니다. 전북대도 총회에 세칙을 쓰지만 원문을 구하지 못했습니다."),
  ("인원이 모자랄 때의 처리도 크게 다릅니다.", "전체학생대표자회의로 넘기거나, 다시 소집하거나, 안건을 폐기합니다. 조항이 없는 곳도 있습니다."),
 ]
 NOTE = [
  "각 대학 총학생회칙과 회의진행 규정의 원문을 읽고 정리했습니다. 학교마다 적은 날짜가 기준 판입니다. 그 뒤 개정됐다면 해당 학교의 최신 규정이 우선합니다.",
  "소집·정족수·안건 처리·회의 진행 조항의 원문은 함께 보내는 「학생총회 조문 원문」 파일에 실었습니다.",
- "부산대와 이화여대는 회의진행 규정을 찾지 못했고, 전북대는 회칙에 이름이 나오는 시행세칙의 원문을 구하지 못했습니다. 규정이 없다고 단정할 수는 없으니 해당 학교에 확인이 필요합니다.",
+ "부산대는 회의진행 규정을 찾지 못했고, 이화여대와 전북대는 회칙에 이름이 나오는 규정의 원문을 구하지 못했습니다. 규정이 없다고 단정할 수는 없으니 해당 학교에 확인이 필요합니다.",
  "성균관대의 운영세칙에는 개정일이 적혀 있지 않습니다. 지금 쓰는 판인지 확인이 필요합니다.",
  "‘조항이 엇갈림’은 같은 학교 규정 안에 서로 다른 조항이 있다는 뜻입니다. 어느 쪽을 따를지는 그 학교 의결기구가 정합니다.",
  "‘적용 인원’은 이번 12 월 총회에서 쓰인 개회 인원으로, 언론 보도와 현황 사이트에서 확인했습니다. 학적이나 정회원 등록에 따라 달라질 수 있습니다.",
@@ -55,7 +55,7 @@ th{font-weight:700;text-align:left;color:#4a5a6c;border-bottom:1.2pt solid #0b25
 td{border-bottom:.5pt solid #d3dbe4;padding:1.55mm 1.2mm 1.55mm 0;vertical-align:top}
 td:first-child{font-weight:700;color:#0b2545;white-space:nowrap}
 td.n{font-variant-numeric:tabular-nums}tr{break-inside:avoid}
-table.t2{font-size:8.2pt;line-height:1.36}table.t2 td{padding:1.15mm 1.4mm 1.15mm 0}#t2 td{padding-top:.95mm;padding-bottom:.95mm}#m1 td{padding-top:.8mm;padding-bottom:.8mm}#m1 dl div{padding:1mm 0;font-size:8.8pt}#m1 .sub3{margin:3.5mm 0 1.5mm}#c2 li{font-size:10pt;line-height:1.52}
+table.t2{font-size:8.2pt;line-height:1.36}table.t2 td{padding:1.15mm 1.4mm 1.15mm 0}#t2 td{padding-top:.95mm;padding-bottom:.95mm}#m1 td{padding-top:.55mm;padding-bottom:.55mm;line-height:1.38}#m1 dl div{padding:1mm 0;font-size:8.8pt}#m1 .sub3{margin:2.5mm 0 1mm}#m1 .s{margin-top:1.2mm}#m1 td:first-child{white-space:nowrap}#c2 li{font-size:10pt;line-height:1.52}
 ol{list-style:none;counter-reset:c}ol li{counter-increment:c;margin-top:3mm;break-inside:avoid;padding-left:7mm;position:relative}
 ol li::before{content:counter(c);position:absolute;left:0;font-weight:800;color:#1f6fb8}
 ol b{color:#0b2545;display:block}
@@ -73,6 +73,7 @@ dt{font-weight:700;color:#0b2545}dd span{color:#1f6fb8;font-size:8.2pt;white-spa
 .sub3{font-size:12pt;font-weight:800;color:#0b2545;margin:5mm 0 2mm}
 #c2 li{margin-top:2.1mm}#m3 th:nth-child(2),#m3 td:nth-child(2){width:28mm}
 .org2 h4{font-size:10pt;font-weight:700;color:#1f6fb8;margin:4mm 0 0;break-after:avoid}
+.tight dl div{padding:.95mm 0;font-size:8.7pt;line-height:1.42}
 ul{list-style:none}ul li{margin-top:2.4mm;padding-left:3.6mm;position:relative}ul li::before{content:"";position:absolute;left:0;top:2.6mm;width:1.4mm;height:1.4mm;background:#1f6fb8;border-radius:50%%}
 """ % f
 def table(head, rows, num=None, cls=""):
@@ -100,7 +101,7 @@ def page(pg):
     h.append("<section class=new>")
     for s in S:
         h.append(f"<div class=school id={s['k']}><h3>{e(s['n'])}</h3><p class=meta>{e(s['b'])}<br>{e(s['cur'])}</p>{dl(s['r'])}</div>")
-        if s["k"] in M: h.append(f"<div class=school><h3>{e(s['n'])} 회의 진행</h3><p class=meta>{e(M[s['k']]['b'])}</p>{dl(M[s['k']]['r'])}</div>")
+        if s["k"] in M: h.append(f"<div class='school{' tight' if len(M[s['k']]['r']) > 10 else ''}'><h3>{e(s['n'])} 회의 진행</h3><p class=meta>{e(M[s['k']]['b'])}</p>{dl(M[s['k']]['r'])}</div>")
     h.append("</section><section class=new id=note><h2>읽을 때 주의할 점</h2><ul>" + "".join(f"<li>{e(x)}</li>" for x in NOTE) + f"</ul>{FOOT}</section></body></html>")
     return "".join(h)
 def arts(a):
