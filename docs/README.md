@@ -9,6 +9,7 @@ docs/
   decks/      덱 스토리라인   YYYY-MM-DD_<주제>.md
   pages/      단일 HTML 페이지 원본
   notes/      회의 메모·결정
+  assembly-rules/  학생총회 규정 비교(2026-12-23, 12 개교 총학생회칙 조항 정리와 조문 원문)
 ```
 
 ## 반입 자료 색인 (2026-10-19, home `setup/pending/usca/docs/`에서 — 관리 세션 5)
