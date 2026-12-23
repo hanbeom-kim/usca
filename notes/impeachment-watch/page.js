@@ -258,6 +258,8 @@ addEventListener('hashchange',route);document.addEventListener('click',v=>{const
 TB.forEach((b,i)=>{b.onclick=()=>{location.replace('#'+IDS[i]);route()};b.onkeydown=v=>{const k={ArrowRight:1,ArrowLeft:-1}[v.key];if(k){const j=(i+k+TB.length)%TB.length;TB[j].click();TB[j].focus()}}});
 const ago=()=>{const m=Math.round((Date.now()+324e5-UP)/6e4);$('ag').textContent=m<2?'방금 갱신':m<2880?`${dur(m)} 전 갱신`:`${mon(UD)}월 ${dom(UD)}일 갱신`};
 now();lastDay();next();mine();wallv();cmpv();threads();list();voices();askv();checks();subv();ago();route();
+/* 새 판이 올라오면 열어 둔 화면이 다시 열린다. 보던 날짜·시각·갈래·찾는 말·위치를 이어 준다 */
+{const H=window.claude?.hot,keep=()=>({v:1,y:Math.round(scrollY),d:dsel,t:TT,th,asc,lim,q:$('nq').value,sq:$('sq').value,grp,cv,ssub,isub,kg}),back=d=>{if(d?.v!==1)return;({th,asc,lim,grp,cv,ssub,isub,kg}=d);$('nq').value=d.q||'';$('sq').value=d.sq||'';list();wallv();sbv();cmpv();subv();checks();if(tabNow==='days'&&d.d===dsel&&F&&d.t)setT(d.t);requestAnimationFrame(()=>scrollTo({top:d.y,behavior:'instant'}))};try{H?.snapshot?.(keep);H?.ready?.(back)}catch{}}
 document.fonts?.ready.then(()=>{if(!$('mp').hidden)pill()});setInterval(()=>{tick();now();next();ago();if(tabNow!=='now')$('st').hidden=!$('st').firstElementChild.childElementCount},3e4);
 addEventListener('claude:export',v=>v.detail.setRows('#rl',IT.map(i=>({'구간':i.r.label,'분야':i.cat,'갈래':TN[i.th],'시각':i.time,'제목':i.title,'내용':i.text,'출처':i.src,'링크':i.url}))));
 }
