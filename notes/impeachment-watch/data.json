@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 10:36",
+ "updated": "2026-12-23 10:47",
  "summary": [
   {
    "k": "대학가",
@@ -2016,7 +2016,7 @@
    "name": "한국외대",
    "state": "총회·투표 확정",
    "when": "23일 10:00",
-   "note": "서울캠퍼스 잔디광장. 882명 이상이 모여야 연다. 규탄 결의와 총궐기 참여 결의를 안건으로 다룬다.",
+   "note": "서울캠퍼스 잔디광장. 정회원 10분의 1 이상이 모여야 연다. 규탄 결의와 총궐기 참여 결의를 안건으로 다룬다.",
    "src": "뉴스1",
    "url": "https://v.daum.net/v/20261222170607189",
    "sido": "서울",
@@ -2025,8 +2025,8 @@
     "start": "10:00",
     "place": "서울캠퍼스 잔디광장",
     "step": "참석 집계 중",
-    "count": 188,
-    "quorum": 882,
+    "count": 276,
+    "quorum": 892,
     "note": "규탄 결의와 총궐기 참여 결의를 다룬다",
     "asof": "22일 17:06",
     "src": "뉴스1",
@@ -2041,9 +2041,20 @@
       "name": "SBS",
       "url": "https://www.youtube.com/watch?v=SMg1alPK0gc",
       "official": false
+     },
+     {
+      "name": "JTBC",
+      "url": "https://www.youtube.com/watch?v=DnCCIXB7BFw",
+      "official": false
      }
     ],
     "log": [
+     {
+      "t": "23일 10:40",
+      "v": "276명 참석. 정회원 등록이 늘어 정족수가 892명으로 올랐다",
+      "src": "전국 대학 학생총회 현황",
+      "url": "https://krassemble.org/hufs"
+     },
      {
       "t": "23일 10:20",
       "v": "총학생회장이 188명이 모였다고 알렸다. 694명 남았다",
@@ -2079,7 +2090,7 @@
       "s": "대기"
      }
     ],
-    "countAt": "10:20",
+    "countAt": "10:40",
     "countBy": "현황 사이트"
    },
    "ch": [
@@ -2092,7 +2103,7 @@
      "id": "@hufs_student_seoul"
     }
    ],
-   "quorum": 882
+   "quorum": 892
   },
   {
    "name": "충남대",
