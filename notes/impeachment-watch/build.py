@@ -125,6 +125,7 @@ for s in D['schools']: _d.school(s)
 _d.news(D)
 for x in D.get('events') or []: _d.event(x)
 t=open(H+'/template.html',encoding='utf8').read()
+for k,f in (('/*CSS*/','page.css'),('/*JS*/','page.js')): t=t.replace(k,open(f'{H}/{f}',encoding='utf8').read().strip())  # 화면은 뼈대 template.html, 스타일 page.css, 동작 page.js 셋이다
 t=t.replace('/*LOGO*/',open(H+'/assets/logo.b64').read().strip()).replace('/*MAP*/',json.dumps(json.load(open(H+'/assets/korea.json',encoding='utf8')),ensure_ascii=False)).replace('/*DATA*/',json.dumps(D,ensure_ascii=False).replace('<','\\u003c'))
 open(H+'/page/index.html','w',encoding='utf8').write(t)
 print('ok',len(D['rounds']),'구간',sum(len(r['items']) for r in D['rounds']),'건')
