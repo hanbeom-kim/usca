@@ -5,5 +5,6 @@ QS=("학생총회 속보" "학생총회 가결" "학생총회 정족수" "학생
 (timeout 45 python3 -I collect.py site 2>/dev/null|grep -E 'krassemble.org \||바뀜|khu-sga|집계'|cut -c1-600 >$S/s)&
 (timeout 40 python3 -B tools/kr2.py "$@" >$S/k)&
 (timeout 45 python3 -I collect.py comm 2>&1|grep -v '새 글 없음'|grep -E '표결|가결|부결|폐회|명\?'|cut -c1-120|head -20 >$S/m)&
+(timeout 60 python3 -I collect.py press now >$S/p 2>&1)&
 (timeout 80 python3 -I collect.py count >$S/c 2>&1; timeout 80 python3 -I collect.py live >$S/l 2>&1)& wait
-cat $S/q; echo ==SITE; cat $S/s $S/k; echo ==COMM; cat $S/m; echo ==COUNT; grep -v '^ *\[고정\]' $S/c|cut -c1-160|head -40; echo ==LIVE; cut -c1-190 $S/l|grep -v '구글 뉴스 제목'|head -16
+cat $S/q; echo ==SITE; cat $S/s $S/k; echo ==COMM; cat $S/m; echo ==COUNT; grep -v '^ *\[고정\]' $S/c|cut -c1-160|grep -vE '^  [^ ].* \| ' | head -30; echo ==PRESS; cut -c1-900 $S/p; echo ==LIVE; cut -c1-190 $S/l|grep -v '구글 뉴스 제목'|head -16
