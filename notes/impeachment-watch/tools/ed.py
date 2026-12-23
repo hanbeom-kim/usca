@@ -3,7 +3,8 @@ import json
 P='/home/user/usca/notes/impeachment-watch/data.json'
 raw=open(P).read(); d=json.loads(raw)
 S={s['name']:s for s in d['schools']}
-def log(n,t,v,src,url): S[n]['live'].setdefault('log',[]).insert(0,dict(t="23일 "+t,v=v,src=src,url=url))
+D="23일 "
+def log(n,t,v,src,url,c=0): S[n]['live'].setdefault('log',[]).insert(0,{**dict(t=D+t,v=v,src=src,url=url),**({'n':c} if c!=0 else {})})  # c: 그 시각 참석 인원, 없으면 None, 안 적으면 derive.py가 읽는다
 def cnt(n,c,at,by=None):
     l=S[n]['live']; l['count']=c; l['countAt']=at
     if by: l['countBy']=by
