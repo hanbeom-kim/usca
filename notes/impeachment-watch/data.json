@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 12:58",
+ "updated": "2026-12-23 13:10",
  "summary": [
   {
    "k": "대학가",
@@ -1566,6 +1566,12 @@
     ],
     "log": [
      {
+      "t": "23일 13:06",
+      "v": "재학생 15,228명을 대상으로 총회를 소집했다",
+      "src": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261223_0003921071"
+     },
+     {
       "t": "23일 12:51",
       "v": "12시 30분부터 학생들이 5·18광장에 입장하고 있다",
       "src": "뉴스1",
@@ -1680,6 +1686,12 @@
     ],
     "log": [
      {
+      "t": "23일 13:08",
+      "v": "후속 행동 위임안을 토론하고 있다",
+      "src": "전국 대학 학생총회 현황",
+      "url": "https://krassemble.org/uos"
+     },
+     {
       "t": "23일 12:31",
       "v": "가결 뒤 후속 행동 위임안을 다루고 있다",
       "src": "뉴시스",
@@ -1783,7 +1795,7 @@
      },
      {
       "t": "후속 행동 위임안",
-      "s": "질의응답"
+      "s": "토론 중"
      }
     ],
     "countAt": "12:21",
@@ -1824,6 +1836,11 @@
     "src": "연합뉴스",
     "url": "https://n.news.naver.com/mnews/article/001/0016511677",
     "watch": [
+     {
+      "name": "방송국 HUBS",
+      "url": "https://www.youtube.com/watch?v=neR4FUtqXSs",
+      "official": true
+     },
      {
       "name": "채널A",
       "url": "https://www.youtube.com/watch?v=bvCilE9_-Ec",
@@ -1868,14 +1885,25 @@
     "date": "2026-12-23",
     "start": "13:00",
     "place": "인문사회과학캠퍼스 금잔디광장",
-    "step": "소집 전",
+    "step": "참석 집계 중",
     "count": null,
     "quorum": 1842,
     "note": "인문사회 1,004명과 자연과학 838명을 모두 채워야 연다",
     "asof": "22일 17:55",
     "src": "연합뉴스",
     "url": "https://www.yna.co.kr/view/AKR20261221100051004",
-    "watch": [],
+    "watch": [
+     {
+      "name": "방송국 SUBS",
+      "url": "https://www.youtube.com/watch?v=UAmEW4VQScE",
+      "official": true
+     },
+     {
+      "name": "뉴스핌",
+      "url": "https://www.youtube.com/watch?v=OgqvyWe1_IY",
+      "official": false
+     }
+    ],
     "agenda": [
      {
       "t": "규탄 결의안",
@@ -1884,6 +1912,14 @@
      {
       "t": "후속 행동 위임안",
       "s": "대기"
+     }
+    ],
+    "log": [
+     {
+      "t": "23일 13:00",
+      "v": "금잔디광장에 총회를 소집했다. 열리면 1991년 뒤 35년 만이다",
+      "src": "뉴시스",
+      "url": "https://www.newsis.com/view/NISX20261223_0003920799"
      }
     ]
    },
@@ -1906,8 +1942,8 @@
     "date": "2026-12-23",
     "start": "13:00",
     "place": "붕어방 잔디밭",
-    "step": "소집 전",
-    "count": null,
+    "step": "참석 집계 중",
+    "count": 106,
     "quorum": 445,
     "note": "",
     "asof": "22일 17:55",
@@ -1928,6 +1964,16 @@
      {
       "t": "후속 행동 위임안",
       "s": "대기"
+     }
+    ],
+    "countAt": "13:04",
+    "countBy": "현황 사이트",
+    "log": [
+     {
+      "t": "23일 13:04",
+      "v": "106명 참석. 정족수 445명까지 339명 남았다",
+      "src": "전국 대학 학생총회 현황",
+      "url": "https://krassemble.org/seoultech"
      }
     ]
    },
@@ -1962,7 +2008,13 @@
     "asof": "22일 17:55",
     "src": "뉴시스",
     "url": "https://n.news.naver.com/mnews/article/003/0014398833",
-    "watch": []
+    "watch": [
+     {
+      "name": "방송국 ABS",
+      "url": "https://www.youtube.com/watch?v=2stUYhO8S3s",
+      "official": true
+     }
+    ]
    },
    "ch": [
     {
