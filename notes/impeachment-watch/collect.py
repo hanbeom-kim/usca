@@ -8,6 +8,7 @@
   collect.py count          총회 중계 채팅·고정글의 참석 인원 글과 썸네일 주소
   collect.py site           전국 총회 현황 사이트와 경희대 총학생회 실시간 집계
   collect.py comm           디시인사이드의 학교별 총회 글(최근 45분, 인원·개회·표결)
+  collect.py gaps           빠진 자료(정족수, 시각, 장소, 채널, 적은 분야, 원문 미확인)를 급한 것부터 출력
   collect.py quotes         data.json의 “ ” 인용이 출처 기사에 글자 그대로 있는지 대조(띄어쓰기 무시)
 """
 import time,sys,re,json,html,os,urllib.request,urllib.parse
@@ -367,6 +368,53 @@ def quotes():
     A=''.join(p for p in P.values() if p)
     for q in re.findall('“([^”]+)”',' '.join([x['v'] if isinstance(x,dict) else x for x in D['summary']+D['checks']])):
         if n(q) not in A: print('요약·확인란 인용이 출처들에 없음 |',q)
+def gaps():
+    """빠진 자료를 급한 것부터 뽑는다. 실행마다 위에서 2~3개를 채운다"""
+    import importlib.util as iu
+    from datetime import date
+    D=json.load(open(os.path.join(H,'data.json'),encoding='utf8')); now=datetime.now(K); td=now.strftime('%Y-%m-%d'); u=D['updated'][:10]
+    sp=iu.spec_from_file_location('derive',os.path.join(H,'derive.py')); dv=iu.module_from_spec(sp); sp.loader.exec_module(dv)
+    def day(s):
+        l=s.get('live') or {}
+        if l.get('date'): return l['date']
+        m=re.search(r'(?:(\d+)월 )?(\d+)일',s.get('when') or '')
+        return None if not m or re.search('회의|서명',s['when']) else '%s-%02d-%02d'%(u[:4],int(m[1] or u[5:7]),int(m[2]))
+    A=[]
+    for s in D['schools']:
+        l=s.get('live') or {}; d=day(s)
+        if s.get('votes') or not d or d<td or re.search('부결|무산|성명',s['state']): continue
+        m=[]
+        if not (l.get('quorum') or s.get('quorum')): m.append('정족수 숫자(기준은 "%s")'%s['qrule'] if s.get('qrule') else '정족수')
+        if not (l.get('start') or re.search(r'\d\d:\d\d',s.get('when') or '')): m.append('시작 시각')
+        if not (l.get('place') or re.search('광장|운동장|극장|강당|홀|온라인|체육관|잔디',s.get('note') or '')): m.append('장소')
+        if not s.get('ch'): m.append('학교 채널')
+        if m: A.append((d,l.get('start') or '99',s['name'],m))
+    print('## 앞으로 열릴 총회에서 빠진 것 (%d곳)'%len(A))
+    for d,h,n,m in sorted(A)[:14]: print('%d일 %s: %s'%(int(d[8:]),n,', '.join(m)))
+    B=[]
+    for s in D['schools']:
+        if not s.get('votes'): continue
+        dv.school(s); l=s.get('live') or {}; k=l.get('mk') or {}; v=s['votes']; m=[t for t,q in (('소집','s'),('정족수 충족','q'),('개회','o'),('가결','p'),('폐회','c')) if k.get(q) is None]
+        if len(l.get('pts') or [])<3: m.append('시각별 인원')
+        if v.get('no') is None: m.append('반대·기권 수')
+        if m: B.append('%s: %s'%(s['name'],', '.join(m)))
+    print('## 결의한 학교에서 빠진 시각·수 (%d곳)'%len(B)); print('\n'.join(B[:8]))
+    R=[]
+    for r in D['rounds']:
+        m=re.match(r'(\d+)일 (?:.*?)(\d+)시$',r['label'])
+        if m: R.append(((now.date()-date(now.year,now.month,int(m[1]))).days*24+now.hour-int(m[2]) if int(m[1])<=now.day else 0,r))
+    I=[i for h,r in R if h<=12 for i in r['items']]; C=['대학가','정치권','정부·경찰','법조·헌재','학계','언론','커뮤니티']; g=lambda p:sum(bool(re.search(p,i['title']+i['text'])) for i in I)
+    print('## 최근 12시간 %d건: '%len(I)+', '.join('%s %d'%(x,sum(i['cat']==x for i in I)) for x in C))
+    print('탄핵 찬성 쪽(파면 촉구·탄핵 옹호) %d건, 반대 쪽(규탄·철회·기각) %d건. 한쪽이 훨씬 적으면 그쪽도 찾는다'%(g('파면|탄핵 찬성|인용 촉구|탄핵 옹호|탄핵 지지'),g('규탄|탄핵 반대|철회|기각')))
+    X=[i['title'] for h,r in R if h<=48 for i in r['items'] if '원문 미확인' in i['text']]
+    if X: print('## 원문을 못 본 항목: '+' / '.join(X[:4]))
+    Z=[]
+    for s in D['schools']:
+        if s['state']!='소집 절차·검토': continue
+        n=s['name'].split()[0].replace('국립',''); h=min([h for h,r in R if any(n in i['title']+i['text'] for i in r['items'])] or [999])
+        if h>30: Z.append(s['name']+('' if h==999 else '(%d시간 전)'%h))
+    if Z: print('## 하루 넘게 소식이 없는 소집 추진 학교: '+', '.join(Z))
+
 if __name__=='__main__':
     a=sys.argv
     if a[1]=='new': new('--peek' in a)
@@ -378,6 +426,7 @@ if __name__=='__main__':
     elif a[1]=='site': site()
     elif a[1]=='put': put(a[2:])
     elif a[1]=='quotes': quotes()
+    elif a[1]=='gaps': gaps()
     else:
         with ThreadPoolExecutor(6) as ex:
             for r in ex.map(one,a[2:]): print(r)
