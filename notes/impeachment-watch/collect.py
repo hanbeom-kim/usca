@@ -12,6 +12,7 @@
   collect.py press          학보사(학교 신문) 20곳에 새로 올라온 총회·탄핵 기사를 본문까지 출력(state/press.json)
   collect.py press now      오늘 총회가 있는 학교의 학보사만
   collect.py page URL ...   학보사 기사 본문 읽기
+  collect.py on 2026-12-18 "검색어" ...  날짜를 정해 지난 기사를 찾는다(그날 다음 뉴스 제목·요약·주소)
   collect.py quotes         data.json의 “ ” 인용이 출처 기사에 글자 그대로 있는지 대조(띄어쓰기 무시)
 """
 import time,sys,re,json,html,os,urllib.request,urllib.parse
@@ -380,6 +381,21 @@ def page(u,cut=2600):
     x=get(u,12); t=re.search(r'<title>(.*?)</title>',x,re.S); d=re.search(r'published_time" content="([\d\-T:]{16})',x)
     m=re.search(r'id="article-view-content-div"[^>]*>(.*?)(?:<div class="(?:view-copyright|view-editors|article-relation)|</article>)',x,re.S) or re.search(r'id="bo_v_con"[^>]*>(.*?)<!--',x,re.S)
     return '### %s | %s\n%s\n%s\n'%(txt(t[1])[:90] if t else '',d[1].replace('T',' ') if d else '',u,txt(re.sub(r'<script.*?</script>|<style.*?</style>',' ',m[1] if m else '(본문을 찾지 못함)',flags=re.S))[:cut])
+def on(day,Q):
+    """며칠 지난 기사는 네이버·구글 최신순에 안 나온다. 다음 뉴스를 날짜로 좁혀 찾는다"""
+    d=day.replace('-','')
+    def f(q):
+        x=get('https://search.daum.net/search?w=news&sort=accuracy&period=u&sd=%s000000&ed=%s235959&q=%s'%(d,d,urllib.parse.quote(q)),12); o={}
+        for m in re.finditer(r'<a[^>]+href="(https?://v\.daum\.net/v/(\d{12})\d+)"[^>]*>(.*?)</a>',x,re.S):
+            h=txt(m[3])
+            if len(h)>9: o.setdefault((m[2],m[1]),[]).append(h)
+        return ['%s:%s | %s | %s | %s'%(t[8:10],t[10:12],min(v,key=len)[:70],u.replace('http://','https://'),max(v,key=len)[:170]) for (t,u),v in list(o.items())[:7]]
+    seen=set()
+    with ThreadPoolExecutor(4) as ex:
+        for q,L in zip(Q,ex.map(f,Q)):
+            print('## '+q)
+            for l in L:
+                if l.split(' | ')[2] not in seen: seen.add(l.split(' | ')[2]); print(l)
 def press(now_only=False):
     """학보사는 총회 현장을 직접 취재해 시각·표 수가 가장 자세하다. 새로 올라온 기사만 본문까지 본다"""
     P=os.path.join(H,'state','press.json'); seen=json.load(open(P)) if os.path.exists(P) else {}
@@ -467,6 +483,7 @@ if __name__=='__main__':
     elif a[1]=='quotes': quotes()
     elif a[1]=='gaps': gaps()
     elif a[1]=='press': press('now' in a)
+    elif a[1]=='on': on(a[2],a[3:])
     elif a[1]=='page':
         for u in a[2:]: print(page(u))
     else:

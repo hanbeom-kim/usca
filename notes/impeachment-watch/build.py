@@ -59,6 +59,9 @@ for s in D['schools']:
 if len({s['name'] for s in D['schools']})!=len(D['schools']): E.append('대학 중복')
 for s in D['schools']:
     if s.get('press') and (not s['press'].get('name') or not URL(s['press'].get('url'))): E.append('press는 학보사 {name,url}: '+s['name'])
+for s in D['schools']:
+    if s.get('res') and (not 10<=len(s['res'].get('v') or '')<=70 or not s['res'].get('src') or not URL(s['res'].get('url'))): E.append('res는 {v:10~70자(결의문이 든 이유), src, url}: '+s['name'])
+    if set((s.get('live') or {}).get('about') or [])-set('qopc'): E.append('live.about은 어림 시각인 단계만 ["q","o","p","c"]: '+s['name'])
 IDS={s.get('id') for s in D['schools']}
 for x in D.get('asks') or []:
     m='asks "%s": '%x.get('v')

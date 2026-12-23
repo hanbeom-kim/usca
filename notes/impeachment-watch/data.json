@@ -127,6 +127,11 @@
    "press": {
     "name": "고대신문",
     "url": "https://www.kunews.ac.kr/"
+   },
+   "res": {
+    "v": "국회가 재판 일정과 계엄 때 대응이 어떤 법을 어겼는지 충분히 밝히지 못했다고 했다",
+    "src": "미디어오늘",
+    "url": "https://v.daum.net/v/20261218120805707"
    }
   },
   {
@@ -262,11 +267,19 @@
       "src": "경향신문",
       "url": "https://v.daum.net/v/20261222090230882"
      }
+    ],
+    "about": [
+     "q"
     ]
    },
    "press": {
     "name": "중대신문",
     "url": "https://news.cauon.net/"
+   },
+   "res": {
+    "v": "재판 과정의 판단을 탄핵 사유로 삼으면 법관이 다수의 눈치를 살피게 된다고 했다",
+    "src": "뉴시스",
+    "url": "https://v.daum.net/v/20261222093308367"
    }
   },
   {
@@ -403,6 +416,11 @@
    "press": {
     "name": "채널PNU",
     "url": "https://channelpnu.pusan.ac.kr/"
+   },
+   "res": {
+    "v": "탄핵소추권을 재판 결과에 불복하는 수단으로 쓰면 권력 남용이라고 했다",
+    "src": "중앙일보",
+    "url": "https://v.daum.net/v/20261222145233573"
    }
   },
   {
@@ -484,6 +502,11 @@
    "press": {
     "name": "연세춘추",
     "url": "https://chunchu.yonsei.ac.kr/"
+   },
+   "res": {
+    "v": "탄핵소추안 가결을 규탄한다는 한 문장을 의결했다. 이유는 토론에서만 다뤘다",
+    "src": "연세춘추",
+    "url": "https://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33829"
    }
   },
   {
@@ -772,6 +795,11 @@
    "press": {
     "name": "단대신문",
     "url": "http://dknews.dankook.ac.kr/"
+   },
+   "res": {
+    "v": "권력분립과 사법부 독립, 숙의와 협치 원칙을 지켰는지 우려했다",
+    "src": "한겨레",
+    "url": "https://v.daum.net/v/20261223101609345"
    }
   },
   {
@@ -1304,6 +1332,11 @@
    "press": {
     "name": "대학신문",
     "url": "https://www.snunews.com/"
+   },
+   "res": {
+    "v": "숙의 부족과 정치적 목적, 사법부 독립 침해 우려를 이유로 들었다",
+    "src": "세계일보",
+    "url": "https://v.daum.net/v/20261222181138871"
    }
   },
   {
@@ -1634,6 +1667,11 @@
    "press": {
     "name": "이대학보",
     "url": "https://inews.ewha.ac.kr/"
+   },
+   "res": {
+    "v": "탄핵소추안 가결을 규탄하기로 결의한다는 한 문장을 의결했다",
+    "src": "이대학보",
+    "url": "https://inews.ewha.ac.kr/news/articleView.html?idxno=76058"
    }
   },
   {
