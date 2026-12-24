@@ -20,6 +20,7 @@
 - `bash tools/ci.sh <새 판 번호> "커밋 제목"`: artifact.json 갱신, 커밋, 푸시. 커밋 끝의 Claude-Session 주소는 자기 세션 것으로 고친다.
 - `python3 -B tools/q.py "검색어"`: 다음 뉴스 최신순. `python3 -B tools/bd.py <기사 주소>`: 본문.
 
+- `SCH="제주대 계명대" bash tools/fld.sh "18:0" 17:40 jejunu jnu-yeosu`: 현장 확인을 15초에 끝내는 짧은 판(새 기사, 현황 사이트 진행 글과 인원, 커뮤니티, 채팅, 학보사).
 - `python3 -I tools/jj.py 06:28 [jnu-yeosu]`: 현황 사이트 한 학교의 그 시각 뒤 진행 글만 본다(기본 jejunu). 새벽 시각이 뒤늦게 3분씩 고쳐진 적이 있다.
 
 ## 조심할 것
