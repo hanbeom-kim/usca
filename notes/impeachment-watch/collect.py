@@ -109,8 +109,8 @@ def live():
     T+=[x for x in EVS if at(x)-timedelta(minutes=65)<now<datetime.strptime(x['live']['date']+' '+x['live']['end'],'%Y-%m-%d %H:%M').replace(tzinfo=K)+timedelta(hours=1)]
     if not T: print('진행 중인 총회 없음'); return
     evn=any(x.get('ev') for x in T); stp=lambda x:'집회·행진' if x.get('ev') else x['live']['step']; term=lambda x:'대학생 총궐기' if x.get('ev') else short(x)+' 학생총회'
-    AL={'이화여대':'이화여대|이대(?!로|한|학교?병)|이화여자','한국외대':'외대|한국외국어','서울시립대':'시립대','서울과기대':'과기대|과학기술대','포스텍':'포스텍|포항공'}
-    short=lambda x:x['name'].split(' ')[0]; rx={x['name']:re.compile('총궐기|행진|신촌.{0,12}집회' if x.get('ev') else AL.get(short(x),short(x))) for x in T}
+    AL={'전남대 여수':'여수(?!MBC|시|갑|을)','이화여대':'이화여대|이대(?!로|한|학교?병)|이화여자','한국외대':'외대|한국외국어','서울시립대':'시립대','서울과기대':'과기대|과학기술대','포스텍':'포스텍|포항공'}
+    short=lambda x:x['name'].split(' ')[0]; rx={x['name']:re.compile('총궐기|행진|신촌.{0,12}집회' if x.get('ev') else AL.get(x['name'],AL.get(short(x),short(x)))) for x in T}
     SF=os.path.expanduser('~/.cache/impeachment-live.json')
     try: seen=json.load(open(SF))
     except Exception: seen=[]
