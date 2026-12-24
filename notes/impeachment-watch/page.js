@@ -1,6 +1,8 @@
 {
 /* ═════ 바탕 ═════ */
 const D=JSON.parse(document.getElementById('data').textContent),KR=JSON.parse(document.getElementById('kr').textContent);
+/* 현장 기록의 출처는 번호로 실려 온다 */
+D.schools.forEach(s=>(s.live?.log||[]).forEach(x=>{if(x.r!=null)[x.src,x.url]=D.refs[x.r]}));
 const $=i=>document.getElementById(i),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const e=s=>String(s??'').replace(/(\d) %/g,'$1%').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),n=x=>Number(x).toLocaleString('ko-KR');
 const link=(o,t)=>o&&o.url?`<a class="lk" href="${e(o.url)}" target="_blank" rel="noopener">${e(t||o.src||'출처')}</a>`:'';

@@ -130,8 +130,16 @@ if len(ids)!=len(set(ids)): sys.exit('id가 겹친다: '+', '.join({i for i in i
 for s in D['schools']: _d.school(s)
 _d.news(D)
 for x in D.get('events') or []: _d.event(x)
+# 현장 기록의 출처는 같은 것이 수백 번 되풀이된다. 페이지에는 한 번만 싣고 줄마다 번호를 적는다(page.js가 처음에 되돌린다)
+D['refs']=[]; RI={}
+for s in D['schools']:
+    l=s.get('live') or {}
+    for x in l.get('log') or []:
+        k=(x.pop('src'),x.pop('url')); x.pop('n',None)
+        if k not in RI: RI[k]=len(RI); D['refs'].append(list(k))
+        x['r']=RI[k]
 t=open(H+'/template.html',encoding='utf8').read()
 for k,f in (('/*CSS*/','page.css'),('/*JS*/','page.js')): t=t.replace(k,open(f'{H}/{f}',encoding='utf8').read().strip())  # 화면은 뼈대 template.html, 스타일 page.css, 동작 page.js 셋이다
-t=t.replace('/*LOGO*/',open(H+'/assets/logo.b64').read().strip()).replace('/*MAP*/',json.dumps(json.load(open(H+'/assets/korea.json',encoding='utf8')),ensure_ascii=False)).replace('/*DATA*/',json.dumps(D,ensure_ascii=False).replace('<','\\u003c'))
+t=t.replace('/*LOGO*/',open(H+'/assets/logo.b64').read().strip()).replace('/*MAP*/',json.dumps(json.load(open(H+'/assets/korea.json',encoding='utf8')),ensure_ascii=False)).replace('/*DATA*/',json.dumps(D,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c'))
 open(H+'/page/index.html','w',encoding='utf8').write(t)
 print('ok',len(D['rounds']),'구간',sum(len(r['items']) for r in D['rounds']),'건')
