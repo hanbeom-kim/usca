@@ -53,9 +53,11 @@ def school(s):
         M['c']=c
     M.update({k:minute(v,d0) for k,v in (L.get('marks') or {}).items()})
     R=[(x,vote(x['v'])) for x in lg if re.search(r'(가결|부결)(했|됐|하고)',x['v'])]; R=[(x,w) for x,w in R if w]
+    # 다른 안건에 이미 적힌 표는 후보에서 뺀다. 안 빼면 표 수를 모르는 안건에 남의 표가 붙는다(24일 제주대에서 두 번 그랬다)
+    ky=lambda w:(w.get('y'),w.get('n') or 0,w.get('a') or 0); tk={ky(g['votes']) for g in L.get('agenda') or [] if g.get('votes')}; R=[(x,w) for x,w in R if ky(w) not in tk]
     for i,g in enumerate(L.get('agenda') or []):
         if g['s'] in ('가결','부결') and 'votes' not in g:
-            k=re.split(r'\s',g['t'])[0]; hit=next((w for x,w in R if k in x['v'] and not w.get('u')),None) or (R[i][1] if i<len(R) else None)
+            k=re.split(r'\s',g['t'])[0]; hit=next((w for x,w in R if k in x['v'] and not w.get('u')),None) or (R[i][1] if i<len(R) and not R[i][1].get('u') and not tk else None)  # 순서로 짝짓는 것은 직접 적은 표가 하나도 없을 때만
             if hit: hit['u']=1; g['votes']={a:b for a,b in hit.items() if a!='u'}
     if P: L['pts']=P
     if L.get('split'):  # 캠퍼스마다 따로 채워야 하는 학교: 가장 늦은 캠퍼스별 인원

@@ -1,0 +1,5 @@
+// 결의한 학교마다 상세의 안건별 표 수를 본다. 두 안건에 같은 표가 붙었거나 결과표의 표가 없으면 '확인'으로 적는다. node votes.js <html>
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:375,height:812},timezoneId:'Asia/Seoul'});p.on('pageerror',e=>console.log('오류',e.message));await p.goto('file://'+process.argv[2]);await p.waitForTimeout(300);
+const D=await p.evaluate(()=>JSON.parse(document.getElementById('data').textContent).schools.filter(s=>s.votes));let bad=0;
+for(const s of D){await p.evaluate(i=>location.hash=i,s.id);await p.waitForTimeout(60);const L=await p.evaluate(()=>[...document.querySelectorAll('#dg .an li')].map(l=>[l.querySelector('.a1').textContent,l.querySelector('.ky')?.textContent||'']));
+const y=L.map(x=>(x[1].match(/찬성 ([\d,]+)/)||[])[1]?.replace(',','')||null),same=y.filter((v,i)=>v&&y.indexOf(v)!==i);if(same.length||!y.includes(String(s.votes.yes))){bad++;console.log('확인',s.name,JSON.stringify(L))}}console.log('학교',D.length,'문제',bad);await b.close()})()
