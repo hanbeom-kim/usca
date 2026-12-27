@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 19:06",
+ "updated": "2026-12-27 19:27",
  "summary": [
   {
    "k": "대학가",
@@ -9775,7 +9775,7 @@
     "start": "14:00",
     "place": "해솔마당",
     "step": "참석 집계 중",
-    "count": 96,
+    "count": 97,
     "quorum": 735,
     "note": "",
     "log": [
@@ -9857,7 +9857,7 @@
       "official": true
      }
     ],
-    "countAt": "18:57",
+    "countAt": "19:20",
     "countBy": "교육방송국 CUBS 방송"
    },
    "quorum": 763
