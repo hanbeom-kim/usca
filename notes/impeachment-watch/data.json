@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 17:04",
+ "updated": "2026-12-27 17:16",
  "summary": [
   {
    "k": "대학가",
@@ -9449,13 +9449,20 @@
     "start": "13:00",
     "place": "세종캠퍼스 테니스장",
     "step": "참석 집계 중",
-    "count": null,
+    "count": 200,
     "quorum": 648,
     "note": "",
     "asof": "24일 00:45",
     "src": "조선일보",
     "url": "https://v.daum.net/v/20261224004532849",
     "log": [
+     {
+      "t": "27일 17:10",
+      "v": "200명 정도가 모였다. 찬성과 반대 양쪽에서 자유발언을 하고 있다",
+      "src": "YTN",
+      "url": "https://v.daum.net/v/20261227171017726",
+      "n": 200
+     },
      {
       "t": "27일 14:01",
       "v": "학생이 계속 모이고 있다. 외부인 출입을 막아 안쪽 상황은 알기 어렵다",
@@ -9483,7 +9490,9 @@
       "url": "https://www.youtube.com/watch?v=3dtUHapBHgs",
       "official": true
      }
-    ]
+    ],
+    "countAt": "17:10",
+    "countBy": "YTN, 약 200명"
    }
   },
   {
@@ -9717,7 +9726,7 @@
     "start": "14:00",
     "place": "해솔마당",
     "step": "참석 집계 중",
-    "count": 71,
+    "count": 73,
     "quorum": 735,
     "note": "",
     "log": [
@@ -9757,7 +9766,7 @@
       "official": true
      }
     ],
-    "countAt": "16:57",
+    "countAt": "17:09",
     "countBy": "교육방송국 CUBS 방송"
    },
    "quorum": 763
