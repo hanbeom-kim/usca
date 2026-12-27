@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 16:02",
+ "updated": "2026-12-27 16:14",
  "summary": [
   {
    "k": "대학가",
@@ -9195,9 +9195,9 @@
     ],
     "watch": [
      {
-      "name": "채널A",
-      "url": "https://www.youtube.com/watch?v=dN_T_a2KXMw",
-      "official": false
+      "name": "동아대 방송국",
+      "url": "https://www.youtube.com/watch?v=bsHk4BI4U2U",
+      "official": true
      },
      {
       "name": "KNN",
@@ -9463,7 +9463,13 @@
       "url": "https://v.daum.net/v/20261224004532849"
      }
     ],
-    "watch": []
+    "watch": [
+     {
+      "name": "세종방송국 KDBS",
+      "url": "https://www.youtube.com/watch?v=3dtUHapBHgs",
+      "official": true
+     }
+    ]
    }
   },
   {
@@ -9688,7 +9694,7 @@
    "id": "cha",
    "state": "총회·투표 확정",
    "when": "27일 15:00",
-   "note": "교내 해솔마당에서 연다. 개교 이래 첫 총회다. 한겨레는 15시와 763명, 파이낸셜뉴스는 14시와 735명으로 전해 시각과 정족수가 엇갈린다.",
+   "note": "교내 해솔마당에서 연다. 개교 이래 첫 총회다. 학교 방송국 생중계에 나온 정족수는 735명이다.",
    "src": "한겨레",
    "url": "https://v.daum.net/v/20261225110654846",
    "sido": "경기",
@@ -9697,10 +9703,17 @@
     "start": "15:00",
     "place": "해솔마당",
     "step": "참석 집계 중",
-    "count": null,
-    "quorum": 763,
+    "count": 54,
+    "quorum": 735,
     "note": "",
     "log": [
+     {
+      "t": "27일 16:00",
+      "v": "54명이 모였다. 정족수까지 681명이 모자란다",
+      "src": "교육방송국 CUBS",
+      "url": "https://www.youtube.com/watch?v=S2zjYzIisqk",
+      "n": 54
+     },
      {
       "t": "27일 15:00",
       "v": "총회 소집 시각이다. 정족수는 보도에 따라 735명이나 763명이다",
@@ -9716,7 +9729,15 @@
       "n": null
      }
     ],
-    "watch": []
+    "watch": [
+     {
+      "name": "교육방송국 CUBS",
+      "url": "https://www.youtube.com/watch?v=S2zjYzIisqk",
+      "official": true
+     }
+    ],
+    "countAt": "16:00",
+    "countBy": "교육방송국 CUBS"
    },
    "quorum": 763
   },
