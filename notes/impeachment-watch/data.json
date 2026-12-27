@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 13:51",
+ "updated": "2026-12-27 14:14",
  "summary": [
   {
    "k": "대학가",
@@ -6486,7 +6486,13 @@
       "n": null
      }
     ],
-    "watch": [],
+    "watch": [
+     {
+      "name": "방송국 FICS",
+      "url": "https://www.youtube.com/watch?v=9_RWfY2IMKQ",
+      "official": true
+     }
+    ],
     "countAt": "01:58",
     "countBy": "매일신문",
     "agenda": [
@@ -9106,6 +9112,11 @@
       "name": "채널A",
       "url": "https://www.youtube.com/watch?v=dN_T_a2KXMw",
       "official": false
+     },
+     {
+      "name": "KNN",
+      "url": "https://www.youtube.com/watch?v=-3swB8ryR_c",
+      "official": false
      }
     ]
    }
@@ -9142,13 +9153,35 @@
   {
    "name": "한국해양대",
    "id": "kmou",
-   "state": "소집 절차·검토",
-   "when": "25일까지 조사",
-   "note": "총학생회가 23일부터 25일까지 온라인 총의 조사를 한다. 총회를 열려면 재학생 4분의 1인 1,474명이 모여야 한다.",
-   "src": "국제신문",
-   "url": "https://v.daum.net/v/20261223200942030",
+   "state": "총회·투표 확정",
+   "when": "30일 18:00",
+   "note": "재학생 4분의 1인 1,474명이 모여야 개회한다. 장소는 확인하지 못했다.",
+   "src": "서울신문",
+   "url": "https://v.daum.net/v/20261227140430458",
    "sido": "부산",
-   "quorum": 1474
+   "quorum": 1474,
+   "live": {
+    "date": "2026-12-30",
+    "start": "18:00",
+    "place": null,
+    "step": "소집 전",
+    "count": null,
+    "quorum": 1474,
+    "note": "",
+    "asof": "27일 14:04",
+    "src": "서울신문",
+    "url": "https://v.daum.net/v/20261227140430458",
+    "log": [
+     {
+      "t": "27일 14:04",
+      "v": "총회 일정을 전했다",
+      "src": "서울신문",
+      "url": "https://v.daum.net/v/20261227140430458",
+      "n": null
+     }
+    ],
+    "watch": []
+   }
   },
   {
    "name": "한국외대 글로벌",
@@ -9306,26 +9339,33 @@
    "sido": "세종",
    "state": "총회·투표 확정",
    "when": "27일 13:00",
-   "note": "세종캠퍼스 테니스장에서 연다. 개회하려면 925명이 모여야 한다.",
-   "src": "파이낸셜뉴스",
-   "url": "https://v.daum.net/v/20261227074651229",
+   "note": "정회원의 10 %인 648명이 모이면 개회하고, 출석 3분의 2 이상이 찬성해야 가결된다. 정족수는 26일 925명에서 바뀌었다.",
+   "src": "뉴시스",
+   "url": "https://v.daum.net/v/20261227140309423",
    "live": {
     "date": "2026-12-27",
     "start": "13:00",
     "place": "세종캠퍼스 테니스장",
     "step": "참석 집계 중",
     "count": null,
-    "quorum": 925,
+    "quorum": 648,
     "note": "",
     "asof": "24일 00:45",
     "src": "조선일보",
     "url": "https://v.daum.net/v/20261224004532849",
     "log": [
      {
+      "t": "27일 14:01",
+      "v": "학생이 계속 모이고 있다. 외부인 출입을 막아 안쪽 상황은 알기 어렵다",
+      "src": "뉴시스",
+      "url": "https://v.daum.net/v/20261227140309423",
+      "n": null
+     },
+     {
       "t": "27일 13:00",
-      "v": "총회 소집 시각이다. 925명이 모여야 개회한다",
-      "src": "파이낸셜뉴스",
-      "url": "https://v.daum.net/v/20261227074651229",
+      "v": "테니스장에 총회를 소집했다. 648명이 모여야 개회한다",
+      "src": "뉴시스",
+      "url": "https://v.daum.net/v/20261227140309423",
       "n": null
      },
      {
@@ -9580,7 +9620,8 @@
       "url": "https://v.daum.net/v/20261224082138987",
       "n": null
      }
-    ]
+    ],
+    "watch": []
    },
    "quorum": 763
   },
@@ -10288,6 +10329,102 @@
       "v": "28일 학생총회를 열기로 했다",
       "src": "G1방송",
       "url": "https://v.daum.net/v/20261225223517849",
+      "n": null
+     }
+    ],
+    "watch": []
+   }
+  },
+  {
+   "name": "부산외대",
+   "id": "bufs",
+   "state": "총회·투표 확정",
+   "when": "29일 17:00",
+   "note": "규탄 결의안과 후속 조치 위임안을 다룬다. 장소와 정족수는 확인하지 못했다.",
+   "src": "서울신문",
+   "url": "https://v.daum.net/v/20261227140430458",
+   "sido": "부산",
+   "live": {
+    "date": "2026-12-29",
+    "start": "17:00",
+    "place": null,
+    "step": "소집 전",
+    "count": null,
+    "quorum": null,
+    "note": "",
+    "asof": "27일 14:04",
+    "src": "서울신문",
+    "url": "https://v.daum.net/v/20261227140430458",
+    "log": [
+     {
+      "t": "27일 14:04",
+      "v": "총회 일정을 전했다",
+      "src": "서울신문",
+      "url": "https://v.daum.net/v/20261227140430458",
+      "n": null
+     }
+    ],
+    "watch": []
+   }
+  },
+  {
+   "name": "동서대",
+   "id": "dongseo",
+   "state": "총회·투표 확정",
+   "when": "29일 18:00",
+   "note": "규탄 결의안과 후속 조치 위임안을 다룬다. 장소와 정족수는 확인하지 못했다.",
+   "src": "서울신문",
+   "url": "https://v.daum.net/v/20261227140430458",
+   "sido": "부산",
+   "live": {
+    "date": "2026-12-29",
+    "start": "18:00",
+    "place": null,
+    "step": "소집 전",
+    "count": null,
+    "quorum": null,
+    "note": "",
+    "asof": "27일 14:04",
+    "src": "서울신문",
+    "url": "https://v.daum.net/v/20261227140430458",
+    "log": [
+     {
+      "t": "27일 14:04",
+      "v": "총회 일정을 전했다",
+      "src": "서울신문",
+      "url": "https://v.daum.net/v/20261227140430458",
+      "n": null
+     }
+    ],
+    "watch": []
+   }
+  },
+  {
+   "name": "고신대",
+   "id": "kosin",
+   "state": "총회·투표 확정",
+   "when": "30일 18:00",
+   "note": "규탄 결의안과 후속 조치 위임안을 다룬다. 장소와 정족수는 확인하지 못했다.",
+   "src": "서울신문",
+   "url": "https://v.daum.net/v/20261227140430458",
+   "sido": "부산",
+   "live": {
+    "date": "2026-12-30",
+    "start": "18:00",
+    "place": null,
+    "step": "소집 전",
+    "count": null,
+    "quorum": null,
+    "note": "",
+    "asof": "27일 14:04",
+    "src": "서울신문",
+    "url": "https://v.daum.net/v/20261227140430458",
+    "log": [
+     {
+      "t": "27일 14:04",
+      "v": "총회 일정을 전했다",
+      "src": "서울신문",
+      "url": "https://v.daum.net/v/20261227140430458",
       "n": null
      }
     ],
