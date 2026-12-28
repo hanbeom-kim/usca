@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 17:05",
+ "updated": "2026-12-28 17:18",
  "summary": [
   {
    "k": "대학가",
@@ -6648,7 +6648,7 @@
     "start": "13:00",
     "place": "경산캠퍼스 정문 운동장",
     "step": "참석 집계 중",
-    "count": 1405,
+    "count": 1639,
     "quorum": 1945,
     "note": "찬반을 정해 두지 않고 의견을 모은다",
     "asof": "28일 13:03",
@@ -6656,6 +6656,13 @@
     "url": "https://v.daum.net/v/20261222180605652",
     "watch": [],
     "log": [
+     {
+      "t": "28일 17:00",
+      "v": "1,639명 참석. 정족수까지 306명이 남았다",
+      "src": "뉴시스",
+      "url": "https://v.daum.net/v/20261228171037745",
+      "n": 1639
+     },
      {
       "t": "28일 16:00",
       "v": "1,405명 참석. 정족수는 1,945명이다",
@@ -6699,8 +6706,8 @@
       "n": null
      }
     ],
-    "countAt": "16:00",
-    "countBy": "이데일리"
+    "countAt": "17:00",
+    "countBy": "뉴시스"
    },
    "id": "yeungnam",
    "quorum": 1945
@@ -9958,13 +9965,20 @@
     "start": "13:00",
     "place": "70주년기념관 청강아카데미홀",
     "step": "참석 집계 중",
-    "count": 47,
+    "count": 89,
     "quorum": 522,
     "note": "",
     "asof": "28일 13:03",
     "src": "조선일보",
     "url": "https://v.daum.net/v/20261224004532849",
     "log": [
+     {
+      "t": "28일 17:00",
+      "v": "89명 참석. 자유발언을 이어 가고 있다",
+      "src": "학생총회 중계",
+      "url": "https://www.youtube.com/watch?v=RvbzURrB6zc",
+      "n": 89
+     },
      {
       "t": "28일 16:57",
       "v": "47명으로 정족수를 확인하는 절차에 들어갔다. 475명이 더 필요하다",
@@ -10001,7 +10015,7 @@
      }
     ],
     "watch": [],
-    "countAt": "16:57",
+    "countAt": "17:00",
     "countBy": "학생총회 중계"
    },
    "quorum": 522
@@ -10688,23 +10702,30 @@
    "id": "koreatech",
    "state": "총회·투표 확정",
    "when": "28일 17:00",
-   "note": "정족수 762명은 비공식 현황 사이트 기준이다.",
-   "src": "매일신문",
-   "url": "https://v.daum.net/v/20261228000021965",
+   "note": "담헌실학관 담헌홀. 762명이 모여야 개회한다.",
+   "src": "교양방송국 KCBS",
+   "url": "https://www.youtube.com/watch?v=2zrWW2GiKaE",
    "sido": "충남",
    "quorum": 762,
    "live": {
     "date": "2026-12-28",
     "start": "17:00",
-    "place": "장소 확인 중",
+    "place": "담헌실학관 담헌홀",
     "step": "참석 집계 중",
-    "count": null,
+    "count": 48,
     "quorum": 762,
     "note": "",
     "asof": "28일 17:05",
     "src": "교양방송국 KCBS",
     "url": "https://www.youtube.com/watch?v=2zrWW2GiKaE",
     "log": [
+     {
+      "t": "28일 17:10",
+      "v": "48명 참석. 정족수는 762명이다",
+      "src": "교양방송국 KCBS",
+      "url": "https://www.youtube.com/watch?v=2zrWW2GiKaE",
+      "n": 48
+     },
      {
       "t": "28일 17:00",
       "v": "총회 소집 시각이 됐다. 참석 인원은 아직 확인되지 않았다",
@@ -10719,7 +10740,9 @@
       "url": "https://www.youtube.com/watch?v=2zrWW2GiKaE",
       "official": true
      }
-    ]
+    ],
+    "countAt": "17:10",
+    "countBy": "교양방송국 KCBS"
    }
   },
   {
