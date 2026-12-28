@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 16:18",
+ "updated": "2026-12-28 16:32",
  "summary": [
   {
    "k": "대학가",
@@ -6620,14 +6620,27 @@
     "start": "13:00",
     "place": "경산캠퍼스 정문 운동장",
     "step": "참석 집계 중",
-    "count": 978,
+    "count": 1405,
     "quorum": 1945,
     "note": "찬반을 정해 두지 않고 의견을 모은다",
     "asof": "28일 13:03",
     "src": "매일신문",
     "url": "https://v.daum.net/v/20261222180605652",
-    "watch": [],
+    "watch": [
+     {
+      "name": "교육방송 UBS",
+      "url": "https://www.youtube.com/watch?v=SLdkQxU7P38",
+      "official": true
+     }
+    ],
     "log": [
+     {
+      "t": "28일 16:00",
+      "v": "1,405명 참석. 정족수는 1,945명이다",
+      "src": "이데일리",
+      "url": "https://v.daum.net/v/20261228162214632",
+      "n": 1405
+     },
      {
       "t": "28일 16:15",
       "v": "학생들이 찬 바람 속에 정족수 1,945명이 채워지기를 기다리고 있다",
@@ -6664,10 +6677,11 @@
       "n": null
      }
     ],
-    "countAt": "14:18",
-    "countBy": "매일신문"
+    "countAt": "16:00",
+    "countBy": "이데일리"
    },
-   "id": "yeungnam"
+   "id": "yeungnam",
+   "quorum": 1945
   },
   {
    "name": "충북대",
@@ -6782,20 +6796,20 @@
     "date": "2026-12-28",
     "start": "13:00",
     "place": "교내 운동장",
-    "step": "참석 집계 중",
-    "count": 662,
+    "step": "정족수 충족",
+    "count": 1089,
     "quorum": 1000,
-    "asof": "28일 13:03",
+    "asof": "28일 16:15",
     "src": "파이낸셜뉴스",
-    "url": "https://n.news.naver.com/mnews/article/014/0005623320",
+    "url": "https://v.daum.net/v/20261228161537338",
     "note": "",
     "log": [
      {
-      "t": "28일 16:14",
-      "v": "커뮤니티 세 곳에 정족수 1,000명을 넘겨 개회했다는 글이 올라왔다. 기사로는 확인되지 않았다",
-      "src": "디시인사이드",
-      "url": "https://gall.dcinside.com/",
-      "n": null
+      "t": "28일 16:07",
+      "v": "재석 1,089명으로 정족수 1,000명을 채웠다. 입장을 시작한 지 3시간여 만이다",
+      "src": "파이낸셜뉴스",
+      "url": "https://v.daum.net/v/20261228161537338",
+      "n": 1089
      },
      {
       "t": "28일 15:00",
@@ -6840,8 +6854,18 @@
      }
     ],
     "watch": [],
-    "countAt": "15:00",
-    "countBy": "YTN"
+    "countAt": "16:07",
+    "countBy": "파이낸셜뉴스",
+    "agenda": [
+     {
+      "t": "규탄 결의안",
+      "s": "대기"
+     },
+     {
+      "t": "후속 행동 위임안",
+      "s": "대기"
+     }
+    ]
    },
    "id": "sejong"
   },
@@ -9242,7 +9266,13 @@
       "n": null
      }
     ],
-    "watch": [],
+    "watch": [
+     {
+      "name": "조선대 CUEB",
+      "url": "https://www.youtube.com/watch?v=avilPs1ZNfA",
+      "official": true
+     }
+    ],
     "asof": "28일 15:04"
    }
   },
@@ -9544,7 +9574,7 @@
    "id": "hufs-global",
    "state": "총회·투표 확정",
    "when": "28일 13:00",
-   "note": "백년관 콘퍼런스홀. 정회원 15분의 1 이상이 모여야 개회한다. 확대운영위원회가 만장일치로 소집을 가결했다.",
+   "note": "백년관 콘퍼런스홀. 430명이 모여야 개회한다. 확대운영위원회가 만장일치로 소집을 가결했다.",
    "src": "연합뉴스",
    "url": "https://v.daum.net/v/20261223205723264",
    "sido": "경기",
@@ -9553,8 +9583,8 @@
     "start": "13:00",
     "place": "백년관 콘퍼런스홀",
     "step": "참석 집계 중",
-    "count": null,
-    "quorum": null,
+    "count": 388,
+    "quorum": 430,
     "note": "",
     "agenda": [
      {
@@ -9568,6 +9598,13 @@
     ],
     "log": [
      {
+      "t": "28일 16:00",
+      "v": "388명 참석. 정족수는 430명이다",
+      "src": "이데일리",
+      "url": "https://v.daum.net/v/20261228162214632",
+      "n": 388
+     },
+     {
       "t": "23일 20:57",
       "v": "28일 13시 임시 학생총회를 열기로 했다",
       "src": "연합뉴스",
@@ -9577,14 +9614,17 @@
     ],
     "watch": [
      {
-      "name": "뉴스핌",
-      "url": "https://www.youtube.com/watch?v=iUTkcx6XZew",
-      "official": false
+      "name": "교육방송국 FBS",
+      "url": "https://www.youtube.com/watch?v=Km-rzZzUi0o",
+      "official": true
      }
     ],
-    "asof": "28일 13:03"
+    "asof": "28일 13:03",
+    "countAt": "16:00",
+    "countBy": "이데일리"
    },
-   "qrule": "정회원 1/15 이상"
+   "qrule": "정회원 1/15 이상",
+   "quorum": 430
   },
   {
    "name": "한양대 에리카",
@@ -9845,13 +9885,20 @@
     "start": "13:00",
     "place": "70주년기념관 청강아카데미홀",
     "step": "참석 집계 중",
-    "count": 37,
+    "count": 47,
     "quorum": 522,
     "note": "",
     "asof": "28일 13:03",
     "src": "조선일보",
     "url": "https://v.daum.net/v/20261224004532849",
     "log": [
+     {
+      "t": "28일 16:00",
+      "v": "47명 참석. 정족수는 522명이다",
+      "src": "이데일리",
+      "url": "https://v.daum.net/v/20261228162214632",
+      "n": 47
+     },
      {
       "t": "28일 15:00",
       "v": "37명 참석. 정족수 522명의 7 %다",
@@ -9873,9 +9920,15 @@
       "url": "https://v.daum.net/v/20261224004532849"
      }
     ],
-    "watch": [],
-    "countAt": "15:00",
-    "countBy": "뉴시스"
+    "watch": [
+     {
+      "name": "학생총회 중계",
+      "url": "https://www.youtube.com/watch?v=RvbzURrB6zc",
+      "official": true
+     }
+    ],
+    "countAt": "16:00",
+    "countBy": "이데일리"
    },
    "quorum": 522
   },
@@ -10384,7 +10437,13 @@
       "n": null
      }
     ],
-    "watch": []
+    "watch": [
+     {
+      "name": "강원일보",
+      "url": "https://www.youtube.com/watch?v=mWjc9qow0qw",
+      "official": false
+     }
+    ]
    },
    "quorum": 1000
   },
@@ -10739,21 +10798,28 @@
    "sido": "경기",
    "state": "총회·투표 확정",
    "when": "28일 13:00",
-   "note": "용인 자연캠퍼스. 846명이 소집에 동의해 확정했고, 추위 때문에 실내 장소를 찾고 있다. 정족수 1,034명은 비공식 현황 사이트 기준이다.",
-   "src": "연합뉴스",
-   "url": "https://v.daum.net/v/20261225094605692",
+   "note": "자연캠퍼스 체육관. 1,042명이 모여야 개회한다. 846명이 소집에 동의해 확정했다.",
+   "src": "이데일리",
+   "url": "https://v.daum.net/v/20261228162214632",
    "live": {
     "date": "2026-12-28",
     "start": "13:00",
-    "place": "자연캠퍼스",
+    "place": "자연캠퍼스 체육관",
     "step": "참석 집계 중",
-    "count": null,
-    "quorum": 1034,
+    "count": 231,
+    "quorum": 1042,
     "note": "",
     "asof": "28일 13:03",
     "src": "연합뉴스",
     "url": "https://v.daum.net/v/20261225094605692",
     "log": [
+     {
+      "t": "28일 16:00",
+      "v": "231명 참석. 정족수는 1,042명이다",
+      "src": "이데일리",
+      "url": "https://v.daum.net/v/20261228162214632",
+      "n": 231
+     },
      {
       "t": "25일 09:46",
       "v": "28일 13시 학생총회를 연다. 846명이 소집에 동의했다",
@@ -10762,9 +10828,17 @@
       "n": null
      }
     ],
-    "watch": []
+    "watch": [
+     {
+      "name": "명지대학교방송국",
+      "url": "https://www.youtube.com/watch?v=wBNcPocw1yM",
+      "official": true
+     }
+    ],
+    "countAt": "16:00",
+    "countBy": "이데일리"
    },
-   "quorum": 1034
+   "quorum": 1042
   },
   {
    "name": "목원대",
@@ -11196,12 +11270,19 @@
     "start": "13:00",
     "place": "하정웅 아트홀과 온라인",
     "step": "참석 집계 중",
-    "count": 107,
+    "count": 103,
     "quorum": 245,
     "note": "",
     "src": "뉴시스",
     "url": "https://v.daum.net/v/20261228093132713",
     "log": [
+     {
+      "t": "28일 16:00",
+      "v": "103명 참석. 정족수는 245명이다",
+      "src": "이데일리",
+      "url": "https://v.daum.net/v/20261228162214632",
+      "n": 103
+     },
      {
       "t": "28일 15:00",
       "v": "107명 참석. 정족수 245명의 43 %다",
@@ -11226,8 +11307,8 @@
     ],
     "watch": [],
     "asof": "28일 13:03",
-    "countAt": "15:00",
-    "countBy": "뉴시스"
+    "countAt": "16:00",
+    "countBy": "이데일리"
    },
    "quorum": 245
   },
@@ -11235,11 +11316,49 @@
    "name": "용인대",
    "id": "yongin",
    "state": "총회·투표 확정",
-   "when": "28일",
-   "note": "매일신문이 28일 총회가 예정된 41곳으로 꼽았다. 시각과 장소는 확인하지 못했다.",
-   "src": "매일신문",
-   "url": "https://v.daum.net/v/20261228000021965",
-   "sido": "경기"
+   "when": "28일 13:00",
+   "note": "무도대학 단호홀. 496명이 모여야 개회한다.",
+   "src": "이데일리",
+   "url": "https://v.daum.net/v/20261228162214632",
+   "sido": "경기",
+   "quorum": 496,
+   "live": {
+    "date": "2026-12-28",
+    "start": "13:00",
+    "place": "무도대학 단호홀",
+    "step": "참석 집계 중",
+    "count": 227,
+    "quorum": 496,
+    "note": "",
+    "asof": "28일 16:22",
+    "src": "이데일리",
+    "url": "https://v.daum.net/v/20261228162214632",
+    "log": [
+     {
+      "t": "28일 16:20",
+      "v": "227명 참석. 정족수는 496명이다",
+      "src": "용인대 교육방송국",
+      "url": "https://www.youtube.com/watch?v=gF-E9CHY7gs",
+      "n": 227
+     },
+     {
+      "t": "28일 16:00",
+      "v": "209명 참석. 정족수는 496명이다",
+      "src": "이데일리",
+      "url": "https://v.daum.net/v/20261228162214632",
+      "n": 209
+     }
+    ],
+    "watch": [
+     {
+      "name": "교육방송국 YBS",
+      "url": "https://www.youtube.com/watch?v=gF-E9CHY7gs",
+      "official": true
+     }
+    ],
+    "countAt": "16:20",
+    "countBy": "용인대 교육방송국"
+   }
   },
   {
    "name": "한국전통문화대",
