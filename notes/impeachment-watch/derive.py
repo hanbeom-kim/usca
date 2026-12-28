@@ -26,6 +26,16 @@ def minute(t,d0):
 def vote(v):
     g=lambda k:(lambda m:N(m[1]) if m else None)(re.search(k+r'(?:은|이|표가)? ?([\d,]+)(?![\d.,]*%)',v))
     y=g('찬성'); return None if y is None else {'y':y,'n':g('반대'),'a':g('기권'),'x':g('무효')}
+# 안건 이름에서 그 안건만의 말. '탄핵', '결의', '후속'처럼 어느 안건에나 나오는 말로는 짝짓지 않는다
+_G=re.compile(r'(안건|결의안|결의문|결의|탄핵소추안|탄핵소추|탄핵|후속|대응|조치|행동|총회|재개|공식|표결|채택|구성|안)$')
+def keys(t):
+    if '규탄' in t: return ['규탄']
+    if re.search('위임|위탁',t): return ['위임','위탁']
+    k=[]
+    for w in t.split():
+        while (x:=_G.sub('',w))!=w: w=x
+        if len(w)>1: k.append(w)
+    return k
 def quorum(s):
     q=(s.get('live') or {}).get('quorum'); q=q if isinstance(q,int) else s.get('quorum'); return q if isinstance(q,int) else None
 def school(s):
@@ -59,7 +69,7 @@ def school(s):
     ky=lambda w:(w.get('y'),w.get('n') or 0,w.get('a') or 0); tk={ky(g['votes']) for g in L.get('agenda') or [] if g.get('votes')}; R=[(x,w) for x,w in R if ky(w) not in tk]
     for i,g in enumerate(L.get('agenda') or []):
         if g['s'] in ('가결','부결') and 'votes' not in g:
-            k=re.split(r'\s',g['t'])[0]; hit=next((w for x,w in R if k in x['v'] and not w.get('u')),None) or (R[i][1] if i<len(R) and not R[i][1].get('u') and not tk else None)  # 순서로 짝짓는 것은 직접 적은 표가 하나도 없을 때만
+            ks=keys(g['t']); hit=next((w for x,w in R if any(k in x['v'] for k in ks) and not re.search('대표자회의|운영위원회가',x['v']) and not w.get('u')),None)  # 말이 맞지 않으면 비워 둔다. 순서로 짐작하지 않는다
             if hit: hit['u']=1; g['votes']={a:b for a,b in hit.items() if a!='u'}
     if P: L['pts']=P
     if L.get('split'):  # 캠퍼스마다 따로 채워야 하는 학교: 가장 늦은 캠퍼스별 인원

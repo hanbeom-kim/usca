@@ -16,7 +16,11 @@ for s in D['schools']:
     else: s['area']=SIDO[s['sido']]
     if '·' in s['name']: E.append('학교는 한 칸에 하나씩: '+s['name'])
     v=s.get('votes')
-    if v and (v['yes']>v['total'] or (None not in (v.get('no'),v.get('abstain')) and v['yes']+v['no']+v['abstain']+(v.get('invalid') or 0)!=v['total'])): E.append('표 합계 불일치: '+s['name'])
+    if v and (v.get('total') is None or v.get('yes') is None):  # 가결은 확인됐지만 표 수가 보도되지 않은 학교. 비율로 표 수를 거꾸로 계산해 넣지 않는다
+        if v.get('pct') is not None and not (type(v['pct']) in (int,float) and 0<v['pct']<=100): E.append('votes.pct는 보도된 찬성률(0~100)이나 null: '+s['name'])
+        if any(v.get(k) is not None for k in ('total','yes','no','abstain','invalid')) and v.get('pct') is not None: E.append('표 수를 일부 알면 pct 대신 아는 수만 적는다: '+s['name'])
+    elif v and v.get('pct') is not None: E.append('표 수를 알면 pct는 적지 않는다: '+s['name'])
+    elif v and (v['yes']>v['total'] or (None not in (v.get('no'),v.get('abstain')) and v['yes']+v['no']+v['abstain']+(v.get('invalid') or 0)!=v['total'])): E.append('표 합계 불일치: '+s['name'])
     if (s['state']==ST[0])!=bool(v): E.append('가결이면 votes 필요, 아니면 없어야 함: '+s['name'])
 STEP=['소집 전','참석 집계 중','정족수 충족','개회·토론','표결 중','가결','부결','무산','결과 미확인']; day=D['updated'][:10]
 for s in D['schools']:
