@@ -33,20 +33,22 @@ def school(s):
     if not L or not L.get('date'): return
     d0=date.fromisoformat(L['date']); lg=sorted((x for x in L.get('log') or [] if minute(x['t'],d0) is not None),key=lambda x:minute(x['t'],d0))
     L['log']=lg[::-1]+[x for x in L.get('log') or [] if minute(x['t'],d0) is None]
-    P=[];M={}
+    P=[];M={};p1=None
     if L.get('start'): h,m=map(int,L['start'].split(':')); M['s']=h*60+m
     for x in lg:
         t,v=minute(x['t'],d0),x['v']; n=x['n'] if 'n' in x else count(v)
         w=vote(v) if re.search(r'(가결|부결)(했|됐|하고)',v) else None
         if n is None and 'n' not in x and w and (w['n'] is not None or w['a'] is not None): n=sum(z or 0 for z in w.values())  # 찬성표만 알면 참석 인원이 아니다(서면동의가 섞인 학교도 있다)
-        if 'q' not in M and re.search(r'정족수.{0,14}(채웠|채워|넘어섰|넘겼)|성립했|총회 성립은',v) and not re.search(r'절반|못|다시|글',v): M['q']=t
+        if 'q' not in M and re.search(r'정족수.{0,14}(채웠|채워|넘어섰|넘겼)|정족수.{0,14}넘겨 (\d+시 \d+분 )?(개회|개의|총회|회의)|성립했|총회 성립은',v) and not re.search(r'절반|못|다시|글',v): M['q']=t
         if n is None and M.get('q')==t and 'n' not in x: n=quorum(s)
         u=1 if '미확인' in v else 0
         if n is not None:
             if P and P[-1][0]==t and P[-1][2]==u: P.pop()  # 같은 시각이면 나중에 적은 수
             P.append([t,n,u])
-        if 'o' not in M and re.search(r'(개의|개회)(를|을)? ?(했|선언|선포)|개의했|개회했|개회를 선포|개의를 선언',v) and '아직' not in v: M['o']=t
-        if 'p' not in M and re.search(r'(규탄|결의)[^.]{0,14}(안|안을|안이|문을)?[^.]{0,6}가결(했|됐)',v): M['p']=t
+        if 'o' not in M and re.search(r'(개의|개회)(를|을)? ?(했|해 |선언|선포)|채워 총회를 열었',v) and not re.search(r'아직|보도|글이|전해',v): M['o']=t
+        if 'p' not in M and re.search(r'(규탄|결의안|결의문)[^.]{0,75}가결(했|됐|하고)',v) and not re.search(r'보도|전해|글이',v): M['p']=t
+        if p1 is None and re.search(r'입장문[^.]{0,75}(가결|채택)(했|됐|하고)',v) and not re.search(r'보도|전해|글이',v): p1=t
+    if 'p' not in M and p1 is not None: M['p']=p1  # 규탄안이 따로 없고 입장문만 가결한 학교
     if re.fullmatch(r'\d\d:\d\d',L.get('closed') or ''):
         h,m=map(int,L['closed'].split(':')); c=h*60+m; b=max([M.get('s',0)]+[minute(x['t'],d0) for x in lg if '폐회' not in x['v']][-1:])
         while c<b-5: c+=1440
