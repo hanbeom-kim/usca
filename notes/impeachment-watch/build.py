@@ -5,9 +5,11 @@ import importlib.util as _u,json,os,re,sys
 H=os.path.dirname(os.path.abspath(__file__)); D=json.load(open(H+'/data.json',encoding='utf8')); E=[]
 URL=lambda u:str(u).startswith(('https://','http://dknews.dankook.ac.kr/')) # 단대신문은 https 인증서가 맞지 않아 http만 열린다
 CAT={'대학가','정치권','정부·경찰','법조·헌재','학계','언론','커뮤니티'}
-ST=['규탄 결의 가결','결의 부결·무산','오늘 총회','총회·투표 확정','소집 절차·검토','성명 발표']
+ST=['규탄 결의 가결','결의 부결·무산','오늘 총회','총회·투표 확정','소집 절차·검토','성명 발표','결과 미확인']
 SIDO={'서울':'서울','인천':'경기·인천','경기':'경기·인천','강원':'강원·충청','충북':'강원·충청','충남':'강원·충청','세종':'강원·충청','대전':'강원·충청','대구':'영남','경북':'영남','경남':'영남','부산':'영남','울산':'영남','전북':'호남','전남':'호남','광주':'호남','제주':'제주'}
 if not re.fullmatch(r'\d{4}-\d\d-\d\d \d\d:\d\d',D['updated']): E.append('updated 형식')
+for s in D['schools']:  # 끝내 결과를 찾지 못한 총회
+    if (s.get('live') or {}).get('step')=='결과 미확인': s['state']='결과 미확인'
 for s in D['schools']:
     if s['state'] not in ST: E.append('state: '+s['name'])
     if s.get('sido') not in SIDO: E.append('sido(서울·경기·부산 등 17개 시도): '+s['name'])
@@ -16,7 +18,7 @@ for s in D['schools']:
     v=s.get('votes')
     if v and (v['yes']>v['total'] or (None not in (v.get('no'),v.get('abstain')) and v['yes']+v['no']+v['abstain']+(v.get('invalid') or 0)!=v['total'])): E.append('표 합계 불일치: '+s['name'])
     if (s['state']==ST[0])!=bool(v): E.append('가결이면 votes 필요, 아니면 없어야 함: '+s['name'])
-STEP=['소집 전','참석 집계 중','정족수 충족','개회·토론','표결 중','가결','부결','무산']; day=D['updated'][:10]
+STEP=['소집 전','참석 집계 중','정족수 충족','개회·토론','표결 중','가결','부결','무산','결과 미확인']; day=D['updated'][:10]
 for s in D['schools']:
     l=s.get('live')
     if any(not c.get('name') or not str(c.get('id')).startswith('@') for c in s.get('ch') or []): E.append('ch는 name과 @로 시작하는 id: '+s['name'])
@@ -58,9 +60,12 @@ for s in D['schools']:
         if rs: t0=max(t0,rs)
         if (datetime.strptime(D['updated'],'%Y-%m-%d %H:%M')-t0).total_seconds()>5400: E.append(m+'결과가 나온 뒤 90분 넘게 새 기록이 없다. 폐회했는지 확인해 closed를 넣는다. 안건이 다 끝났는데 시각을 모르면 "시각 미확인"')
     if l['step'] in ('부결','무산') and s['state']!='결의 부결·무산': E.append(m+'state를 결의 부결·무산으로')
+    # 소집 18시간이 지나도 이어지는 총회가 있다(28일 국립목포대·강원대 강릉). 마지막 기록이 6시간 안이면 이어지는 것으로 본다
+    lt=l['log'][0]['t'] if l.get('log') else None; up=datetime.strptime(D['updated'],'%Y-%m-%d %H:%M')
+    fresh=bool(lt) and 0<=(up-datetime.strptime(D['updated'][:8]+lt[:2]+' '+lt[-5:],'%Y-%m-%d %H:%M')).total_seconds()<6*3600
     if l['step'] in STEP[:5]:
-        late=l['date']<day and not (rs and rs>datetime.strptime(D['updated'],'%Y-%m-%d %H:%M')) and not (l['step'] in STEP[1:5] and (datetime.strptime(D['updated'],'%Y-%m-%d %H:%M')-datetime.strptime(l['date']+' '+(l.get('start') or '18:00'),'%Y-%m-%d %H:%M')).total_seconds()<18*3600)
-        if late: E.append(m+'날짜가 지났다. 결과나 새 날짜를 넣는다')
+        late=l['date']<day and not (rs and rs>datetime.strptime(D['updated'],'%Y-%m-%d %H:%M')) and not (l['step'] in STEP[1:5] and (fresh or (datetime.strptime(D['updated'],'%Y-%m-%d %H:%M')-datetime.strptime(l['date']+' '+(l.get('start') or '18:00'),'%Y-%m-%d %H:%M')).total_seconds()<18*3600))
+        if late: E.append(m+'날짜가 지났고 6시간 넘게 새 기록이 없다. 결과나 새 날짜를 넣는다. 찾아도 결과가 없으면 step을 "결과 미확인"으로 바꾼다')
         elif l['date']<day: s['state']='오늘 총회'
         else: s['state']='오늘 총회' if l['date']==day else '총회·투표 확정'
 if len({s['name'] for s in D['schools']})!=len(D['schools']): E.append('대학 중복')

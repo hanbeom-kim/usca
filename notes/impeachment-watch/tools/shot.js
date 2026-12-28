@@ -25,6 +25,8 @@ const r=await p.evaluate(()=>{const W=document.documentElement.clientWidth,o=[];
  /* 자리를 따로 잡은 이름표끼리 겹치는 곳 */
  const hit=[],ab=[...document.querySelectorAll('.tc p,.hr span,.vx span,.tx i')].filter(vis).map(e=>[e,e.getBoundingClientRect()]);
  ab.forEach(([a,r],i)=>ab.slice(i+1).forEach(([b,q])=>{if(a.parentElement===b.parentElement&&r.left<q.right-1&&q.left<r.right-1)hit.push(a.textContent.trim().slice(0,12)+'×'+b.textContent.trim().slice(0,12))}));
+ /* 날짜 그림: 숫자가 두 줄로 쪼개지거나 칸이 옆 날짜를 넘는지 */
+ document.querySelectorAll('.hg a').forEach(a=>{const w=a.getBoundingClientRect(),q=a.querySelector('.sq').getBoundingClientRect(),t=a.querySelector('.n').getBoundingClientRect();if(!w.width)return;if(q.width>w.width+1)hit.push('날짜 칸 넘침 '+Math.round(q.width)+'>'+Math.round(w.width));if(t.height>30)hit.push('숫자 줄바꿈')});
  const nan=/NaN|undefined|Infinity/.test(document.querySelector('main').innerText+[...document.querySelectorAll('main svg path,main [style]')].map(e=>(e.getAttribute('d')||'')+(e.getAttribute('style')||'')).join(''))?['있음']:[];
  const tap=[...document.querySelectorAll('a,button,summary')].filter(e=>vis(e)&&!e.closest('dialog:not([open])')&&!e.closest('svg')).map(e=>[e,e.getBoundingClientRect()]).filter(([e,r])=>r.height<34).map(([e,r])=>(e.className||e.tagName)+':'+Math.round(r.height));
  return {low:[...low.values()].slice(0,8),sw:document.documentElement.scrollWidth,h:document.body.scrollHeight,over:o.slice(0,6),small:[...small].slice(0,6),hit:hit.slice(0,6),nan,tap:[...new Set(tap)].slice(0,8)}});
