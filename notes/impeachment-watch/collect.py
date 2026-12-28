@@ -81,7 +81,7 @@ def brief():
     json.dump(sorted(seen|set(L)),open(B,'w'),ensure_ascii=False,indent=0)
 def over(l):
     """총회가 끝났는지. 결의안이 가결·부결돼도 폐회(closed)를 확인하기 전에는 진행 중이다"""
-    return l.get('step')=='무산' or l.get('step') in ('가결','부결') and bool(l.get('closed'))
+    return l.get('step') in ('무산','결과 미확인') or l.get('step') in ('가결','부결') and bool(l.get('closed'))
 def base(l):
     """총회 시작 시각. 정회 뒤 재개 예정(resume)이 있으면 그 시각, 다시 열었으면 다시 연 시각을 쓴다(18시간 창이 어제 소집 시각에 묶이지 않게)"""
     t0=datetime.strptime(l['date']+' '+(l.get('start') or '18:00'),'%Y-%m-%d %H:%M').replace(tzinfo=K)
