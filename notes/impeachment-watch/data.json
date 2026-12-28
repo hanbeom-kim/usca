@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-28 17:43",
+ "updated": "2026-12-28 17:51",
  "summary": [
   {
    "k": "대학가",
-   "v": "27개 대학(캠퍼스별 29곳) 총회가 규탄안이나 입장문을 가결했다. 28일에는 41곳이 소집했고 세종대가 개의했다."
+   "v": "28개 대학(캠퍼스별 30곳) 총회가 규탄안이나 입장문을 가결했다. 28일에는 세종대가 가결했고 저녁까지 총회가 이어진다."
   },
   {
    "k": "대학가",
@@ -4865,13 +4865,7 @@
     "asof": "22일 11:32",
     "src": "한국일보",
     "url": "https://v.daum.net/v/20261222113231804",
-    "watch": [
-     {
-      "name": "방송국 UBS",
-      "url": "https://www.youtube.com/watch?v=Gr5Na6OKBRw",
-      "official": true
-     }
-    ]
+    "watch": []
    },
    "id": "jbnu",
    "press": {
@@ -5498,6 +5492,13 @@
     "note": "",
     "watch": [],
     "log": [
+     {
+      "t": "28일 17:46",
+      "v": "23호관 대강당에 학생들이 입장하고 있다. 2019년 뒤 7년 만에 소집한 총회다",
+      "src": "뉴스1",
+      "url": "https://v.daum.net/v/20261228174605140",
+      "n": null
+     },
      {
       "t": "23일 16:27",
       "v": "28일 18시 30분 23호관 대강당에서 학생총회를 열기로 했다",
@@ -6248,13 +6249,7 @@
       "n": null
      }
     ],
-    "watch": [
-     {
-      "name": "총학생회 중계",
-      "url": "https://www.youtube.com/watch?v=_FLxO1xg1Tg",
-      "official": true
-     }
-    ],
+    "watch": [],
     "countAt": "16:34",
     "countBy": "뉴스1, 어림수"
    }
@@ -6332,13 +6327,7 @@
       "n": null
      }
     ],
-    "watch": [
-     {
-      "name": "방송국 VOK",
-      "url": "https://www.youtube.com/watch?v=BGdVX-lj2vg",
-      "official": true
-     }
-    ]
+    "watch": []
    }
   },
   {
@@ -6828,24 +6817,31 @@
   },
   {
    "name": "세종대",
-   "state": "총회·투표 확정",
-   "when": "28일 13:00",
-   "note": "운동장. 1,000명이 출석해야 열고 과반이 찬성해야 의결한다. 총학생회는 찬반 어느 쪽으로도 결론을 정해 두지 않았다고 밝혔다.",
-   "src": "연합뉴스TV",
-   "url": "https://v.daum.net/v/20261228135011518",
+   "state": "규탄 결의 가결",
+   "when": "28일 17:40",
+   "note": "1,360명 중 1,354명(99.6 %)이 규탄 결의안에 찬성했다. 16시 14분 개의했다.",
+   "src": "조선비즈",
+   "url": "https://v.daum.net/v/20261228174833227",
    "sido": "서울",
    "live": {
     "date": "2026-12-28",
     "start": "13:00",
     "place": "교내 운동장",
-    "step": "개회·토론",
-    "count": 1187,
+    "step": "가결",
+    "count": 1360,
     "quorum": 1000,
-    "asof": "28일 16:46",
-    "src": "뉴시스",
-    "url": "https://v.daum.net/v/20261228164643780",
+    "asof": "28일 17:48",
+    "src": "조선비즈",
+    "url": "https://v.daum.net/v/20261228174833227",
     "note": "",
     "log": [
+     {
+      "t": "28일 17:40",
+      "v": "규탄 결의안을 찬성 1,354, 반대 3, 기권 3표로 가결했다",
+      "src": "조선비즈",
+      "url": "https://v.daum.net/v/20261228174833227",
+      "n": 1360
+     },
      {
       "t": "28일 16:14",
       "v": "의장이 개의를 선언했다. 재석 1,187명이다",
@@ -6902,19 +6898,20 @@
       "url": "https://n.news.naver.com/mnews/article/014/0005623320"
      }
     ],
-    "watch": [
-     {
-      "name": "군자방송국 SKBS",
-      "url": "https://www.youtube.com/watch?v=gOZ3oCi6rdI",
-      "official": true
-     }
-    ],
-    "countAt": "16:14",
-    "countBy": "뉴시스",
+    "watch": [],
+    "countAt": "17:40",
+    "countBy": "조선비즈",
     "agenda": [
      {
       "t": "규탄 결의안",
-      "s": "토론 중"
+      "s": "가결",
+      "votes": {
+       "y": 1354,
+       "n": 3,
+       "a": 3,
+       "x": null,
+       "t": 1360
+      }
      },
      {
       "t": "후속 행동 위임안",
@@ -6922,7 +6919,15 @@
      }
     ]
    },
-   "id": "sejong"
+   "id": "sejong",
+   "quorum": 1000,
+   "votes": {
+    "total": 1360,
+    "yes": 1354,
+    "no": 3,
+    "abstain": 3,
+    "invalid": null
+   }
   },
   {
    "name": "제주대",
@@ -8714,13 +8719,7 @@
       "url": "https://www.donga.com/news/Society/article/all/20261222/135250712/2"
      }
     ],
-    "watch": [
-     {
-      "name": "건대방송국 ABS",
-      "url": "https://www.youtube.com/watch?v=NAmRWXGkZFo",
-      "official": true
-     }
-    ]
+    "watch": []
    },
    "id": "konkuk-glocal"
   },
@@ -8816,13 +8815,7 @@
       "n": null
      }
     ],
-    "watch": [
-     {
-      "name": "방송국 HBS",
-      "url": "https://www.youtube.com/watch?v=kVu5ZXXhVdM",
-      "official": true
-     }
-    ]
+    "watch": []
    }
   },
   {
@@ -9400,7 +9393,8 @@
       "url": "https://v.daum.net/v/20261223200942030",
       "n": null
      }
-    ]
+    ],
+    "watch": []
    }
   },
   {
@@ -9647,13 +9641,7 @@
       "n": null
      }
     ],
-    "watch": [
-     {
-      "name": "방송국 DEBS",
-      "url": "https://www.youtube.com/watch?v=kFCg5Yoad2Q",
-      "official": true
-     }
-    ],
+    "watch": [],
     "asof": "28일 17:05"
    }
   },
@@ -9703,8 +9691,8 @@
     "date": "2026-12-28",
     "start": "13:00",
     "place": "백년관 콘퍼런스홀",
-    "step": "참석 집계 중",
-    "count": 388,
+    "step": "정족수 충족",
+    "count": 430,
     "quorum": 430,
     "note": "",
     "agenda": [
@@ -9719,11 +9707,11 @@
     ],
     "log": [
      {
-      "t": "28일 16:50",
-      "v": "커뮤니티 두 곳에 정족수 430명을 채웠다는 글이 올라왔다. 기사로는 확인되지 않았다",
-      "src": "디시인사이드",
-      "url": "https://gall.dcinside.com/",
-      "n": null
+      "t": "28일 17:30",
+      "v": "정족수 430명을 넘겨 총회가 성사됐다",
+      "src": "조선비즈",
+      "url": "https://v.daum.net/v/20261228174833227",
+      "n": 430
      },
      {
       "t": "28일 16:00",
@@ -9741,9 +9729,11 @@
      }
     ],
     "watch": [],
-    "asof": "28일 13:03",
-    "countAt": "16:00",
-    "countBy": "이데일리"
+    "asof": "28일 17:48",
+    "countAt": "17:30",
+    "countBy": "조선비즈, 정족수 이상",
+    "src": "조선비즈",
+    "url": "https://v.daum.net/v/20261228174833227"
    },
    "qrule": "정회원 1/15 이상",
    "quorum": 430
@@ -9822,7 +9812,8 @@
       "url": "https://v.daum.net/v/20261223205437192",
       "n": null
      }
-    ]
+    ],
+    "watch": []
    },
    "quorum": 1709
   },
@@ -9990,7 +9981,8 @@
       "src": "조선일보",
       "url": "https://v.daum.net/v/20261224004532849"
      }
-    ]
+    ],
+    "watch": []
    }
   },
   {
@@ -10424,13 +10416,7 @@
       "n": null
      }
     ],
-    "watch": [
-     {
-      "name": "총학생회 중계",
-      "url": "https://www.youtube.com/watch?v=KtsFQLYoX_s",
-      "official": true
-     }
-    ],
+    "watch": [],
     "asof": "28일 17:05"
    },
    "quorum": 770
@@ -10461,7 +10447,8 @@
       "url": "https://n.news.naver.com/mnews/article/082/0001413446",
       "n": null
      }
-    ]
+    ],
+    "watch": []
    }
   },
   {
@@ -10499,7 +10486,8 @@
       "url": "https://v.daum.net/v/20261224163506440",
       "n": null
      }
-    ]
+    ],
+    "watch": []
    },
    "quorum": 1448
   },
@@ -10560,13 +10548,20 @@
     "start": "16:00",
     "place": "정의관 대강당",
     "step": "참석 집계 중",
-    "count": 100,
+    "count": 253,
     "quorum": 1000,
     "note": "",
     "asof": "28일 16:05",
     "src": "연세춘추",
     "url": "https://chunchu.yonsei.ac.kr/news/articleView.html?idxno=33836",
     "log": [
+     {
+      "t": "28일 17:00",
+      "v": "253명 출석. 정족수 1,000명의 4분의 1 수준이다",
+      "src": "시사저널",
+      "url": "https://v.daum.net/v/20261228174833225",
+      "n": 253
+     },
      {
       "t": "28일 16:34",
       "v": "학생 100여 명이 객석에서 총회 진행을 지켜보고 있다",
@@ -10590,8 +10585,8 @@
      }
     ],
     "watch": [],
-    "countAt": "16:34",
-    "countBy": "뉴스1, 어림수"
+    "countAt": "17:00",
+    "countBy": "시사저널"
    },
    "quorum": 1000
   },
@@ -10754,13 +10749,20 @@
     "start": "17:00",
     "place": "담헌실학관 담헌홀",
     "step": "참석 집계 중",
-    "count": 103,
+    "count": 115,
     "quorum": 762,
     "note": "",
     "asof": "28일 17:05",
     "src": "교양방송국 KCBS",
     "url": "https://www.youtube.com/watch?v=2zrWW2GiKaE",
     "log": [
+     {
+      "t": "28일 17:50",
+      "v": "115명 참석. 정족수는 762명이다",
+      "src": "교양방송국 KCBS",
+      "url": "https://www.youtube.com/watch?v=2zrWW2GiKaE",
+      "n": 115
+     },
      {
       "t": "28일 17:40",
       "v": "103명 참석. 정족수는 762명이다",
@@ -10790,14 +10792,8 @@
       "n": null
      }
     ],
-    "watch": [
-     {
-      "name": "교양방송국 KCBS",
-      "url": "https://www.youtube.com/watch?v=2zrWW2GiKaE",
-      "official": true
-     }
-    ],
-    "countAt": "17:40",
+    "watch": [],
+    "countAt": "17:50",
     "countBy": "교양방송국 KCBS"
    }
   },
@@ -10870,13 +10866,7 @@
       "n": null
      }
     ],
-    "watch": [
-     {
-      "name": "총학생회 중계",
-      "url": "https://www.youtube.com/watch?v=k4iiQQpgDHo",
-      "official": true
-     }
-    ],
+    "watch": [],
     "countAt": "16:00",
     "countBy": "뉴스1"
    }
@@ -11320,13 +11310,7 @@
       "n": null
      }
     ],
-    "watch": [
-     {
-      "name": "학생총회 중계",
-      "url": "https://www.youtube.com/watch?v=W_eZikmYo7U",
-      "official": true
-     }
-    ]
+    "watch": []
    }
   },
   {
@@ -11625,13 +11609,7 @@
       "n": null
      }
     ],
-    "watch": [
-     {
-      "name": "대학 언론사",
-      "url": "https://www.youtube.com/watch?v=Sulz2gunGNI",
-      "official": true
-     }
-    ],
+    "watch": [],
     "asof": "28일 15:04"
    }
   },
@@ -11818,6 +11796,84 @@
   "부산대 후속 대응 위임안: 부산일보와 세계일보는 찬성 3,368표, 채널PNU는 3,369표로 적었다. 페이지는 3,368표를 쓴다."
  ],
  "rounds": [
+  {
+   "label": "28일 17시",
+   "lead": "세종대가 28일 총회에서 규탄을 결의했고, 국민의힘은 29일 본회의에서도 필리버스터를 이어 가기로 했다.",
+   "items": [
+    {
+     "cat": "대학가",
+     "time": "17:48",
+     "title": "세종대, 99.6 %로 규탄 결의",
+     "text": "세종대 총회가 17시 40분 대법원장 탄핵소추 규탄 결의안을 가결했다. 1,360명 가운데 1,354명이 찬성했고 반대와 기권이 3명씩이다.",
+     "src": "조선비즈",
+     "url": "https://v.daum.net/v/20261228174833227",
+     "th": "campus"
+    },
+    {
+     "cat": "대학가",
+     "time": "17:48",
+     "title": "한국외대 글로벌, 정족수 채워",
+     "text": "한국외대 글로벌캠퍼스가 17시 30분 기준 정족수 430명을 넘겨 총회가 성사됐다. 광운대와 삼육대, 영남대는 자유발언을 하며 정족수를 기다린다.",
+     "src": "조선비즈",
+     "url": "https://v.daum.net/v/20261228174833227",
+     "th": "campus"
+    },
+    {
+     "cat": "정치권",
+     "time": "17:46",
+     "title": "국민의힘, 일몰법 필리버스터 유지",
+     "text": "국민의힘은 29일 본회의에서 파병 연장 동의안을 뺀 모든 법안에 무제한 토론을 하기로 했다. 일몰법안의 연내 처리가 더 어려워졌다. 29일 11시 의원총회에서 최종 결정한다.",
+     "src": "서울경제",
+     "url": "https://v.daum.net/v/20261228174602134",
+     "th": "opp"
+    },
+    {
+     "cat": "정치권",
+     "time": "17:30",
+     "title": "정점식 “탄핵 기각보다 중요한 일 없다”",
+     "text": "정점식 국민의힘 원내대표는 의원총회에서 대법원장 탄핵 기각보다 중요한 일은 없다며 똘똘 뭉치자고 했다.",
+     "src": "SBS",
+     "url": "https://v.daum.net/v/20261228173007494",
+     "th": "opp"
+    },
+    {
+     "cat": "정치권",
+     "time": "17:42",
+     "title": "친청계 “김민석 대표 제명해야”",
+     "text": "민주당 윤리심판원의 징계 심의를 앞두고 친정청래계에서 김민석 대표를 제명하라는 주장이 나왔다. 전당대회 때 신천지 연합설을 제기한 일을 문제 삼은 징계 청원이다.",
+     "src": "프레시안",
+     "url": "https://v.daum.net/v/20261228174239014",
+     "th": "gov"
+    },
+    {
+     "cat": "언론",
+     "time": "17:01",
+     "title": "한겨레 칼럼 “민심 외면한 대가”",
+     "text": "한겨레 성한용 칼럼은 민주당이 민심을 외면하고 당심을 따라 탄핵소추를 서둘렀다고 비판했다. 소추를 방치하고 침묵한 대통령의 잘못이 더 크다고도 했다.",
+     "src": "한겨레",
+     "url": "https://v.daum.net/v/20261228170113325",
+     "th": "press"
+    },
+    {
+     "cat": "언론",
+     "time": "17:02",
+     "title": "대전일보 “여당 대표, 무책임”",
+     "text": "대전일보는 사설에서 탄핵이 기각돼도 거취와 무관하다는 김민석 대표의 발언이 무책임의 극치라고 비판했다.",
+     "src": "대전일보",
+     "url": "https://v.daum.net/v/20261228170207372",
+     "th": "press"
+    },
+    {
+     "cat": "대학가",
+     "time": "17:48",
+     "title": "제주대 총학생회장, 소명 기회 요청",
+     "text": "직무가 정지된 제주대 총학생회장이 29일 총회에서 직접 소명하게 해 달라고 했다. 총회 운영이 미흡했던 점은 사과했고 외부 세력의 지시를 받았다는 의혹은 부인했다.",
+     "src": "KCTV제주방송",
+     "url": "https://v.daum.net/v/20261228174839233",
+     "th": "campus"
+    }
+   ]
+  },
   {
    "label": "28일 16시",
    "lead": "세종대 총회가 정족수를 채워 개의했고, 국회 측은 헌재에 대법원장을 직접 신문하겠다고 신청했다.",
