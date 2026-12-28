@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 17:51",
+ "updated": "2026-12-28 18:06",
  "summary": [
   {
    "k": "대학가",
@@ -4858,14 +4858,29 @@
     "date": "2026-12-28",
     "start": "18:00",
     "place": "역사의광장",
-    "step": "소집 전",
+    "step": "참석 집계 중",
     "count": null,
     "quorum": 1000,
     "note": "대의원 141명 중 140명이 소집에 찬성했다",
-    "asof": "22일 11:32",
+    "asof": "28일 18:06",
     "src": "한국일보",
     "url": "https://v.daum.net/v/20261222113231804",
-    "watch": []
+    "watch": [
+     {
+      "name": "방송국 UBS",
+      "url": "https://www.youtube.com/watch?v=Gr5Na6OKBRw",
+      "official": true
+     }
+    ],
+    "log": [
+     {
+      "t": "28일 17:59",
+      "v": "역사의광장에 학생들이 입장해 개의를 기다리고 있다",
+      "src": "연합뉴스",
+      "url": "https://v.daum.net/v/20261228175915650",
+      "n": null
+     }
+    ]
    },
    "id": "jbnu",
    "press": {
@@ -4893,7 +4908,13 @@
     "asof": "22일 17:55",
     "src": "뉴시스",
     "url": "https://n.news.naver.com/mnews/article/003/0014398574",
-    "watch": []
+    "watch": [
+     {
+      "name": "매일신문",
+      "url": "https://www.youtube.com/watch?v=Em7trlLGhF0",
+      "official": false
+     }
+    ]
    },
    "id": "knu"
   },
@@ -4921,7 +4942,35 @@
    "url": "https://v.daum.net/v/20261223092918755",
    "sido": "강원",
    "quorum": 1432,
-   "id": "kangwon"
+   "id": "kangwon",
+   "live": {
+    "date": "2026-12-28",
+    "start": "18:00",
+    "place": "대운동장",
+    "step": "참석 집계 중",
+    "count": null,
+    "quorum": 1432,
+    "note": "",
+    "asof": "28일 18:06",
+    "src": "방송국 KUBS",
+    "url": "https://www.youtube.com/watch?v=FMW_ZXsK5qY",
+    "log": [
+     {
+      "t": "28일 18:00",
+      "v": "총회 소집 시각이 됐다. 참석 인원은 아직 확인되지 않았다",
+      "src": "방송국 KUBS",
+      "url": "https://www.youtube.com/watch?v=FMW_ZXsK5qY",
+      "n": null
+     }
+    ],
+    "watch": [
+     {
+      "name": "방송국 KUBS",
+      "url": "https://www.youtube.com/watch?v=FMW_ZXsK5qY",
+      "official": true
+     }
+    ]
+   }
   },
   {
    "name": "동국대",
@@ -5490,7 +5539,13 @@
     "count": null,
     "quorum": 1000,
     "note": "",
-    "watch": [],
+    "watch": [
+     {
+      "name": "총학생회 중계",
+      "url": "https://www.youtube.com/watch?v=xCLYbpwMuIM",
+      "official": true
+     }
+    ],
     "log": [
      {
       "t": "28일 17:46",
@@ -5523,14 +5578,21 @@
     "date": "2026-12-28",
     "start": "18:00",
     "place": "대연캠퍼스 잔디광장",
-    "step": "소집 전",
+    "step": "참석 집계 중",
     "count": null,
     "quorum": 1432,
     "note": "",
-    "asof": "27일 10:18",
+    "asof": "28일 18:06",
     "src": "뉴시스",
     "url": "https://v.daum.net/v/20261227101809377",
     "log": [
+     {
+      "t": "28일 18:00",
+      "v": "총회 소집 시각이 됐다. 참석 인원은 아직 확인되지 않았다",
+      "src": "뉴시스",
+      "url": "https://v.daum.net/v/20261227101809377",
+      "n": null
+     },
      {
       "t": "27일 10:18",
       "v": "28일 18시 총회 장소와 정족수를 전했다",
@@ -6249,7 +6311,13 @@
       "n": null
      }
     ],
-    "watch": [],
+    "watch": [
+     {
+      "name": "총학생회 중계",
+      "url": "https://www.youtube.com/watch?v=_FLxO1xg1Tg",
+      "official": true
+     }
+    ],
     "countAt": "16:34",
     "countBy": "뉴스1, 어림수"
    }
@@ -6327,7 +6395,13 @@
       "n": null
      }
     ],
-    "watch": []
+    "watch": [
+     {
+      "name": "방송국 VOK",
+      "url": "https://www.youtube.com/watch?v=BGdVX-lj2vg",
+      "official": true
+     }
+    ]
    }
   },
   {
@@ -6649,15 +6723,28 @@
     "date": "2026-12-28",
     "start": "13:00",
     "place": "경산캠퍼스 정문 운동장",
-    "step": "참석 집계 중",
-    "count": 1639,
+    "step": "정족수 충족",
+    "count": 1945,
     "quorum": 1945,
     "note": "찬반을 정해 두지 않고 의견을 모은다",
-    "asof": "28일 13:03",
+    "asof": "28일 17:54",
     "src": "매일신문",
-    "url": "https://v.daum.net/v/20261222180605652",
-    "watch": [],
+    "url": "https://v.daum.net/v/20261228175429452",
+    "watch": [
+     {
+      "name": "교육방송 UBS",
+      "url": "https://www.youtube.com/watch?v=SLdkQxU7P38",
+      "official": true
+     }
+    ],
     "log": [
+     {
+      "t": "28일 17:53",
+      "v": "재석 1,945명으로 정족수를 채웠다. 2014년 뒤 12년 만에 총회가 성사됐다",
+      "src": "매일신문",
+      "url": "https://v.daum.net/v/20261228175429452",
+      "n": 1945
+     },
      {
       "t": "28일 17:00",
       "v": "1,639명 참석. 정족수까지 306명이 남았다",
@@ -6708,8 +6795,8 @@
       "n": null
      }
     ],
-    "countAt": "17:00",
-    "countBy": "뉴시스"
+    "countAt": "17:53",
+    "countBy": "매일신문"
    },
    "id": "yeungnam",
    "quorum": 1945
@@ -6783,9 +6870,9 @@
    "name": "경희대 국제",
    "state": "총회·투표 확정",
    "when": "28일 18:00",
-   "note": "25일 서면 확대운영위원회가 찬성 44, 반대 0, 기권 1, 무효 5표로 소집을 가결했다. 규탄 결의안과 후속 행동 위임안을 다룬다.",
-   "src": "조선일보",
-   "url": "https://v.daum.net/v/20261225193034996",
+   "note": "국제캠퍼스 선승관. 1,415명이 모이고 과반수 단과대학에서 각각 회원 10분의 1 이상이 참석해야 연다.",
+   "src": "연합뉴스",
+   "url": "https://v.daum.net/v/20261228175923656",
    "sido": "경기",
    "id": "khu-global",
    "press": {
@@ -6796,14 +6883,21 @@
     "date": "2026-12-28",
     "start": "18:00",
     "place": "국제캠퍼스 선승관",
-    "step": "소집 전",
+    "step": "참석 집계 중",
     "count": null,
-    "quorum": null,
+    "quorum": 1415,
     "note": "",
-    "asof": "25일 19:30",
+    "asof": "28일 18:06",
     "src": "조선일보",
     "url": "https://v.daum.net/v/20261225193034996",
     "log": [
+     {
+      "t": "28일 18:00",
+      "v": "총회 소집 시각이 됐다. 참석 인원은 아직 확인되지 않았다",
+      "src": "조선일보",
+      "url": "https://v.daum.net/v/20261225193034996",
+      "n": null
+     },
      {
       "t": "25일 19:30",
       "v": "28일 18시 학생총회를 연다",
@@ -6812,8 +6906,15 @@
       "n": null
      }
     ],
-    "watch": []
-   }
+    "watch": [
+     {
+      "name": "방송국 VOU",
+      "url": "https://www.youtube.com/watch?v=PTKsDGoMbr8",
+      "official": true
+     }
+    ]
+   },
+   "quorum": 1415
   },
   {
    "name": "세종대",
@@ -6898,7 +6999,13 @@
       "url": "https://n.news.naver.com/mnews/article/014/0005623320"
      }
     ],
-    "watch": [],
+    "watch": [
+     {
+      "name": "군자방송국 SKBS",
+      "url": "https://www.youtube.com/watch?v=gOZ3oCi6rdI",
+      "official": true
+     }
+    ],
     "countAt": "17:40",
     "countBy": "조선비즈",
     "agenda": [
@@ -8719,7 +8826,13 @@
       "url": "https://www.donga.com/news/Society/article/all/20261222/135250712/2"
      }
     ],
-    "watch": []
+    "watch": [
+     {
+      "name": "건대방송국 ABS",
+      "url": "https://www.youtube.com/watch?v=NAmRWXGkZFo",
+      "official": true
+     }
+    ]
    },
    "id": "konkuk-glocal"
   },
@@ -8734,15 +8847,22 @@
    "live": {
     "date": "2026-12-28",
     "start": "18:00",
-    "place": "",
-    "step": "소집 전",
+    "place": "제1종합관 백남조기념홀",
+    "step": "참석 집계 중",
     "count": null,
     "quorum": null,
-    "asof": "22일 18:24",
+    "asof": "28일 18:06",
     "src": "국민일보",
     "url": "https://www.kmib.co.kr/article/20261222501861",
     "note": "",
     "log": [
+     {
+      "t": "28일 18:00",
+      "v": "총회 소집 시각이 됐다. 참석 인원은 아직 확인되지 않았다",
+      "src": "국민일보",
+      "url": "https://www.kmib.co.kr/article/20261222501861",
+      "n": null
+     },
      {
       "t": "22일 18:24",
       "v": "28일 18시 학생총회 임시회를 연다",
@@ -8750,7 +8870,13 @@
       "url": "https://www.kmib.co.kr/article/20261222501861"
      }
     ],
-    "watch": []
+    "watch": [
+     {
+      "name": "교육방송국 CSBS",
+      "url": "https://www.youtube.com/watch?v=5WowaI2U8zQ",
+      "official": true
+     }
+    ]
    },
    "id": "chongshin"
   },
@@ -8815,7 +8941,13 @@
       "n": null
      }
     ],
-    "watch": []
+    "watch": [
+     {
+      "name": "방송국 HBS",
+      "url": "https://www.youtube.com/watch?v=kVu5ZXXhVdM",
+      "official": true
+     }
+    ]
    }
   },
   {
@@ -8857,7 +8989,27 @@
    "src": "매일신문",
    "url": "https://v.daum.net/v/20261228000021965",
    "sido": "서울",
-   "id": "smu"
+   "id": "smu",
+   "live": {
+    "date": "2026-12-28",
+    "start": "18:30",
+    "place": "서울캠퍼스 체육관",
+    "step": "소집 전",
+    "count": null,
+    "quorum": null,
+    "note": "",
+    "asof": "28일 18:06",
+    "src": "교육방송국 SMBS",
+    "url": "https://www.youtube.com/watch?v=hxRsh1a6MRM",
+    "log": [],
+    "watch": [
+     {
+      "name": "교육방송국 SMBS",
+      "url": "https://www.youtube.com/watch?v=hxRsh1a6MRM",
+      "official": true
+     }
+    ]
+   }
   },
   {
    "name": "전남대 여수",
@@ -9362,7 +9514,13 @@
       "n": null
      }
     ],
-    "watch": [],
+    "watch": [
+     {
+      "name": "조선대 CUEB",
+      "url": "https://www.youtube.com/watch?v=avilPs1ZNfA",
+      "official": true
+     }
+    ],
     "asof": "28일 15:04",
     "countAt": "17:00",
     "countBy": "프레시안"
@@ -9381,11 +9539,18 @@
     "date": "2026-12-28",
     "start": "18:00",
     "place": "동명대 스타디움",
-    "step": "소집 전",
+    "step": "참석 집계 중",
     "count": null,
     "quorum": 648,
     "note": "",
     "log": [
+     {
+      "t": "28일 18:00",
+      "v": "총회 소집 시각이 됐다. 참석 인원은 아직 확인되지 않았다",
+      "src": "국제신문",
+      "url": "https://v.daum.net/v/20261223200942030",
+      "n": null
+     },
      {
       "t": "23일 20:09",
       "v": "28일 18시 학생총회를 열기로 했다",
@@ -9394,7 +9559,14 @@
       "n": null
      }
     ],
-    "watch": []
+    "watch": [
+     {
+      "name": "총학생회 중계",
+      "url": "https://www.youtube.com/watch?v=Uc-n6IZUOY8",
+      "official": true
+     }
+    ],
+    "asof": "28일 18:06"
    }
   },
   {
@@ -9605,9 +9777,9 @@
    "id": "deu",
    "state": "총회·투표 확정",
    "when": "28일 17:00",
-   "note": "효민야외음악당. 재학생 4분의 1인 3,382명이 모여야 개회한다. 개교 이래 첫 학생총회로 알려졌다.",
-   "src": "뉴시스",
-   "url": "https://v.daum.net/v/20261228165132944",
+   "note": "효민야외음악당. 재학생 4분의 1인 3,382명이 모여야 개회한다. 2005년에는 정족수를 채우지 못했다.",
+   "src": "뉴스1",
+   "url": "https://v.daum.net/v/20261228180006689",
    "sido": "부산",
    "quorum": 3382,
    "live": {
@@ -9641,7 +9813,13 @@
       "n": null
      }
     ],
-    "watch": [],
+    "watch": [
+     {
+      "name": "방송국 DEBS",
+      "url": "https://www.youtube.com/watch?v=kFCg5Yoad2Q",
+      "official": true
+     }
+    ],
     "asof": "28일 17:05"
    }
   },
@@ -9691,14 +9869,14 @@
     "date": "2026-12-28",
     "start": "13:00",
     "place": "백년관 콘퍼런스홀",
-    "step": "정족수 충족",
-    "count": 430,
+    "step": "개회·토론",
+    "count": 529,
     "quorum": 430,
     "note": "",
     "agenda": [
      {
       "t": "규탄 결의안",
-      "s": "대기"
+      "s": "토론 중"
      },
      {
       "t": "후속 대응 위임안",
@@ -9707,11 +9885,11 @@
     ],
     "log": [
      {
-      "t": "28일 17:30",
-      "v": "정족수 430명을 넘겨 총회가 성사됐다",
-      "src": "조선비즈",
-      "url": "https://v.daum.net/v/20261228174833227",
-      "n": 430
+      "t": "28일 16:45",
+      "v": "529명으로 정족수 430명을 채웠다. 규탄 결의안과 후속 대응 위임안을 논의한다",
+      "src": "연합뉴스",
+      "url": "https://v.daum.net/v/20261228175923656",
+      "n": 529
      },
      {
       "t": "28일 16:00",
@@ -9728,12 +9906,18 @@
       "n": null
      }
     ],
-    "watch": [],
-    "asof": "28일 17:48",
-    "countAt": "17:30",
-    "countBy": "조선비즈, 정족수 이상",
-    "src": "조선비즈",
-    "url": "https://v.daum.net/v/20261228174833227"
+    "watch": [
+     {
+      "name": "교육방송국 FBS",
+      "url": "https://www.youtube.com/watch?v=Km-rzZzUi0o",
+      "official": true
+     }
+    ],
+    "asof": "28일 17:59",
+    "countAt": "16:45",
+    "countBy": "연합뉴스",
+    "src": "연합뉴스",
+    "url": "https://v.daum.net/v/20261228175923656"
    },
    "qrule": "정회원 1/15 이상",
    "quorum": 430
@@ -9813,7 +9997,13 @@
       "n": null
      }
     ],
-    "watch": []
+    "watch": [
+     {
+      "name": "교육방송국 SMBS",
+      "url": "https://www.youtube.com/watch?v=frpaKz12FYE",
+      "official": true
+     }
+    ]
    },
    "quorum": 1709
   },
@@ -9831,14 +10021,21 @@
     "date": "2026-12-28",
     "start": "18:00",
     "place": "김해캠퍼스 대운동장",
-    "step": "소집 전",
+    "step": "참석 집계 중",
     "count": null,
     "quorum": 1288,
     "note": "",
-    "asof": "25일 15:20",
+    "asof": "28일 18:06",
     "src": "뉴스1",
     "url": "https://v.daum.net/v/20261225152050114",
     "log": [
+     {
+      "t": "28일 18:00",
+      "v": "총회 소집 시각이 됐다. 참석 인원은 아직 확인되지 않았다",
+      "src": "뉴스1",
+      "url": "https://v.daum.net/v/20261225152050114",
+      "n": null
+     },
      {
       "t": "25일 15:20",
       "v": "28일 18시 학생총회를 연다",
@@ -9847,7 +10044,13 @@
       "n": null
      }
     ],
-    "watch": []
+    "watch": [
+     {
+      "name": "방송국 IUM",
+      "url": "https://www.youtube.com/watch?v=mjV2_vu3r40",
+      "official": true
+     }
+    ]
    }
   },
   {
@@ -9967,14 +10170,21 @@
     "date": "2026-12-28",
     "start": "18:00",
     "place": "야외공연장",
-    "step": "소집 전",
+    "step": "참석 집계 중",
     "count": null,
     "quorum": 437,
     "note": "",
-    "asof": "24일 00:45",
+    "asof": "28일 18:06",
     "src": "조선일보",
     "url": "https://v.daum.net/v/20261224004532849",
     "log": [
+     {
+      "t": "28일 18:00",
+      "v": "총회 소집 시각이 됐다. 참석 인원은 아직 확인되지 않았다",
+      "src": "조선일보",
+      "url": "https://v.daum.net/v/20261224004532849",
+      "n": null
+     },
      {
       "t": "24일 00:45",
       "v": "28일 학생총회를 연다",
@@ -9982,7 +10192,13 @@
       "url": "https://v.daum.net/v/20261224004532849"
      }
     ],
-    "watch": []
+    "watch": [
+     {
+      "name": "학생총회 중계",
+      "url": "https://www.youtube.com/watch?v=FoU4FRmk408",
+      "official": true
+     }
+    ]
    }
   },
   {
@@ -10006,6 +10222,13 @@
     "src": "조선일보",
     "url": "https://v.daum.net/v/20261224004532849",
     "log": [
+     {
+      "t": "28일 17:58",
+      "v": "89명으로 정족수를 다시 확인했다. 433명이 더 필요하다",
+      "src": "학생총회 중계",
+      "url": "https://www.youtube.com/watch?v=RvbzURrB6zc",
+      "n": 89
+     },
      {
       "t": "28일 17:00",
       "v": "89명 참석. 자유발언을 이어 가고 있다",
@@ -10048,8 +10271,14 @@
       "url": "https://v.daum.net/v/20261224004532849"
      }
     ],
-    "watch": [],
-    "countAt": "17:00",
+    "watch": [
+     {
+      "name": "학생총회 중계",
+      "url": "https://www.youtube.com/watch?v=RvbzURrB6zc",
+      "official": true
+     }
+    ],
+    "countAt": "17:58",
     "countBy": "학생총회 중계"
    },
    "quorum": 522
@@ -10416,7 +10645,13 @@
       "n": null
      }
     ],
-    "watch": [],
+    "watch": [
+     {
+      "name": "총학생회 중계",
+      "url": "https://www.youtube.com/watch?v=KtsFQLYoX_s",
+      "official": true
+     }
+    ],
     "asof": "28일 17:05"
    },
    "quorum": 770
@@ -10435,11 +10670,18 @@
     "date": "2026-12-28",
     "start": "18:00",
     "place": "자연관 주차장 앞",
-    "step": "소집 전",
+    "step": "참석 집계 중",
     "count": null,
     "quorum": 1242,
     "note": "",
     "log": [
+     {
+      "t": "28일 18:00",
+      "v": "총회 소집 시각이 됐다. 참석 인원은 아직 확인되지 않았다",
+      "src": "뉴시스",
+      "url": "https://v.daum.net/v/20261228080108864",
+      "n": null
+     },
      {
       "t": "24일 17:50",
       "v": "28일 학생총회를 소집했다",
@@ -10448,7 +10690,14 @@
       "n": null
      }
     ],
-    "watch": []
+    "watch": [
+     {
+      "name": "총학생회 중계",
+      "url": "https://www.youtube.com/watch?v=Fq-tmb_EQl0",
+      "official": true
+     }
+    ],
+    "asof": "28일 18:06"
    }
   },
   {
@@ -10464,7 +10713,7 @@
     "date": "2026-12-28",
     "start": "18:00",
     "place": "경산캠퍼스 자유광장",
-    "step": "소집 전",
+    "step": "참석 집계 중",
     "count": null,
     "quorum": 1448,
     "note": "",
@@ -10480,6 +10729,13 @@
     ],
     "log": [
      {
+      "t": "28일 18:00",
+      "v": "총회 소집 시각이 됐다. 참석 인원은 아직 확인되지 않았다",
+      "src": "뉴스1",
+      "url": "https://v.daum.net/v/20261224215050560",
+      "n": null
+     },
+     {
       "t": "24일 16:35",
       "v": "중앙운영위원회가 28일 18시 긴급 학생총회 소집을 의결했다",
       "src": "뉴스1",
@@ -10487,7 +10743,14 @@
       "n": null
      }
     ],
-    "watch": []
+    "watch": [
+     {
+      "name": "총학생회 중계",
+      "url": "https://www.youtube.com/watch?v=J9AVJeaHp58",
+      "official": true
+     }
+    ],
+    "asof": "28일 18:06"
    },
    "quorum": 1448
   },
@@ -10584,7 +10847,13 @@
       "n": null
      }
     ],
-    "watch": [],
+    "watch": [
+     {
+      "name": "강원일보",
+      "url": "https://www.youtube.com/watch?v=mWjc9qow0qw",
+      "official": false
+     }
+    ],
     "countAt": "17:00",
     "countBy": "시사저널"
    },
@@ -10749,13 +11018,20 @@
     "start": "17:00",
     "place": "담헌실학관 담헌홀",
     "step": "참석 집계 중",
-    "count": 115,
+    "count": 130,
     "quorum": 762,
     "note": "",
     "asof": "28일 17:05",
     "src": "교양방송국 KCBS",
     "url": "https://www.youtube.com/watch?v=2zrWW2GiKaE",
     "log": [
+     {
+      "t": "28일 18:00",
+      "v": "130명 참석. 정족수는 762명이다",
+      "src": "교양방송국 KCBS",
+      "url": "https://www.youtube.com/watch?v=2zrWW2GiKaE",
+      "n": 130
+     },
      {
       "t": "28일 17:50",
       "v": "115명 참석. 정족수는 762명이다",
@@ -10792,8 +11068,14 @@
       "n": null
      }
     ],
-    "watch": [],
-    "countAt": "17:50",
+    "watch": [
+     {
+      "name": "교양방송국 KCBS",
+      "url": "https://www.youtube.com/watch?v=2zrWW2GiKaE",
+      "official": true
+     }
+    ],
+    "countAt": "18:00",
     "countBy": "교양방송국 KCBS"
    }
   },
@@ -10806,7 +11088,35 @@
    "src": "매일신문",
    "url": "https://v.daum.net/v/20261228000021965",
    "sido": "서울",
-   "quorum": 1600
+   "quorum": 1600,
+   "live": {
+    "date": "2026-12-28",
+    "start": "18:00",
+    "place": "장소 확인 중",
+    "step": "참석 집계 중",
+    "count": null,
+    "quorum": 1600,
+    "note": "",
+    "asof": "28일 18:06",
+    "src": "SKU CAST",
+    "url": "https://www.youtube.com/watch?v=EzabadQCm7U",
+    "log": [
+     {
+      "t": "28일 18:00",
+      "v": "총회 소집 시각이 됐다. 참석 인원은 아직 확인되지 않았다",
+      "src": "SKU CAST",
+      "url": "https://www.youtube.com/watch?v=EzabadQCm7U",
+      "n": null
+     }
+    ],
+    "watch": [
+     {
+      "name": "SKU CAST",
+      "url": "https://www.youtube.com/watch?v=EzabadQCm7U",
+      "official": true
+     }
+    ]
+   }
   },
   {
    "name": "강원대 강릉",
@@ -10866,7 +11176,13 @@
       "n": null
      }
     ],
-    "watch": [],
+    "watch": [
+     {
+      "name": "총학생회 중계",
+      "url": "https://www.youtube.com/watch?v=k4iiQQpgDHo",
+      "official": true
+     }
+    ],
     "countAt": "16:00",
     "countBy": "뉴스1"
    }
@@ -10885,14 +11201,21 @@
     "date": "2026-12-28",
     "start": "18:00",
     "place": "삼척캠퍼스 그린에너지관",
-    "step": "소집 전",
+    "step": "참석 집계 중",
     "count": null,
     "quorum": 482,
     "note": "",
-    "asof": "25일 22:35",
+    "asof": "28일 18:06",
     "src": "G1방송",
     "url": "https://v.daum.net/v/20261225223517849",
     "log": [
+     {
+      "t": "28일 18:00",
+      "v": "총회 소집 시각이 됐다. 참석 인원은 아직 확인되지 않았다",
+      "src": "G1방송",
+      "url": "https://v.daum.net/v/20261225223517849",
+      "n": null
+     },
      {
       "t": "25일 22:35",
       "v": "28일 학생총회를 열기로 했다",
@@ -11000,21 +11323,28 @@
    "sido": "경기",
    "state": "총회·투표 확정",
    "when": "28일 13:00",
-   "note": "자연캠퍼스 체육관. 1,042명이 모여야 개회한다. 846명이 소집에 동의해 확정했다.",
-   "src": "이데일리",
-   "url": "https://v.daum.net/v/20261228162214632",
+   "note": "자연캠퍼스 체육관. 1,044명이 모여야 개회한다. 846명이 소집에 동의해 확정했다.",
+   "src": "연합뉴스",
+   "url": "https://v.daum.net/v/20261228175923656",
    "live": {
     "date": "2026-12-28",
     "start": "13:00",
     "place": "자연캠퍼스 체육관",
     "step": "참석 집계 중",
-    "count": 231,
-    "quorum": 1042,
+    "count": 324,
+    "quorum": 1044,
     "note": "",
     "asof": "28일 13:03",
     "src": "연합뉴스",
     "url": "https://v.daum.net/v/20261225094605692",
     "log": [
+     {
+      "t": "28일 17:00",
+      "v": "324명 참석. 정족수는 1,044명이다",
+      "src": "연합뉴스",
+      "url": "https://v.daum.net/v/20261228175923656",
+      "n": 324
+     },
      {
       "t": "28일 16:00",
       "v": "231명 참석. 정족수는 1,042명이다",
@@ -11030,11 +11360,17 @@
       "n": null
      }
     ],
-    "watch": [],
-    "countAt": "16:00",
-    "countBy": "이데일리"
+    "watch": [
+     {
+      "name": "명지대학교방송국",
+      "url": "https://www.youtube.com/watch?v=wBNcPocw1yM",
+      "official": true
+     }
+    ],
+    "countAt": "17:00",
+    "countBy": "연합뉴스"
    },
-   "quorum": 1042
+   "quorum": 1044
   },
   {
    "name": "목원대",
@@ -11310,7 +11646,13 @@
       "n": null
      }
     ],
-    "watch": []
+    "watch": [
+     {
+      "name": "학생총회 중계",
+      "url": "https://www.youtube.com/watch?v=W_eZikmYo7U",
+      "official": true
+     }
+    ]
    }
   },
   {
@@ -11337,14 +11679,21 @@
     "date": "2026-12-28",
     "start": "18:00",
     "place": "원주캠퍼스 태화홀",
-    "step": "소집 전",
+    "step": "참석 집계 중",
     "count": null,
     "quorum": 184,
     "note": "",
-    "asof": "25일 22:35",
+    "asof": "28일 18:06",
     "src": "G1방송",
     "url": "https://v.daum.net/v/20261225223517849",
     "log": [
+     {
+      "t": "28일 18:00",
+      "v": "총회 소집 시각이 됐다. 참석 인원은 아직 확인되지 않았다",
+      "src": "G1방송",
+      "url": "https://v.daum.net/v/20261225223517849",
+      "n": null
+     },
      {
       "t": "25일 22:35",
       "v": "28일 학생총회를 열기로 했다",
@@ -11508,7 +11857,13 @@
       "n": null
      }
     ],
-    "watch": [],
+    "watch": [
+     {
+      "name": "총학생회 중계",
+      "url": "https://www.youtube.com/watch?v=K7_lRqD0ppw",
+      "official": true
+     }
+    ],
     "asof": "28일 13:03",
     "countAt": "17:00",
     "countBy": "프레시안"
@@ -11530,13 +11885,20 @@
     "start": "13:00",
     "place": "무도대학 단호홀",
     "step": "참석 집계 중",
-    "count": 215,
+    "count": 251,
     "quorum": 496,
     "note": "",
     "asof": "28일 16:22",
     "src": "이데일리",
     "url": "https://v.daum.net/v/20261228162214632",
     "log": [
+     {
+      "t": "28일 18:00",
+      "v": "251명 참석. 정족수는 496명이다",
+      "src": "용인대 교육방송국",
+      "url": "https://www.youtube.com/watch?v=gF-E9CHY7gs",
+      "n": 251
+     },
      {
       "t": "28일 17:00",
       "v": "215명 참석. 정족수는 496명이다",
@@ -11566,8 +11928,14 @@
       "n": 209
      }
     ],
-    "watch": [],
-    "countAt": "17:00",
+    "watch": [
+     {
+      "name": "교육방송국 YBS",
+      "url": "https://www.youtube.com/watch?v=gF-E9CHY7gs",
+      "official": true
+     }
+    ],
+    "countAt": "18:00",
     "countBy": "용인대 교육방송국"
    }
   },
@@ -11609,7 +11977,13 @@
       "n": null
      }
     ],
-    "watch": [],
+    "watch": [
+     {
+      "name": "대학 언론사",
+      "url": "https://www.youtube.com/watch?v=Sulz2gunGNI",
+      "official": true
+     }
+    ],
     "asof": "28일 15:04"
    }
   },
@@ -11627,11 +12001,34 @@
    "name": "한국공학대",
    "id": "tukorea",
    "state": "총회·투표 확정",
-   "when": "28일",
-   "note": "매일신문이 28일 총회가 예정된 41곳으로 꼽았다. 시각과 장소는 확인하지 못했다.",
-   "src": "매일신문",
-   "url": "https://v.daum.net/v/20261228000021965",
-   "sido": "경기"
+   "when": "28일 18:00",
+   "note": "공학관 E동 대강당. 회원 9,262명의 20분의 1인 464명이 모여야 개회한다.",
+   "src": "연합뉴스",
+   "url": "https://v.daum.net/v/20261228175923656",
+   "sido": "경기",
+   "quorum": 464,
+   "live": {
+    "date": "2026-12-28",
+    "start": "18:00",
+    "place": "공학관 E동 대강당",
+    "step": "참석 집계 중",
+    "count": null,
+    "quorum": 464,
+    "note": "",
+    "asof": "28일 18:06",
+    "src": "연합뉴스",
+    "url": "https://v.daum.net/v/20261228175923656",
+    "log": [
+     {
+      "t": "28일 18:00",
+      "v": "총회 소집 시각이 됐다. 참석 인원은 아직 확인되지 않았다",
+      "src": "연합뉴스",
+      "url": "https://v.daum.net/v/20261228175923656",
+      "n": null
+     }
+    ],
+    "watch": []
+   }
   },
   {
    "name": "경일대",
