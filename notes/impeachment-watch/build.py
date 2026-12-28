@@ -94,7 +94,7 @@ for r in D['rounds']:
         if not 4<=len(i.get('title',''))<=30: E.append('title 4~30자: '+i['text'][:30])
         if '\n' in i['text']: E.append('줄바꿈: '+i['text'][:30])
         if len(i['text'])>220: E.append('220자 초과: '+i['text'][:30])
-TH=('campus','rally','pro','court','judge','gov','opp','press')
+TH=('campus','univ','rally','pro','court','judge','gov','opp','press')
 for r in D['rounds']:
     for i in r['items']:
         if i.get('th') not in (None,)+TH: E.append('th(소식 갈래)는 '+'·'.join(TH)+': '+i['title'])

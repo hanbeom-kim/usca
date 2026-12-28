@@ -84,7 +84,7 @@ def school(s):
 # ── 소식의 갈래와 시각 ──────────────────────────────────────────
 # 시간 순서로만 쌓인 소식을 한 가지 일마다 이어 읽게 한다. 분야(cat)마다 갈 수 있는 갈래가 정해져 있고, 제목에서 먼저 나온 말이 갈래를 정한다.
 # 틀리면 항목에 "th":"court"처럼 적어 바로잡는다
-THREADS=[('campus','학생총회와 대학'),('rally','총궐기와 공동행동'),('pro','탄핵 찬성 쪽'),('court','헌재 심판'),('judge','법원과 판사'),('gov','여당과 대통령실'),('opp','야당'),('press','언론과 커뮤니티')]
+THREADS=[('campus','학생총회'),('univ','대학가 다른 소식'),('rally','총궐기와 공동행동'),('pro','탄핵 찬성 쪽'),('court','헌재 심판'),('judge','법원과 판사'),('gov','여당과 대통령실'),('opp','야당'),('press','언론과 커뮤니티')]
 _T={'pro':r'파면 촉구|파면을 촉구|탄핵 찬성|인용 촉구|인용 지지|찬성 시국선언|찬성 모임|촛불행동|최혁진',
  'rally':r'총궐기|공동행동|신촌|행진|시국대회|공동 시국선언|집회 발언|연세로|집회 대학생',
  'court':r'헌재|소추단|증인|재판관|대리인단|답변서|대법원장 측|가처분|권한쟁의|국회 측',
@@ -93,13 +93,19 @@ _T={'pro':r'파면 촉구|파면을 촉구|탄핵 찬성|인용 촉구|인용 �
  'opp':r'국민의힘|장동혁|한동훈|오세훈|이준석|나경원|정의당|노동당|조정훈|안철수|주호영|정점식|필리버스터|김태규|홍준표|시의원|반대 집회|본회의|여야'}
 _C={'대학가':('pro','rally'),'정치권':('pro','rally','gov','opp','court'),'법조·헌재':('pro','rally','court','judge'),'정부·경찰':('rally','gov'),'학계':('pro',),'언론':(),'커뮤니티':('pro',)}
 _Z={'정치권':'gov','법조·헌재':'court','언론':'press','커뮤니티':'press'}
+# 대학 소식은 총회의 소집·진행·결과와 그 밖의 것으로 나눈다
+def _K(i):
+    return 'campus' if re.search(r'총회|가결|부결|무산|정족수|개회|개의|폐회|정회|소집|위임안|결의안|결의 |연서|투표|표결',i['title']) else 'univ'
 def thread(i):
-    if i.get('th'): return i['th']
+    if i.get('th') not in (None,'campus'): return i['th']
+    if i.get('th')=='campus': return _K(i)
     c=_C[i['cat']]
     for t in ('pro','rally'):
         if t in c and re.search(_T[t],i['title']): return t
     hit=[(m.start(),t) for t in c for m in [re.search(_T[t],i['title'])] if m]
-    return min(hit)[1] if hit else _Z.get(i['cat'],'campus')
+    if hit: return min(hit)[1]
+    if i['cat'] in _Z: return _Z[i['cat']]
+    return _K(i)
 def stamp(i,label,upd):
     """항목 시각을 'YYYY-MM-DD HH:MM'으로. 시각이 없으면 날짜만"""
     m=re.match(r'(?:(\d+)일자?)?\s*(\d\d:\d\d)?',str(i['time'])); y,mo,ud=map(int,upd[:10].split('-')); lab=re.match(r'(\d+)일 (?:\d+~)?(\d+)시',label)
