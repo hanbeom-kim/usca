@@ -190,7 +190,7 @@ def live():
             for _,k,i in Z:
                 if PR[k][1] not in [z['name'] for z in N2]: N2.append({'name':PR[k][1],'url':'https://www.youtube.com/watch?v='+i,'official':False})
             if not ok: N2=[w for w in old if not w.get('official')]
-            new=C+N2[:5]; x['live']['watch']=new
+            U={w['url'] for w in C+N2}; new=C+[w for w in old if w.get('keep') and w['url'] not in U]+N2[:5]; x['live']['watch']=new  # keep: 손으로 넣은 중계는 지우지 않는다
             if [w['url'] for w in new[:1]]!=[w['url'] for w in old[:1]]: o.append('중계 바뀜: %s, %s'%(x['name'],(('학교 ' if new[0]['official'] else '')+new[0]['name']) if new else '켜진 중계 없음'))
         json.dump(D,open(os.path.join(H,'data.json'),'w',encoding='utf8'),ensure_ascii=False,indent=1); return o
     with ThreadPoolExecutor(2) as ex: a,b=list(ex.map(lambda f:f(0),[news,tube]))

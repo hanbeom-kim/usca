@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 19:21",
+ "updated": "2026-12-29 19:53",
  "summary": [
   {
    "k": "대학가",
@@ -5884,7 +5884,8 @@
      {
       "name": "방송국 IBS",
       "url": "https://www.youtube.com/watch?v=QhDMgMX8xLc",
-      "official": true
+      "official": true,
+      "keep": true
      }
     ]
    }
@@ -6177,7 +6178,14 @@
       "n": null
      }
     ],
-    "watch": [],
+    "watch": [
+     {
+      "name": "교육방송국 GBS",
+      "url": "https://www.youtube.com/watch?v=ThURmzsAVIw",
+      "official": true,
+      "keep": true
+     }
+    ],
     "countAt": "17:30",
     "countBy": "뉴스1",
     "asof": "29일 17:30",
@@ -6787,17 +6795,25 @@
     "start": "18:00",
     "place": "정심화 광장",
     "step": "참석 집계 중",
-    "count": null,
+    "count": 400,
     "quorum": 1653,
     "note": "",
     "watch": [
      {
       "name": "TJB",
       "url": "https://www.youtube.com/watch?v=kd38DofJQfo",
-      "official": false
+      "official": false,
+      "keep": true
      }
     ],
     "log": [
+     {
+      "t": "29일 19:00",
+      "v": "400여 명이 모였다. 정족수 1,653명까지 1,200여 명이 더 필요하다",
+      "src": "뉴스1",
+      "url": "https://v.daum.net/v/20261229193310584",
+      "n": 400
+     },
      {
       "t": "29일 18:10",
       "v": "수백 명이 줄을 섰다가 18시 정각부터 정심화광장에 입장했다",
@@ -6820,9 +6836,11 @@
       "n": null
      }
     ],
-    "asof": "29일 18:10",
-    "src": "YTN",
-    "url": "https://v.daum.net/v/20261229190108948"
+    "asof": "29일 19:00",
+    "src": "뉴스1",
+    "url": "https://v.daum.net/v/20261229193310584",
+    "countAt": "19:00",
+    "countBy": "뉴스1"
    }
   },
   {
@@ -6981,7 +6999,8 @@
      {
       "name": "TJB",
       "url": "https://www.youtube.com/watch?v=_RLl8Keb0Bg",
-      "official": false
+      "official": false,
+      "keep": true
      }
     ],
     "asof": "29일 18:00",
@@ -7420,7 +7439,8 @@
      {
       "name": "방송국 UNISTATION",
       "url": "https://www.youtube.com/watch?v=WQ1hXlXhOn0",
-      "official": true
+      "official": true,
+      "keep": true
      }
     ]
    }
@@ -7626,7 +7646,20 @@
       "n": null
      }
     ],
-    "watch": [],
+    "watch": [
+     {
+      "name": "교육방송국 CUBS",
+      "url": "https://www.youtube.com/watch?v=IMrauc_IAk4",
+      "official": true,
+      "keep": true
+     },
+     {
+      "name": "MBC충북",
+      "url": "https://www.youtube.com/watch?v=oMDDnsK-YW0",
+      "official": false,
+      "keep": true
+     }
+    ],
     "countAt": "19:01",
     "countBy": "YTN"
    }
@@ -9801,20 +9834,27 @@
     "date": "2026-12-29",
     "start": "19:00",
     "place": "",
-    "step": "참석 집계 중",
-    "count": null,
+    "step": "개회·토론",
+    "count": 420,
     "quorum": 201,
-    "asof": "29일 19:00",
-    "src": "한겨레",
-    "url": "https://v.daum.net/v/20261229110604716",
+    "asof": "29일 19:30",
+    "src": "뉴시스",
+    "url": "https://v.daum.net/v/20261229194406839",
     "note": "",
     "log": [
      {
+      "t": "29일 19:30",
+      "v": "420명으로 늘었다. 자유발언을 하고 규탄 결의안 등 안건을 상정한다",
+      "src": "뉴시스",
+      "url": "https://v.daum.net/v/20261229194406839",
+      "n": 420
+     },
+     {
       "t": "29일 19:00",
-      "v": "총회 소집 시각이 됐다. 참석 인원은 아직 확인되지 않았다",
-      "src": "한겨레",
-      "url": "https://v.daum.net/v/20261229110604716",
-      "n": null
+      "v": "정족수 201명을 넘긴 267명으로 개회를 선언했다",
+      "src": "뉴시스",
+      "url": "https://v.daum.net/v/20261229194406839",
+      "n": 267
      },
      {
       "t": "22일 20:25",
@@ -9823,7 +9863,9 @@
       "url": "https://www.donga.com/news/Society/article/all/20261222/135250712/2"
      }
     ],
-    "watch": []
+    "watch": [],
+    "countAt": "19:30",
+    "countBy": "뉴시스"
    },
    "id": "kau"
   },
@@ -10252,7 +10294,14 @@
       "n": null
      }
     ],
-    "watch": []
+    "watch": [
+     {
+      "name": "한남대학언론사",
+      "url": "https://www.youtube.com/watch?v=dukDBpBw1N0",
+      "official": true,
+      "keep": true
+     }
+    ]
    },
    "quorum": 2141
   },
@@ -10271,10 +10320,17 @@
     "start": "14:00",
     "place": "성서캠퍼스 체육관",
     "step": "참석 집계 중",
-    "count": 1902,
+    "count": 2004,
     "quorum": 2032,
     "note": "",
     "log": [
+     {
+      "t": "29일 19:30",
+      "v": "2,004명으로 늘었다. 정족수 2,032명까지 28명이 부족하다",
+      "src": "교육방송국 KMBS",
+      "url": "https://www.youtube.com/watch?v=tkggneJeed4",
+      "n": 2004
+     },
      {
       "t": "29일 19:00",
       "v": "1,902명으로 늘었다. 정족수 2,032명까지 130명이 부족하다",
@@ -10374,10 +10430,17 @@
       "n": null
      }
     ],
-    "watch": [],
-    "countAt": "19:00",
+    "watch": [
+     {
+      "name": "교육방송국 KMBS",
+      "url": "https://www.youtube.com/watch?v=tkggneJeed4",
+      "official": true,
+      "keep": true
+     }
+    ],
+    "countAt": "19:30",
     "countBy": "교육방송국 KMBS",
-    "asof": "29일 19:00",
+    "asof": "29일 19:30",
     "src": "교육방송국 KMBS",
     "url": "https://www.youtube.com/watch?v=tkggneJeed4",
     "agenda": [
@@ -10544,13 +10607,20 @@
     "start": "15:00",
     "place": "중앙정원",
     "step": "참석 집계 중",
-    "count": null,
+    "count": 300,
     "quorum": 1196,
     "note": "",
-    "asof": "26일 10:12",
-    "src": "뉴시스",
-    "url": "https://v.daum.net/v/20261226101241533",
+    "asof": "29일 17:00",
+    "src": "KBS",
+    "url": "https://v.daum.net/v/20261229194138776",
     "log": [
+     {
+      "t": "29일 17:00",
+      "v": "17시 이후 300명을 넘겼다. 정족수는 1,196명이다",
+      "src": "KBS",
+      "url": "https://v.daum.net/v/20261229194138776",
+      "n": 300
+     },
      {
       "t": "29일 14:40",
       "v": "입장 전 50여 명이 기다렸다. 정족수는 1,196명이다",
@@ -10573,7 +10643,22 @@
       "n": null
      }
     ],
-    "watch": []
+    "watch": [
+     {
+      "name": "UBC 울산방송",
+      "url": "https://www.youtube.com/watch?v=TkgvLZMwhlI",
+      "official": false,
+      "keep": true
+     },
+     {
+      "name": "경상일보",
+      "url": "https://www.youtube.com/watch?v=1y-jTtVB98c",
+      "official": false,
+      "keep": true
+     }
+    ],
+    "countAt": "17:00",
+    "countBy": "KBS"
    },
    "quorum": 1196
   },
@@ -11279,7 +11364,8 @@
      {
       "name": "방송국 VOH",
       "url": "https://www.youtube.com/watch?v=qsWzCA__DJ4",
-      "official": true
+      "official": true,
+      "keep": true
      }
     ],
     "asof": "29일 18:00",
@@ -12593,23 +12679,30 @@
    "id": "shinhan",
    "state": "총회·투표 확정",
    "when": "29일 17:00",
-   "note": "의정부캠퍼스 체육관에서 연다. 800명 이상이 모이면 개회한다.",
-   "src": "한겨레",
-   "url": "https://v.daum.net/v/20261225110654846",
+   "note": "교내 체육관에서 연다. 870명이 모여야 개회한다.",
+   "src": "뉴시스",
+   "url": "https://v.daum.net/v/20261229194406839",
    "sido": "경기",
-   "quorum": 800,
+   "quorum": 870,
    "live": {
     "date": "2026-12-29",
     "start": "17:00",
     "place": "의정부캠퍼스 체육관",
     "step": "참석 집계 중",
-    "count": null,
-    "quorum": 800,
+    "count": 222,
+    "quorum": 870,
     "note": "",
-    "asof": "29일 17:00",
-    "src": "한겨레",
-    "url": "https://v.daum.net/v/20261225110654846",
+    "asof": "29일 19:30",
+    "src": "뉴시스",
+    "url": "https://v.daum.net/v/20261229194406839",
     "log": [
+     {
+      "t": "29일 19:30",
+      "v": "222명이 모였다. 정족수는 870명이다",
+      "src": "뉴시스",
+      "url": "https://v.daum.net/v/20261229194406839",
+      "n": 222
+     },
      {
       "t": "29일 17:00",
       "v": "총회 소집 시각이 됐다. 참석 인원은 아직 확인되지 않았다",
@@ -12625,7 +12718,9 @@
       "n": null
      }
     ],
-    "watch": []
+    "watch": [],
+    "countAt": "19:30",
+    "countBy": "뉴시스"
    }
   },
   {
@@ -13508,7 +13603,14 @@
       "n": null
      }
     ],
-    "watch": []
+    "watch": [
+     {
+      "name": "교육방송국 HBN",
+      "url": "https://www.youtube.com/watch?v=1n-hYqLfFmQ",
+      "official": true,
+      "keep": true
+     }
+    ]
    }
   },
   {
@@ -13604,7 +13706,8 @@
      {
       "name": "교육방송국 SEBS",
       "url": "https://www.youtube.com/watch?v=gVVEDd2IQ_Y",
-      "official": true
+      "official": true,
+      "keep": true
      }
     ]
    }
@@ -13646,7 +13749,8 @@
      {
       "name": "교육방송국 JBS",
       "url": "https://www.youtube.com/watch?v=pFuh8QU4hq4",
-      "official": true
+      "official": true,
+      "keep": true
      }
     ],
     "asof": "29일 18:00",
@@ -13910,7 +14014,14 @@
       "n": null
      }
     ],
-    "watch": [],
+    "watch": [
+     {
+      "name": "총학생회",
+      "url": "https://www.youtube.com/watch?v=8iYo0ETnSXc",
+      "official": true,
+      "keep": true
+     }
+    ],
     "asof": "29일 18:00",
     "src": "한겨레",
     "url": "https://v.daum.net/v/20261229110604716"
@@ -14049,7 +14160,8 @@
      {
       "name": "국립경국대신문",
       "url": "https://www.youtube.com/watch?v=H52u15fKYuY",
-      "official": true
+      "official": true,
+      "keep": true
      }
     ],
     "asof": "29일 18:30",
@@ -14202,13 +14314,20 @@
     "start": "18:00",
     "place": "체육관",
     "step": "참석 집계 중",
-    "count": null,
+    "count": 90,
     "quorum": 631,
     "note": "",
-    "asof": "29일 18:00",
-    "src": "인천일보",
-    "url": "https://v.daum.net/v/20261225145503544",
+    "asof": "29일 19:30",
+    "src": "뉴시스",
+    "url": "https://v.daum.net/v/20261229194406839",
     "log": [
+     {
+      "t": "29일 19:30",
+      "v": "90여 명이 모였다. 정족수는 631명이고 30일 자정까지 기다린다",
+      "src": "뉴시스",
+      "url": "https://v.daum.net/v/20261229194406839",
+      "n": 90
+     },
      {
       "t": "29일 18:00",
       "v": "총회 소집 시각이 됐다. 참석 인원은 아직 확인되지 않았다",
@@ -14224,7 +14343,9 @@
       "n": null
      }
     ],
-    "watch": []
+    "watch": [],
+    "countAt": "19:30",
+    "countBy": "뉴시스"
    }
   },
   {
@@ -15454,6 +15575,75 @@
   "부산대 후속 대응 위임안: 부산일보와 세계일보는 찬성 3,368표, 채널PNU는 3,369표로 적었다. 페이지는 3,368표를 쓴다."
  ],
  "rounds": [
+  {
+   "label": "29일 19시",
+   "lead": "한국항공대가 29일 소집된 총회 가운데 먼저 개회했다. 계명대는 정족수까지 28명을 남겼다.",
+   "items": [
+    {
+     "cat": "대학가",
+     "time": "19:44",
+     "title": "한국항공대 개회, 420명 참석",
+     "text": "19시에 소집해 정족수 201명을 넘긴 267명으로 개회했다. 19시 30분에는 420명으로 늘었다. 신한대는 222명, 대진대는 90여 명이 모여 정족수를 기다린다.",
+     "src": "뉴시스",
+     "url": "https://v.daum.net/v/20261229194406839",
+     "th": "univ"
+    },
+    {
+     "cat": "대학가",
+     "time": "19:33",
+     "title": "충남대 400여 명, 정족수의 4분의 1",
+     "text": "19시 기준 400여 명이 모였고 정족수는 1,653명이다. 비대위는 졸업생 등이 교통비를 후원하는 창구를 안내했다. 성사되면 23년 만의 총회다.",
+     "src": "뉴스1",
+     "url": "https://v.daum.net/v/20261229193310584",
+     "th": "univ"
+    },
+    {
+     "cat": "정치권",
+     "time": "19:00",
+     "title": "일몰법 5건 연내 처리 불발 가능성",
+     "text": "국민의힘의 필리버스터에 청해부대 파견 연장에 반발한 진보 야당의 비협조가 겹쳤다. 필리버스터를 끝내지 못하면 이날 통과한 법안도 정부로 넘기지 못해 연내 입법이 어렵다.",
+     "src": "SBS",
+     "url": "https://v.daum.net/v/20261229190000909",
+     "th": "opp"
+    },
+    {
+     "cat": "정치권",
+     "time": "19:46",
+     "title": "부산 지식인들, 대법원장 파면 촉구",
+     "text": "교수와 시민사회 인사 등 약 290명이 탄핵소추를 지지하는 성명에 서명했다. 계엄이 위헌임을 분명히 밝히지 않은 책임을 물었고, 대학생들에게는 사법부 독립의 참뜻을 숙고해 달라고 했다.",
+     "src": "국제신문",
+     "url": "https://v.daum.net/v/20261229194614895",
+     "th": "pro"
+    },
+    {
+     "cat": "법조·헌재",
+     "time": "19:42",
+     "title": "헌재 첫 기일, 본안 심리 가능성 해석",
+     "text": "헌재가 약 2시간의 준비기일 가운데 50분 넘게 양측 주장을 하나씩 확인했다. 연합뉴스는 각하 대신 본안 심리로 가되 신속하게 진행하려는 포석으로 풀이했다.",
+     "src": "연합뉴스",
+     "url": "https://v.daum.net/v/20261229194238801",
+     "th": "court"
+    },
+    {
+     "cat": "언론",
+     "time": "19:44",
+     "title": "국제신문 사설, 대통령·여당 대표 비판",
+     "text": "탄핵 반대 여론이 높은데도 이재명 대통령은 침묵하고 김민석 대표는 책임론에 선을 긋는다고 비판했다. 정면돌파하려다 더 큰 역풍을 맞을 수 있다고 했다.",
+     "src": "국제신문",
+     "url": "https://v.daum.net/v/20261229194457863",
+     "th": "press"
+    },
+    {
+     "cat": "언론",
+     "time": "19:05",
+     "title": "중부일보 사설, 민주당에 입증 주문",
+     "text": "민주당이 내놓아야 할 것은 더 큰 목소리가 아니라 더 탄탄한 입증이라고 했다. 탄핵에 반대하는 대학생과 청소년의 배후를 의심하기보다 이유를 살펴야 한다고 했다.",
+     "src": "중부일보",
+     "url": "https://v.daum.net/v/20261229190504024",
+     "th": "press"
+    }
+   ]
+  },
   {
    "label": "29일 18시",
    "lead": "계명대 총회가 정족수의 80 %까지 찼다. 국민의힘은 탄핵 취소 결의안을 상정하면 필리버스터를 멈추겠다고 했다.",
