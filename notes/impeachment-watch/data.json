@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-29 22:52",
+ "updated": "2026-12-29 23:23",
  "summary": [
   {
    "k": "대학가",
-   "v": "53개 대학(캠퍼스별 59곳) 총회가 규탄안이나 입장문을 가결했다. 29일에는 계명대·UNIST 등 4곳이 가결했다."
+   "v": "55개 대학(캠퍼스별 61곳) 총회가 규탄안이나 입장문을 가결했다. 29일 소집한 총회 가운데 6곳이 가결했다."
   },
   {
    "k": "대학가",
@@ -5162,10 +5162,17 @@
     "start": "20:00",
     "place": null,
     "step": "개회·토론",
-    "count": 1010,
+    "count": 1400,
     "quorum": 1000,
     "note": "",
     "log": [
+     {
+      "t": "29일 23:00",
+      "v": "1,400명을 넘겼다. 규탄안과 후속 위임안을 상정했다",
+      "src": "조선일보",
+      "url": "https://n.news.naver.com/mnews/article/023/0004018194",
+      "n": 1400
+     },
      {
       "t": "29일 20:50",
       "v": "1,010명으로 정족수 1,000명을 넘겨 개회했다",
@@ -5203,11 +5210,11 @@
      }
     ],
     "watch": [],
-    "asof": "29일 20:50",
-    "src": "매일신문",
-    "url": "https://n.news.naver.com/mnews/article/088/0001048518",
-    "countAt": "20:50",
-    "countBy": "매일신문"
+    "asof": "29일 23:00",
+    "src": "조선일보",
+    "url": "https://n.news.naver.com/mnews/article/023/0004018194",
+    "countAt": "23:00",
+    "countBy": "조선일보"
    }
   },
   {
@@ -6839,11 +6846,11 @@
   },
   {
    "name": "충남대",
-   "state": "총회·투표 확정",
+   "state": "규탄 결의 가결",
    "when": "29일 18:00",
-   "note": "학생 1,890명이 연서해 소집 요건 1,000명을 넘겼다. 규탄 결의와 후속 대응 위임을 다룬다.",
-   "src": "연합뉴스",
-   "url": "https://www.yna.co.kr/view/AKR20261223071500063",
+   "note": "정심화광장에서 23년 만에 학생총회를 열었다. 2,193명 중 2,092명이 찬성해 규탄 결의안을 가결했다.",
+   "src": "뉴시스",
+   "url": "https://n.news.naver.com/mnews/article/003/0014413602",
    "sido": "대전",
    "id": "cnu",
    "press": {
@@ -6855,8 +6862,8 @@
     "date": "2026-12-29",
     "start": "18:00",
     "place": "정심화 광장",
-    "step": "개회·토론",
-    "count": 1709,
+    "step": "가결",
+    "count": 2193,
     "quorum": 1653,
     "note": "",
     "watch": [
@@ -6869,11 +6876,18 @@
     ],
     "log": [
      {
+      "t": "29일 23:11",
+      "v": "찬성 2,092, 반대 35, 기권 66표로 규탄 결의안을 가결했다",
+      "src": "뉴시스",
+      "url": "https://n.news.naver.com/mnews/article/003/0014413602",
+      "n": 2193
+     },
+     {
       "t": "29일 21:47",
-      "v": "개회를 선언했다. 23년 만의 학생총회다",
-      "src": "연합뉴스TV",
-      "url": "https://v.daum.net/v/20261229220337939",
-      "n": null
+      "v": "1,962명으로 개회했다. 23년 만의 학생총회다",
+      "src": "뉴시스",
+      "url": "https://n.news.naver.com/mnews/article/003/0014413602",
+      "n": 1962
      },
      {
       "t": "29일 21:30",
@@ -6925,11 +6939,35 @@
       "n": null
      }
     ],
-    "asof": "29일 21:47",
-    "src": "연합뉴스TV",
-    "url": "https://v.daum.net/v/20261229220337939",
-    "countAt": "21:30",
-    "countBy": "연합뉴스"
+    "asof": "29일 23:11",
+    "src": "뉴시스",
+    "url": "https://n.news.naver.com/mnews/article/003/0014413602",
+    "countAt": "23:11",
+    "countBy": "뉴시스",
+    "agenda": [
+     {
+      "t": "규탄 결의안",
+      "s": "가결",
+      "votes": {
+       "y": 2092,
+       "n": 35,
+       "a": 66,
+       "x": null,
+       "t": 2193
+      }
+     },
+     {
+      "t": "후속 대응 위임안",
+      "s": "대기"
+     }
+    ]
+   },
+   "votes": {
+    "total": 2193,
+    "yes": 2092,
+    "no": 35,
+    "abstain": 66,
+    "invalid": null
    }
   },
   {
@@ -10200,14 +10238,28 @@
     "date": "2026-12-29",
     "start": "19:00",
     "place": null,
-    "step": "참석 집계 중",
-    "count": null,
+    "step": "개회·토론",
+    "count": 882,
     "quorum": 836,
     "note": "",
-    "asof": "29일 19:00",
-    "src": "한겨레",
-    "url": "https://v.daum.net/v/20261229110604716",
+    "asof": "29일 22:48",
+    "src": "가톨릭대학보",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14UXh5WVRNS0s2ZzZad2NJbllwMmFxM2lZY2dtWmtleHp6YmE2UUFFcGRsaUxqaS1WMjhIUkUtUUltNlhGS3FuTDU1Q1ZleERkWHpmb0tzNDFCY3VaYmNaa0FMYi1OR2tpbkE",
     "log": [
+     {
+      "t": "29일 22:48",
+      "v": "882명으로 개회를 선언했다",
+      "src": "가톨릭대학보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14UXh5WVRNS0s2ZzZad2NJbllwMmFxM2lZY2dtWmtleHp6YmE2UUFFcGRsaUxqaS1WMjhIUkUtUUltNlhGS3FuTDU1Q1ZleERkWHpmb0tzNDFCY3VaYmNaa0FMYi1OR2tpbkE",
+      "n": 882
+     },
+     {
+      "t": "29일 22:27",
+      "v": "소집 3시간 27분 만에 853명으로 정족수 836명을 넘겼다",
+      "src": "가톨릭대학보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14UXh5WVRNS0s2ZzZad2NJbllwMmFxM2lZY2dtWmtleHp6YmE2UUFFcGRsaUxqaS1WMjhIUkUtUUltNlhGS3FuTDU1Q1ZleERkWHpmb0tzNDFCY3VaYmNaa0FMYi1OR2tpbkE",
+      "n": 853
+     },
      {
       "t": "29일 19:00",
       "v": "총회 소집 시각이 됐다. 참석 인원은 아직 확인되지 않았다",
@@ -10222,7 +10274,9 @@
       "url": "https://v.daum.net/v/20261224004532849"
      }
     ],
-    "watch": []
+    "watch": [],
+    "countAt": "22:48",
+    "countBy": "가톨릭대학보"
    }
   },
   {
@@ -10930,25 +10984,39 @@
   },
   {
    "name": "울산대",
-   "state": "총회·투표 확정",
+   "state": "규탄 결의 가결",
    "when": "29일 15:00",
-   "note": "중앙정원에서 연다. 학부생 9,563명의 8분의 1인 1,196명이 모여야 개회한다. 규탄 결의안과 후속 대응 위임안을 다룬다.",
-   "src": "뉴스1",
-   "url": "https://v.daum.net/v/20261229163403686",
+   "note": "중앙정원에서 개교 이래 첫 학생총회를 열었다. 1,505명 중 1,495명이 찬성해 규탄 결의안을 가결했다.",
+   "src": "연합뉴스",
+   "url": "https://v.daum.net/v/20261229230909853",
    "sido": "울산",
    "id": "ulsan",
    "live": {
     "date": "2026-12-29",
     "start": "15:00",
     "place": "중앙정원",
-    "step": "개회·토론",
-    "count": 1388,
+    "step": "가결",
+    "count": 1505,
     "quorum": 1196,
     "note": "",
-    "asof": "29일 21:20",
-    "src": "연합뉴스TV",
-    "url": "https://v.daum.net/v/20261229220337939",
+    "asof": "29일 22:44",
+    "src": "연합뉴스",
+    "url": "https://v.daum.net/v/20261229230909853",
     "log": [
+     {
+      "t": "29일 22:44",
+      "v": "찬성 1,495, 반대 1, 기권 9표로 규탄 결의안을 가결했다",
+      "src": "연합뉴스",
+      "url": "https://v.daum.net/v/20261229230909853",
+      "n": 1505
+     },
+     {
+      "t": "29일 21:45",
+      "v": "정족수를 채우고 45분 뒤 개회를 선언했다",
+      "src": "연합뉴스",
+      "url": "https://v.daum.net/v/20261229230909853",
+      "n": null
+     },
      {
       "t": "29일 21:20",
       "v": "1,388명으로 늘었다. 개교 이래 첫 학생총회다",
@@ -11020,10 +11088,34 @@
       "keep": true
      }
     ],
-    "countAt": "21:20",
-    "countBy": "연합뉴스TV"
+    "countAt": "22:44",
+    "countBy": "연합뉴스",
+    "agenda": [
+     {
+      "t": "규탄 결의안",
+      "s": "가결",
+      "votes": {
+       "y": 1495,
+       "n": 1,
+       "a": 9,
+       "x": null,
+       "t": 1505
+      }
+     },
+     {
+      "t": "후속 대응 위임안",
+      "s": "대기"
+     }
+    ]
    },
-   "quorum": 1196
+   "quorum": 1196,
+   "votes": {
+    "total": 1505,
+    "yes": 1495,
+    "no": 1,
+    "abstain": 9,
+    "invalid": null
+   }
   },
   {
    "name": "조선대",
@@ -11700,8 +11792,8 @@
     "date": "2026-12-29",
     "start": "18:00",
     "place": "민주광장",
-    "step": "참석 집계 중",
-    "count": null,
+    "step": "개회·토론",
+    "count": 1807,
     "quorum": 1486,
     "note": "",
     "agenda": [
@@ -11715,6 +11807,20 @@
      }
     ],
     "log": [
+     {
+      "t": "29일 22:27",
+      "v": "1,807명으로 늘었다. 찬반 토론 뒤 표결한다",
+      "src": "뉴스1",
+      "url": "https://v.daum.net/v/20261229230605823",
+      "n": 1807
+     },
+     {
+      "t": "29일 22:03",
+      "v": "1,494명으로 정족수 1,486명을 넘겨 개회했다",
+      "src": "뉴스1",
+      "url": "https://v.daum.net/v/20261229230605823",
+      "n": 1494
+     },
      {
       "t": "29일 18:00",
       "v": "총회 소집 시각이 됐다. 참석 인원은 아직 확인되지 않았다",
@@ -11738,9 +11844,11 @@
       "keep": true
      }
     ],
-    "asof": "29일 18:00",
-    "src": "연합뉴스",
-    "url": "https://v.daum.net/v/20261223205723264"
+    "asof": "29일 22:27",
+    "src": "뉴스1",
+    "url": "https://v.daum.net/v/20261229230605823",
+    "countAt": "22:27",
+    "countBy": "뉴스1"
    },
    "quorum": 1486
   },
@@ -14133,11 +14241,18 @@
     "date": "2026-12-29",
     "start": "18:00",
     "place": "교내 대강당",
-    "step": "참석 집계 중",
-    "count": null,
+    "step": "정족수 충족",
+    "count": 273,
     "quorum": 273,
     "note": "",
     "log": [
+     {
+      "t": "29일 23:09",
+      "v": "정족수 273명을 채웠다",
+      "src": "뉴스1",
+      "url": "https://v.daum.net/v/20261229231051868",
+      "n": 273
+     },
      {
       "t": "29일 18:00",
       "v": "총회 소집 시각이 됐다. 참석 인원은 아직 확인되지 않았다",
@@ -14161,9 +14276,11 @@
       "keep": true
      }
     ],
-    "asof": "29일 18:00",
-    "src": "뉴시스",
-    "url": "https://v.daum.net/v/20261229073506710"
+    "asof": "29일 23:09",
+    "src": "뉴스1",
+    "url": "https://v.daum.net/v/20261229231051868",
+    "countAt": "23:09",
+    "countBy": "뉴스1"
    }
   },
   {
@@ -15131,22 +15248,29 @@
    "id": "bufs",
    "state": "총회·투표 확정",
    "when": "29일 17:00",
-   "note": "규탄 결의안과 후속 조치 위임안을 다룬다. 장소와 정족수는 확인하지 못했다.",
-   "src": "서울신문",
-   "url": "https://v.daum.net/v/20261227140430458",
+   "note": "메모리얼광장에서 연다. 614명이 모여야 개의한다.",
+   "src": "뉴스1",
+   "url": "https://v.daum.net/v/20261229231803921",
    "sido": "부산",
    "live": {
     "date": "2026-12-29",
     "start": "17:00",
     "place": null,
     "step": "참석 집계 중",
-    "count": null,
-    "quorum": null,
+    "count": 258,
+    "quorum": 614,
     "note": "",
-    "asof": "29일 17:00",
-    "src": "서울신문",
-    "url": "https://v.daum.net/v/20261227140430458",
+    "asof": "29일 23:00",
+    "src": "뉴스1",
+    "url": "https://v.daum.net/v/20261229231803921",
     "log": [
+     {
+      "t": "29일 23:00",
+      "v": "258명이 모였다. 정족수 614명까지 356명이 부족하다",
+      "src": "뉴스1",
+      "url": "https://v.daum.net/v/20261229231803921",
+      "n": 258
+     },
      {
       "t": "29일 17:00",
       "v": "총회 소집 시각이 됐다. 참석 인원은 아직 확인되지 않았다",
@@ -15162,8 +15286,11 @@
       "n": null
      }
     ],
-    "watch": []
-   }
+    "watch": [],
+    "countAt": "23:00",
+    "countBy": "뉴스1"
+   },
+   "quorum": 614
   },
   {
    "name": "동서대",
@@ -15999,6 +16126,57 @@
   "부산대 후속 대응 위임안: 부산일보와 세계일보는 찬성 3,368표, 채널PNU는 3,369표로 적었다. 페이지는 3,368표를 쓴다."
  ],
  "rounds": [
+  {
+   "label": "29일 23시",
+   "lead": "충남대와 울산대가 규탄 결의안을 가결했다. 한양대 에리카와 가톨릭대도 정족수를 채우고 개회했다.",
+   "items": [
+    {
+     "cat": "대학가",
+     "time": "23:18",
+     "title": "충남대, 규탄 결의안 가결",
+     "text": "2,193명 중 찬성 2,092, 반대 35, 기권 66표로 가결했다. 2003년 이후 23년 만에 열린 학생총회다. 줄을 선 학생이 모두 표결할 수 있게 개회를 미루기도 했다.",
+     "src": "뉴시스",
+     "url": "https://n.news.naver.com/mnews/article/003/0014413602",
+     "th": "univ"
+    },
+    {
+     "cat": "대학가",
+     "time": "23:09",
+     "title": "울산대, 개교 첫 총회서 규탄안 가결",
+     "text": "1,505명 중 찬성 1,495, 반대 1, 기권 9표로 가결했다. 15시에 소집해 6시간 만에 정족수를 채웠다.",
+     "src": "연합뉴스",
+     "url": "https://v.daum.net/v/20261229230909853",
+     "th": "univ"
+    },
+    {
+     "cat": "대학가",
+     "time": "23:06",
+     "title": "한양대 에리카, 4시간 만에 개회",
+     "text": "22시 3분에 1,494명으로 정족수 1,486명을 넘겼고 22시 27분에는 1,807명으로 늘었다. 찬반 토론을 마치면 표결한다.",
+     "src": "뉴스1",
+     "url": "https://v.daum.net/v/20261229230605823",
+     "th": "univ"
+    },
+    {
+     "cat": "대학가",
+     "time": "23:00",
+     "title": "가톨릭대 882명으로 개회",
+     "text": "19시에 소집해 22시 27분에 정족수 836명을 넘겼고, 22시 48분에 882명으로 전체학생총회를 열었다.",
+     "src": "가톨릭대학보",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14UXh5WVRNS0s2ZzZad2NJbllwMmFxM2lZY2dtWmtleHp6YmE2UUFFcGRsaUxqaS1WMjhIUkUtUUltNlhGS3FuTDU1Q1ZleERkWHpmb0tzNDFCY3VaYmNaa0FMYi1OR2tpbkE",
+     "th": "univ"
+    },
+    {
+     "cat": "대학가",
+     "time": "23:18",
+     "title": "부산외대 258명, 정족수의 42 %",
+     "text": "17시에 입장을 시작했지만 6시간이 지나도 정족수 614명의 절반을 채우지 못했다. 한때 186명까지 줄었다.",
+     "src": "뉴스1",
+     "url": "https://v.daum.net/v/20261229231803921",
+     "th": "univ"
+    }
+   ]
+  },
   {
    "label": "29일 22시",
    "lead": "명지대 인문캠퍼스와 UNIST가 규탄안을 가결했다. 충남대는 23년 만에, 울산대는 개교 이래 처음으로 학생총회를 열었다.",
