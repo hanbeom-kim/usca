@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 13:51",
+ "updated": "2026-12-29 14:23",
  "summary": [
   {
    "k": "대학가",
@@ -10101,11 +10101,18 @@
     "date": "2026-12-29",
     "start": "14:00",
     "place": "성서캠퍼스 체육관",
-    "step": "소집 전",
-    "count": null,
+    "step": "참석 집계 중",
+    "count": 239,
     "quorum": 2032,
     "note": "",
     "log": [
+     {
+      "t": "29일 14:00",
+      "v": "총회를 소집했다. 239명이 입장했고 정족수는 2,032명이다",
+      "src": "교육방송국 KMBS",
+      "url": "https://www.youtube.com/watch?v=tkggneJeed4",
+      "n": 239
+     },
      {
       "t": "24일 20:43",
       "v": "29일 14시 학생총회를 열기로 했다",
@@ -10114,7 +10121,29 @@
       "n": null
      }
     ],
-    "watch": []
+    "watch": [
+     {
+      "name": "교육방송국 KMBS",
+      "url": "https://www.youtube.com/watch?v=tkggneJeed4",
+      "official": true
+     },
+     {
+      "name": "매일신문",
+      "url": "https://www.youtube.com/watch?v=RiLPRgH04fI",
+      "official": false
+     }
+    ],
+    "countAt": "14:00",
+    "countBy": "교육방송국 KMBS",
+    "asof": "29일 14:00",
+    "src": "교육방송국 KMBS",
+    "url": "https://www.youtube.com/watch?v=tkggneJeed4",
+    "agenda": [
+     {
+      "t": "탄핵소추 규탄안",
+      "s": "대기"
+     }
+    ]
    }
   },
   {
