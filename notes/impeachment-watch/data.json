@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 03:21",
+ "updated": "2026-12-31 03:51",
  "summary": [
   {
    "k": "대학가",
@@ -11052,10 +11052,17 @@
     "start": "14:00",
     "place": "성서캠퍼스 체육관",
     "step": "가결",
-    "count": 1520,
+    "count": 1592,
     "quorum": 2032,
     "note": "",
     "log": [
+     {
+      "t": "31일 03:30",
+      "v": "후속 위임안을 기다리는 총회에 1,592명이 입장했다",
+      "src": "계명대 교육방송국",
+      "url": "https://www.youtube.com/watch?v=nfianu08cuc",
+      "n": 1592
+     },
      {
       "t": "31일 03:00",
       "v": "후속 위임안을 기다리는 총회에 1,520명이 입장했다",
@@ -11372,9 +11379,9 @@
       "keep": true
      }
     ],
-    "countAt": "03:00",
+    "countAt": "03:30",
     "countBy": "계명대 교육방송국",
-    "asof": "31일 03:00",
+    "asof": "31일 03:30",
     "src": "계명대 교육방송국",
     "url": "https://www.youtube.com/watch?v=nfianu08cuc",
     "agenda": [
@@ -11498,11 +11505,6 @@
       "url": "https://www.youtube.com/watch?v=41BuRtIsAXM",
       "official": false,
       "keep": true
-     },
-     {
-      "name": "KNN",
-      "url": "https://www.youtube.com/watch?v=7CICSoIHzAU",
-      "official": false
      }
     ],
     "countAt": "01:14",
@@ -18550,6 +18552,39 @@
   "부산대 후속 대응 위임안: 부산일보와 세계일보는 찬성 3,368표, 채널PNU는 3,369표로 적었다. 페이지는 3,368표를 쓴다."
  ],
  "rounds": [
+  {
+   "label": "31일 3시",
+   "lead": "계명대 총회 입장 인원이 1,592명으로 늘어 정족수까지 440명이 남았다. 언론 관련 5개 단체는 탄핵소추 철회를 요구하는 1인 시위를 이어 가기로 했다.",
+   "items": [
+    {
+     "cat": "대학가",
+     "time": "03:30",
+     "title": "계명대, 정족수까지 440명",
+     "text": "후속 위임안 표결을 기다리는 총회에 1,592명이 입장했다. 정족수는 2,032명이다.",
+     "src": "계명대 교육방송국",
+     "url": "https://www.youtube.com/watch?v=nfianu08cuc",
+     "th": "univ"
+    },
+    {
+     "cat": "언론",
+     "time": "03:25",
+     "title": "언론 관련 5개 단체, 무기한 1인 시위",
+     "text": "공정언론국민연대 등 5개 단체가 29일 국회 앞 기자회견에서 대법원장 탄핵소추 철회를 요구했다. 회견 뒤에도 무기한 1인 시위를 이어 가기로 했다.",
+     "src": "트루스데일리",
+     "url": "https://www.truthdaily.co.kr/news/articleView.html?idxno=7964",
+     "th": "rally"
+    },
+    {
+     "cat": "대학가",
+     "time": "03:13",
+     "title": "충암고 재학생 24명 시국선언",
+     "text": "충암고 재학생 24명이 28일 시국선언문을 내고 국회에 탄핵소추 사유를 객관적 사실과 증거로 입증하라고 요구했다. 학교와 총학생회의 공식 입장과는 무관하다고 밝혔다.",
+     "src": "프리진뉴스",
+     "url": "https://www.freezinenews.com/news/articleView.html?idxno=32956",
+     "th": "rally"
+    }
+   ]
+  },
   {
    "label": "31일 2시",
    "lead": "경상국립대의 규탄 결의안 표수가 4,737명 중 4,684명 찬성으로 확인됐다. 총학생회 공동행동은 31일 후속 요구안을 발표한다.",
