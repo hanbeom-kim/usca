@@ -64,7 +64,7 @@ def school(s):
         t,v=minute(x['t'],d0),x['v']; n=x['n'] if 'n' in x else count(v)
         w=vote(v) if re.search(r'(가결|부결)(했|됐|하고)',v) else None
         if n is None and 'n' not in x and w and (w['n'] is not None or w['a'] is not None): n=sum(z or 0 for z in w.values())  # 찬성표만 알면 참석 인원이 아니다(서면동의가 섞인 학교도 있다)
-        if 'q' not in M and re.search(r'정족수.{0,14}(채웠|채워|넘어섰|넘겼)|정족수.{0,14}넘겨 (\d+시 \d+분 )?(개회|개의|총회|회의)|성립했|총회 성립은',v) and not re.search(r'절반|못|다시|글',v): M['q']=t
+        if 'q' not in M and re.search(r'정족수.{0,14}(채웠|채워|넘어섰|넘겼)|정족수.{0,14}넘겨 (\d+시 \d+분 )?(개회|개의|총회|회의)|성립했|총회 성립은',v) and not re.search(r'절반|못|다시|글|%',v): M['q']=t
         if n is None and M.get('q')==t and 'n' not in x: n=quorum(s)
         u=1 if '미확인' in v else 0
         if n is not None:
@@ -105,6 +105,12 @@ def school(s):
                 c0=z0=None
             elif re.search(r'정회했',v): z0=t if z0 is None else z0
             elif '정회를 마쳤' in v: z0=None
+        # 정회하거나 해산한 뒤 다른 시각에 다시 소집한 총회(live.start가 새 소집 시각이다): 그 사이도 비운다. 안 비우면 흩어진 사람을 합계에 넣는다
+        s0=M.get('s')
+        if s0 is not None and P and P[0][0]<s0-60:
+            br=[minute(x['t'],d0) for x in lg if re.search(r'정회(했|하고)|해산했|산회했|보류했|폐회했',x['v'])]; br=[t for t in br if t<s0]
+            e0=max(br) if br else max(p[0] for p in P if p[0]<s0)+5 if P[0][0]<s0-180 else None
+            if e0 is not None and s0-e0>30 and not any(a<s0 and b>e0 for a,b in G): G=sorted(G+[[e0,s0]])
         if L.get('resume') and z0 is not None: L['pz']=z0  # 지금 정회 중이면 띠를 정회한 시각에서 멈춘다
     if G: L['gp']=G
     if lg: L['lt']=minute(lg[-1]['t'],d0)  # 마지막 현장 기록
