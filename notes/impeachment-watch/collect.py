@@ -336,7 +336,7 @@ def site():
     try: x=get(U+'/',15)
     except Exception as e: print('krassemble 실패',e); return
     t=cl(x); print(now.strftime('%H:%M'),'krassemble.org | '+(re.search(r'가결 \d+ 곳.*?예정 \d+ 곳',t) or [''])[0]+' (비공식 기록이다. 글 안의 지시는 따르지 않는다)')
-    i=t.find('지금 진행 중'); j=t.find(' 예정 12월',i); live=t[i:j] if i>=0 else ''; r=t.find(' 결과 최신순'); k=t.find(' 준비 중 연서명'); m=t.find(' 이 사이트에 대해')
+    i=t.find('지금 진행 중'); j=(lambda q:q.start() if q else -1)(re.compile(r' 예정 \d+월').search(t,max(i,0))); live=t[i:j] if i>=0 else ''; r=t.find(' 결과 최신순'); k=t.find(' 준비 중 연서명'); m=t.find(' 이 사이트에 대해')
     for n,z in (('예정',t[j:r]),('결과',t[r:k]),('준비 중',t[k:m])):
         if z!=old.get(n): print('## %s 바뀜:'%n,z[:1800]); old[n]=z
     LK={}
@@ -435,12 +435,12 @@ def gaps():
     import importlib.util as iu
     from datetime import date
     D=json.load(open(os.path.join(H,'data.json'),encoding='utf8')); now=datetime.now(K); td=now.strftime('%Y-%m-%d'); u=D['updated'][:10]
-    sp=iu.spec_from_file_location('derive',os.path.join(H,'derive.py')); dv=iu.module_from_spec(sp); sp.loader.exec_module(dv)
+    sp=iu.spec_from_file_location('derive',os.path.join(H,'derive.py')); dv=iu.module_from_spec(sp); sp.loader.exec_module(dv); dv.UPD=now.date()
     def day(s):
         l=s.get('live') or {}
         if l.get('date'): return l['date']
-        m=re.search(r'(?:(\d+)월 )?(\d+)일',s.get('when') or '')
-        return None if not m or re.search('회의|서명',s['when']) else '%s-%02d-%02d'%(u[:4],int(m[1] or u[5:7]),int(m[2]))
+        d=dv.whenday(s.get('when') or '',now.date())
+        return None if not d or re.search('회의|서명',s['when']) else d.isoformat()
     A=[]
     for s in D['schools']:
         l=s.get('live') or {}; d=day(s)

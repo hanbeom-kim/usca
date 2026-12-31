@@ -1,6 +1,6 @@
 """data.json 의 현장 기록에서 화면용 값을 뽑는다: 시각별 인원, 단계별 시각, 안건별 표 수. 직접 적은 값이 있으면 그것이 먼저다."""
 import re,zlib
-from datetime import date
+from datetime import date,timedelta
 N=lambda s:int(s.replace(',',''))
 # 지금 인원이 아닌 숫자: 정족수, 남은 인원, 넘거나 모자란 수, 드나든 수, 서면동의, 표 수
 SKIP_B=re.compile(r'(정족수|정족수는|정족수인|정족수까지|정족수에|서면동의는?|모두|명 중|퇴장으로|전체|재학생|재적|회원)\s*$')
@@ -15,14 +15,29 @@ def count(v):
         if SKIP_A.match(a): continue
         if OK.search(v): return N(m[1])
     return None
-def minute(t,d0):
-    """'22일 18:41' → 총회 날짜 0시부터의 분"""
-    m=re.fullmatch(r'(\d+)일 (\d\d):(\d\d)',t)
+def near(g,ref,upto=None):
+    """달 없이 적은 날(31일)을 ref에 가장 가까운 날짜로. upto보다 뒤의 날은 고르지 않는다"""
+    C=[]
+    for k in (-1,0,1):
+        y,m=divmod(ref.year*12+ref.month-1+k,12)
+        try: C.append(date(y,m+1,g))
+        except ValueError: pass  # 2월 30일처럼 없는 날
+    C=[c for c in C if upto is None or c<=upto] or C
+    return min(C,key=lambda c:abs((c-ref).days)) if C else None
+UPD=None  # 갱신한 날. build.py가 넣는다. 현장 기록은 이보다 뒤일 수 없다
+def whenday(w,upd):
+    """학교 when과 일정 when의 날짜. 달을 적지 않았으면 12월이다(12일까지는 1월). 2027년부터는 달을 적는다"""
+    if '오늘' in w: return upd
+    m=re.search(r'(?:(\d+)월 )?(\d+)일',w)
     if not m: return None
-    d=int(m[1])-d0.day
-    if d<-15: d+=31 if d0.month in (1,3,5,7,8,10,12) else 30
-    if d>15: d-=31
-    return d*1440+int(m[2])*60+int(m[3])
+    g=int(m[2]); mo=int(m[1]) if m[1] else 1 if g<13 else 12
+    try: return date(2026 if mo>6 else 2027,mo,g)
+    except ValueError: return None
+def minute(t,d0,ahead=False):
+    """'22일 18:41' → 총회 날짜 0시부터의 분. 총회 날짜에 가장 가까운 달로 읽는다. 앞으로 올 시각이면 ahead"""
+    m=re.fullmatch(r'(\d+)일 (\d\d):(\d\d)',t)
+    d=m and near(int(m[1]),d0,None if ahead else UPD)
+    return (d-d0).days*1440+int(m[2])*60+int(m[3]) if d else None
 def vote(v):
     g=lambda k:(lambda m:N(m[1]) if m else None)(re.search(k+r'(?:은|이|표가)? ?([\d,]+)(?![\d.,]*%)',v))
     y=g('찬성'); return None if y is None else {'y':y,'n':g('반대'),'a':g('기권'),'x':g('무효')}
@@ -92,6 +107,8 @@ def school(s):
             elif '정회를 마쳤' in v: z0=None
         if L.get('resume') and z0 is not None: L['pz']=z0  # 지금 정회 중이면 띠를 정회한 시각에서 멈춘다
     if G: L['gp']=G
+    if lg: L['lt']=minute(lg[-1]['t'],d0)  # 마지막 현장 기록
+    if L.get('resume'): L['rt']=minute(L['resume'],d0,True)
 
 # ── 소식의 갈래와 시각 ──────────────────────────────────────────
 # 시간 순서로만 쌓인 소식을 한 가지 일마다 이어 읽게 한다. 분야(cat)마다 갈 수 있는 갈래가 정해져 있고, 제목에서 먼저 나온 말이 갈래를 정한다.
@@ -118,18 +135,19 @@ def thread(i):
     if hit: return min(hit)[1]
     if i['cat'] in _Z: return _Z[i['cat']]
     return _K(i)
-def stamp(i,label,upd):
-    """항목 시각을 'YYYY-MM-DD HH:MM'으로. 시각이 없으면 날짜만"""
-    m=re.match(r'(?:(\d+)일자?)?\s*(\d\d:\d\d)?',str(i['time'])); y,mo,ud=map(int,upd[:10].split('-')); lab=re.match(r'(\d+)일 (?:\d+~)?(\d+)시',label)
-    d=int(m[1]) if m[1] else int(lab[1]) if lab else ud
-    if not m[1] and m[2] and lab and int(m[2][:2])>int(lab[2])+3: d-=1  # 24일 00시 구간의 23:55는 전날이다
-    if d<1 or d>ud+1: mo-=1
-    if mo<1: y,mo=y-1,12
-    if d<1: d=30
-    return f'{y}-{mo:02d}-{d:02d}'+(' '+m[2] if m[2] else '')
+def stamp(i,label,rd):
+    """항목 시각을 'YYYY-MM-DD HH:MM'으로. 시각이 없으면 날짜만. rd는 그 구간의 날짜"""
+    m=re.match(r'(?:(\d+)일자?)?\s*(\d\d:\d\d)?',str(i['time'])); lab=re.match(r'(\d+)일 (?:\d+~)?(\d+)시',label)
+    d=near(int(m[1]),rd,rd) if m[1] else rd
+    if not m[1] and m[2] and lab and int(m[2][:2])>int(lab[2])+3: d-=timedelta(1)  # 24일 00시 구간의 23:55는 전날이다
+    return d.isoformat()+(' '+m[2] if m[2] else '')
 def news(D):
-    for r in D['rounds']:
-        for i in r['items']: i['th']=thread(i); i['at']=stamp(i,r['label'],D['updated'])
+    u=rd=date.fromisoformat(D['updated'][:10])
+    for r in D['rounds']:  # 구간 이름에는 달이 없다. 최근 것부터 내려가며 바로 앞 구간에 가장 가까운 날로 읽는다
+        m=re.match(r'(?:\d+~)?(\d+)일',r['label'])
+        if m: rd=near(int(m[1]),rd,u)
+        r['d']=rd.isoformat()
+        for i in r['items']: i['th']=thread(i); i['at']=stamp(i,r['label'],rd)
     D['threads']=[{'k':k,'t':t} for k,t in THREADS]
 def event(x):
     """집회 현장 기록에서 주최 측이 밝힌 인원을 시각별로 뽑는다"""

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """data.json 검사 → page/index.html 생성. 형식이 틀리면 중단한다."""
-from datetime import datetime
+from datetime import datetime,timedelta
 import importlib.util as _u,json,os,re,sys
 H=os.path.dirname(os.path.abspath(__file__)); D=json.load(open(H+'/data.json',encoding='utf8')); E=[]
 URL=lambda u:str(u).startswith(('https://','http://dknews.dankook.ac.kr/')) # 단대신문은 https 인증서가 맞지 않아 http만 열린다
@@ -22,6 +22,13 @@ for s in D['schools']:
     elif v and v.get('pct') is not None: E.append('표 수를 알면 pct는 적지 않는다: '+s['name'])
     elif v and (v['yes']>v['total'] or (None not in (v.get('no'),v.get('abstain')) and v['yes']+v['no']+v['abstain']+(v.get('invalid') or 0)!=v['total'])): E.append('표 합계 불일치: '+s['name'])
     if (s['state']==ST[0])!=bool(v): E.append('가결이면 votes 필요, 아니면 없어야 함: '+s['name'])
+_s=_u.spec_from_file_location('derive',H+'/derive.py'); _d=_u.module_from_spec(_s); _s.loader.exec_module(_d)
+if E: sys.exit('\n'.join(E))
+UP=datetime.strptime(D['updated'],'%Y-%m-%d %H:%M'); _d.UPD=UP.date()
+# 기록의 시각에는 달이 없다("31일 23:10"). 총회 날짜에 가장 가까운 달로 읽는다
+def at(t,d,ahead=False):
+    try: z=datetime.strptime(d,'%Y-%m-%d'); q=_d.minute(t,z.date(),ahead); return z+timedelta(minutes=q) if q is not None else z
+    except ValueError: return UP
 STEP=['소집 전','참석 집계 중','정족수 충족','개회·토론','표결 중','가결','부결','무산','결과 미확인']; day=D['updated'][:10]
 for s in D['schools']:
     l=s.get('live')
@@ -33,7 +40,7 @@ for s in D['schools']:
     m=s['name']+' live: '
     for x in l.get('log') or []:
         if not re.fullmatch(r'\d\d일 \d\d:\d\d',str(x.get('t'))) or not 5<=len(x.get('v') or '')<=80 or not x.get('src') or not URL(x.get('url')): E.append(m+'log는 {t:"22일 18:41", v:5~80자, src, url}: '+str(x)[:60])
-    if l.get('log'): l['log'].sort(key=lambda x:x['t'],reverse=True); l['asof'],l['src'],l['url']=(l['log'][0][k] for k in ('t','src','url'))
+    if l.get('log'): l['log'].sort(key=lambda x:(at(str(x['t']),l['date']),x['t']),reverse=True); l['asof'],l['src'],l['url']=(l['log'][0][k] for k in ('t','src','url'))
     if not re.fullmatch(r'\d{4}-\d\d-\d\d',l['date']) or not re.fullmatch(r'\d\d:\d\d',l.get('start') or '00:00'): E.append(m+'date·start 형식')
     if l['step'] not in STEP: E.append(m+'step은 '+' / '.join(STEP))
     for k in ('count','quorum'):
@@ -58,17 +65,17 @@ for s in D['schools']:
     if l.get('resume') is not None:  # 정회하고 다시 열기로 한 시각. 그때까지는 새 기록이 없어도 된다
         if not re.fullmatch(r'\d\d일 \d\d:\d\d',str(l['resume'])): E.append(m+'resume은 다시 열 예정 시각 "24일 17:00"')
         elif l.get('closed'): E.append(m+'closed가 있으면 resume을 지운다')
-        else: rs=datetime.strptime(D['updated'][:8]+l['resume'][:2]+' '+l['resume'][-5:],'%Y-%m-%d %H:%M')
+        else: rs=at(l['resume'],l['date'],True)
     if l['step'] in ('가결','부결') and not l.get('closed') and l.get('log'):
-        t0=datetime.strptime(D['updated'][:8]+l['log'][0]['t'][:2]+' '+l['log'][0]['t'][-5:],'%Y-%m-%d %H:%M')
+        t0=at(l['log'][0]['t'],l['date'])
         if rs: t0=max(t0,rs)
-        if (datetime.strptime(D['updated'],'%Y-%m-%d %H:%M')-t0).total_seconds()>5400: E.append(m+'결과가 나온 뒤 90분 넘게 새 기록이 없다. 폐회했는지 확인해 closed를 넣는다. 안건이 다 끝났는데 시각을 모르면 "시각 미확인"')
+        if (UP-t0).total_seconds()>5400: E.append(m+'결과가 나온 뒤 90분 넘게 새 기록이 없다. 폐회했는지 확인해 closed를 넣는다. 안건이 다 끝났는데 시각을 모르면 "시각 미확인"')
     if l['step'] in ('부결','무산') and s['state']!='결의 부결·무산': E.append(m+'state를 결의 부결·무산으로')
     # 소집 18시간이 지나도 이어지는 총회가 있다(28일 국립목포대·강원대 강릉). 마지막 기록이 6시간 안이면 이어지는 것으로 본다
-    lt=l['log'][0]['t'] if l.get('log') else None; up=datetime.strptime(D['updated'],'%Y-%m-%d %H:%M')
-    fresh=bool(lt) and 0<=(up-datetime.strptime(D['updated'][:8]+lt[:2]+' '+lt[-5:],'%Y-%m-%d %H:%M')).total_seconds()<6*3600
+    lt=l['log'][0]['t'] if l.get('log') else None
+    fresh=bool(lt) and 0<=(UP-at(lt,l['date'])).total_seconds()<6*3600
     if l['step'] in STEP[:5]:
-        late=l['date']<day and not (rs and rs>datetime.strptime(D['updated'],'%Y-%m-%d %H:%M')) and not (l['step'] in STEP[1:5] and (fresh or (datetime.strptime(D['updated'],'%Y-%m-%d %H:%M')-datetime.strptime(l['date']+' '+(l.get('start') or '18:00'),'%Y-%m-%d %H:%M')).total_seconds()<18*3600))
+        late=l['date']<day and not (rs and rs>UP) and not (l['step'] in STEP[1:5] and (fresh or (UP-datetime.strptime(l['date']+' '+(l.get('start') or '18:00'),'%Y-%m-%d %H:%M')).total_seconds()<18*3600))
         if late: E.append(m+'날짜가 지났고 6시간 넘게 새 기록이 없다. 결과나 새 날짜를 넣는다. 찾아도 결과가 없으면 step을 "결과 미확인"으로 바꾼다')
         elif l['date']<day: s['state']='오늘 총회'
         else: s['state']='오늘 총회' if l['date']==day else '총회·투표 확정'
@@ -94,7 +101,7 @@ for x in D.get('events') or []:
     if x.get('count') and not x.get('countBy'): E.append(m+'count에는 누구 집계인지(countBy)가 필요하다')
     for q in x.get('log') or []:
         if not re.fullmatch(r'\d\d일 \d\d:\d\d',str(q.get('t'))) or not 5<=len(q.get('v') or '')<=80 or not q.get('src') or not URL(q.get('url')): E.append(m+'log는 {t:"23일 18:41", v:5~80자, src, url}: '+str(q)[:60])
-    if x.get('log'): x['log'].sort(key=lambda q:q['t'],reverse=True); x['asof'],x['src'],x['url']=(x['log'][0][k] for k in ('t','src','url'))
+    if x.get('log'): x['log'].sort(key=lambda q:(at(str(q['t']),x['date']),q['t']),reverse=True); x['asof'],x['src'],x['url']=(x['log'][0][k] for k in ('t','src','url'))
     if not x.get('asof') or not x.get('note') or not x.get('place') or not str(x.get('url')).startswith('https://'): E.append(m+'place·note·asof·url 필요')
 for r in D['rounds']:
     for i in r['items']:
@@ -126,17 +133,19 @@ for p in D['polls']['rows']:
 if E: sys.exit('\n'.join(E))
 import re as _r
 def when(s):
-    t=s['when'].replace('오늘',D['updated'][8:10]+'일').replace('12월 ',''); d=_r.search(r'(\d+)일',t); h=_r.search(r'(\d+):(\d+)',t)
-    return (int(d[1]) if d else 99,int(h[1])*60+int(h[2]) if h else 0 if '새벽' in t else 1440)
+    t=s['when']; d=str(_d.whenday(t,UP.date()) or '9'); h=_r.search(r'(\d+):(\d+)',t)
+    return (d,int(h[1])*60+int(h[2]) if h else 0 if '새벽' in t else 1440)
 D['schools'].sort(key=lambda s:(ST.index(s['state']),when(s)))
 os.makedirs(H+'/page',exist_ok=True)
 # 화면용 값(인원 그래프, 단계별 시각, 안건별 표 수)은 현장 기록에서 뽑는다. data.json에는 쓰지 않는다
-_s=_u.spec_from_file_location('derive',H+'/derive.py'); _d=_u.module_from_spec(_s); _s.loader.exec_module(_d)
 no=[s['name'] for s in D['schools'] if not re.fullmatch(r'[a-z][a-z0-9-]{1,20}',s.get('id') or '')]
 if no: print('알림: 영문 id가 없는 학교(주소에 쓴다. 예 "snu"):',', '.join(no))
 ids=[s['id'] for s in D['schools'] if s.get('id')]
 if len(ids)!=len(set(ids)): sys.exit('id가 겹친다: '+', '.join({i for i in ids if ids.count(i)>1}))
 for s in D['schools']: _d.school(s)
+for x in D['schools']+D['schedule']:
+    d=_d.whenday(x.get('when') or '',UP.date())
+    if d: x['d']=d.isoformat()
 _d.news(D)
 for x in D.get('events') or []: _d.event(x)
 # 현장 기록의 출처는 같은 것이 수백 번 되풀이된다. 페이지에는 한 번만 싣고 줄마다 번호를 적는다(page.js가 처음에 되돌린다)
