@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 12:52",
+ "updated": "2026-12-31 13:21",
  "summary": [
   {
    "k": "대학가",
@@ -16860,14 +16860,21 @@
     "date": "2026-12-31",
     "start": "13:00",
     "place": "교내 소운동장",
-    "step": "소집 전",
+    "step": "참석 집계 중",
     "count": 169,
     "quorum": 1349,
     "note": "",
-    "asof": "31일 05:46",
-    "src": "뉴시스",
-    "url": "https://v.daum.net/v/20261231054609347",
+    "asof": "31일 13:00",
+    "src": "목원대 방송국 MBS",
+    "url": "https://www.youtube.com/watch?v=q9dNYuJzLKM",
     "log": [
+     {
+      "t": "31일 13:00",
+      "v": "재개한 총회를 유튜브로 중계한다",
+      "src": "목원대 방송국 MBS",
+      "url": "https://www.youtube.com/watch?v=q9dNYuJzLKM",
+      "n": null
+     },
      {
       "t": "31일 03:30",
       "v": "291명이 모인 채 정회했다. 31일 13시부터 17시까지 재개한다",
@@ -16911,7 +16918,14 @@
       "n": null
      }
     ],
-    "watch": [],
+    "watch": [
+     {
+      "name": "목원대 방송국 MBS",
+      "url": "https://www.youtube.com/watch?v=q9dNYuJzLKM",
+      "official": true,
+      "keep": true
+     }
+    ],
     "countAt": "21:00",
     "countBy": "연합뉴스"
    },
@@ -16985,22 +16999,29 @@
    "id": "dju",
    "sido": "대전",
    "state": "총회·투표 확정",
-   "when": "31일 11:00",
+   "when": "31일 12:00",
    "note": "교내 광장에서 연다. 참여 의사를 밝힌 학생이 소집 기준 678명을 넘었다. 규탄 결의안과 후속 행동 위임안을 다룬다. 30일 총회는 정족수를 채우지 못해 정회했다.",
    "src": "뉴시스",
    "url": "https://v.daum.net/v/20261231054609347",
    "live": {
     "date": "2026-12-31",
-    "start": "11:00",
-    "place": "학생회관 선봉의 광장",
-    "step": "소집 전",
+    "start": "12:00",
+    "place": "맥센터",
+    "step": "참석 집계 중",
     "count": 310,
     "quorum": 678,
     "note": "",
-    "asof": "31일 05:46",
-    "src": "뉴시스",
-    "url": "https://v.daum.net/v/20261231054609347",
+    "asof": "31일 12:00",
+    "src": "대전대신문방송사",
+    "url": "https://www.youtube.com/watch?v=R3GAWpsZ-E0",
     "log": [
+     {
+      "t": "31일 12:00",
+      "v": "맥센터에서 재개한 총회를 유튜브로 중계한다",
+      "src": "대전대신문방송사",
+      "url": "https://www.youtube.com/watch?v=R3GAWpsZ-E0",
+      "n": null
+     },
      {
       "t": "31일 01:35",
       "v": "353명이 모여 정족수 678명의 절반을 넘겼으나 개회하지 못했다",
@@ -17044,7 +17065,14 @@
       "n": null
      }
     ],
-    "watch": [],
+    "watch": [
+     {
+      "name": "대전대신문방송사",
+      "url": "https://www.youtube.com/watch?v=R3GAWpsZ-E0",
+      "official": true,
+      "keep": true
+     }
+    ],
     "countAt": "21:00",
     "countBy": "연합뉴스"
    },
@@ -17221,24 +17249,31 @@
   {
    "name": "원광대",
    "id": "wku",
-   "state": "총회·투표 확정",
+   "state": "결의 부결·무산",
    "when": "30일 13:00",
-   "note": "문화체육관에서 연다. 1,604명이 출석해야 개회한다. 규탄안과 후속 행동 위임안을 다룬다.",
-   "src": "뉴스1",
-   "url": "https://v.daum.net/v/20261229102404512",
+   "note": "정족수 1,604명에 한때 300명 남짓이 모였다. 24시간을 기다린 뒤 31일 12시 55분 해산했다.",
+   "src": "뉴시스",
+   "url": "https://v.daum.net/v/20261231131610199",
    "sido": "전북",
    "live": {
     "date": "2026-12-30",
     "start": "13:00",
     "place": "문화체육관",
-    "step": "참석 집계 중",
+    "step": "무산",
     "count": 122,
     "quorum": 1604,
     "note": "",
-    "asof": "31일 02:50",
-    "src": "뉴스1",
-    "url": "https://v.daum.net/v/20261231060505801",
+    "asof": "31일 12:55",
+    "src": "뉴시스",
+    "url": "https://v.daum.net/v/20261231131610199",
     "log": [
+     {
+      "t": "31일 12:55",
+      "v": "소집 24시간이 되도록 정족수를 채우지 못해 해산했다",
+      "src": "뉴시스",
+      "url": "https://v.daum.net/v/20261231131610199",
+      "n": null
+     },
      {
       "t": "31일 08:19",
       "v": "정족수가 차기를 기다리며 총회를 이어 간다",
