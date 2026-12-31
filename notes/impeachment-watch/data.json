@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 11:53",
+ "updated": "2026-12-31 12:20",
  "summary": [
   {
    "k": "대학가",
@@ -15970,6 +15970,13 @@
     "note": "",
     "log": [
      {
+      "t": "31일 10:00",
+      "v": "총회 소집 시각이 됐다. 총학생회가 유튜브로 중계한다",
+      "src": "장로회신학대 총학생회",
+      "url": "https://www.youtube.com/watch?v=QcdkOHj8Rbc",
+      "n": null
+     },
+     {
       "t": "31일 08:15",
       "v": "31일 10시 세계교회협력센터에서 총회를 소집한다",
       "src": "이데일리",
@@ -15984,7 +15991,14 @@
       "n": null
      }
     ],
-    "watch": [],
+    "watch": [
+     {
+      "name": "총학생회 화음",
+      "url": "https://www.youtube.com/watch?v=QcdkOHj8Rbc",
+      "official": true,
+      "keep": true
+     }
+    ],
     "asof": "31일 08:15",
     "src": "이데일리",
     "url": "https://v.daum.net/v/20261231081511825"
