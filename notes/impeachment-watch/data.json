@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 17:51",
+ "updated": "2027-01-02 18:20",
  "summary": [
   {
    "k": "대학가",
@@ -17716,8 +17716,8 @@
     "date": "2027-01-02",
     "start": "18:00",
     "place": "녹색 운동장",
-    "step": "소집 전",
-    "count": null,
+    "step": "참석 집계 중",
+    "count": 29,
     "quorum": 3149,
     "note": "",
     "watch": [
@@ -17733,6 +17733,13 @@
      }
     ],
     "log": [
+     {
+      "t": "02일 18:00",
+      "v": "유튜브 중계 화면 캡처에 18시 기준 재석 29명으로 나온다. 개회를 기다리며 자유발언을 한다",
+      "src": "대구보건대 총학생회 유튜브",
+      "url": "https://www.youtube.com/watch?v=kMvL33vc0a0",
+      "n": 29
+     },
      {
       "t": "02일 17:50",
       "v": "총학생회와 매일신문이 유튜브 중계를 열었다",
@@ -17762,9 +17769,11 @@
       "n": null
      }
     ],
-    "asof": "02일 17:50",
+    "asof": "02일 18:00",
     "src": "대구보건대 총학생회 유튜브",
-    "url": "https://www.youtube.com/watch?v=kMvL33vc0a0"
+    "url": "https://www.youtube.com/watch?v=kMvL33vc0a0",
+    "countAt": "18:00",
+    "countBy": "대구보건대 총학생회 유튜브"
    },
    "quorum": 3149
   },
