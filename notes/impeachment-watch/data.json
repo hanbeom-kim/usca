@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 12:51",
+ "updated": "2027-01-02 13:21",
  "summary": [
   {
    "k": "대학가",
@@ -19174,11 +19174,18 @@
     "date": "2027-01-02",
     "start": "13:00",
     "place": "성남캠퍼스 지천관",
-    "step": "소집 전",
+    "step": "참석 집계 중",
     "count": null,
     "quorum": 1127,
     "note": "",
     "log": [
+     {
+      "t": "02일 13:20",
+      "v": "총학생회가 유튜브로 중계하고 있다. 참석 인원은 아직 나오지 않았다",
+      "src": "을지대 총학생회 유튜브",
+      "url": "https://www.youtube.com/watch?v=f9vJpLc1XPo",
+      "n": null
+     },
      {
       "t": "02일 07:28",
       "v": "2일 13시 지천관에서 총회를 열고 정족수는 1,127명이다",
@@ -19208,9 +19215,9 @@
       "official": true
      }
     ],
-    "asof": "02일 07:28",
-    "src": "파이낸셜뉴스",
-    "url": "https://v.daum.net/v/20270102072852563"
+    "asof": "02일 13:20",
+    "src": "을지대 총학생회 유튜브",
+    "url": "https://www.youtube.com/watch?v=f9vJpLc1XPo"
    },
    "quorum": 1127
   },
